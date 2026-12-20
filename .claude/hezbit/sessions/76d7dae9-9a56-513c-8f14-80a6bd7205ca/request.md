@@ -1,1 +1,1 @@
-OK bây giờ viết kịch bản để tôi đọc qua và duyệt, tuy nhiên về độ dài phải đảm bảo 25p- 30p
+tiếp theo theo skill là làm đoạn thử 30 giây bằng giọng nháp, miễn phí.
