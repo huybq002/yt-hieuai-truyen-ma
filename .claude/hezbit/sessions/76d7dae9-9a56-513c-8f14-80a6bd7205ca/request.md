@@ -1,1 +1,1 @@
-tiếp theo theo skill là làm đoạn thử 30 giây bằng giọng nháp, miễn phí.
+cần thêm cảnh và điều chỉnh các cảnh https://www.youtube.com/@khuatmatkytruyen, down 1 video về và phần tích từ kịch bản, đến các cảnh quay, góc camera,... phân tích từng frame tuyệt đối không nhảy cóc,
