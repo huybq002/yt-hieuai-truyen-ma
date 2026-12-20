@@ -1,1 +1,1 @@
-cần thêm cảnh và điều chỉnh các cảnh https://www.youtube.com/@khuatmatkytruyen, down 1 video về và phần tích từ kịch bản, đến các cảnh quay, góc camera,... phân tích từng frame tuyệt đối không nhảy cóc,
+tự tải ảnh và update environment để làm việc này
