@@ -5,13 +5,13 @@
 ## Đã làm / đang làm
 | # | Tên | Loại ma · vùng · thời | Tình cảm | Cú lật | Motif đã dùng | Tình trạng |
 |---|---|---|---|---|---|---|
+| 1 | Chum trong xó tối (Nhà không có mạng nhện) | Ma gà · xứ Lạng, Tày, bản núi, cuối thu · thời nay lùi ~20 năm | Mẹ chồng–cháu–nàng dâu, bạn thân | Mế tự xin thế mạng cho cháu; chum chôn cùng mế; câu cuối: bé nói bà ngồi cạnh cái chum đã chôn | không mạng nhện, mắt trong vắt, gà sống, báo ma trước tổ tiên, mộ chôn chặt, chum, tiếng nhai, đếm "hai rưỡi", bóng trong nước chum, gọi tên đừng dạ | Kịch bản 5 phần (~27 phút) chờ duyệt, chưa có giọng, chưa dựng |
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
 Gợi ý ngày 20/12/2026, dựa trên phân tích 21 tập kênh mẫu. Mọi chi tiết tín ngưỡng còn [CẦN KIỂM CHỨNG] (Wikipedia bị giới hạn lúc gợi ý).
 1. **Ngọn lửa xanh bãi sậy** – ma trơi · đồng chiêm Bắc Bộ, mùa gặt · cha–con gái · cú lật: ngọn lửa không dụ người đi lạc mà dẫn tới nấm mồ vô danh của người cha mất tích · điềm: cấm chạy khi gặp lửa, ngọn đèn bão tắt, con chó không chịu qua bờ ruộng.
 2. **Bát cháo ngoài ngõ** – cô hồn / ma đói, rằm tháng Bảy · miền Tây mùa nước nổi · bà–cháu · cú lật: một cô hồn mỗi năm đều đến đúng nhà bà và chưa lần nào ăn · điềm: rải cháo không gọi tên, đếm số chén, không ngoái lại.
 3. **Mật ong tháng chạp** – kiêng cữ rừng tràm U Minh, gác kèo ong · thầy–trò · cú lật: người thầy giữ luật kiêng vì từng phạm luật · điềm: không gọi tên ông Ba Mươi, không nói bậy, đếm kèo ong.
-4. **Chum trong xó tối** – ma gà · Lạng Sơn–Cao Bằng (Tày/Nùng) · mẹ chồng–nàng dâu · cú lật: cải táng thả con ma ra; điềm: nhà không mạng nhện, mắt trong vắt, quên cúng gà sống. (Mạnh nhất, nên làm trước nếu muốn rùng rợn; nguyên liệu trong `rung-ron.md`.)
 5. **Tiếng chim lợn** – ma lai · Tây Nguyên · kể từ phía người bị nghi · cú lật: ma có thật hay không đều không cứu được người bị làng nghi. (Rất nhạy cảm; phải câu rào kỹ, nhờ người địa phương duyệt.)
 6. **Ma nhà không đưa ra cửa** – ma nhà Hà Nhì/miền núi Bắc · thuê nhà · cú lật: chủ cũ để lại hồn ở nhà. (Nguồn mỏng, cần tra thêm.)
 
