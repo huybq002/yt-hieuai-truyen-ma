@@ -7,6 +7,10 @@
 |---|---|---|---|---|---|---|
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
+Gợi ý ngày 20/12/2026, dựa trên phân tích 21 tập kênh mẫu. Mọi chi tiết tín ngưỡng còn [CẦN KIỂM CHỨNG] (Wikipedia bị giới hạn lúc gợi ý).
+1. **Ngọn lửa xanh bãi sậy** – ma trơi · đồng chiêm Bắc Bộ, mùa gặt · cha–con gái · cú lật: ngọn lửa không dụ người đi lạc mà dẫn tới nấm mồ vô danh của người cha mất tích · điềm: cấm chạy khi gặp lửa, ngọn đèn bão tắt, con chó không chịu qua bờ ruộng.
+2. **Bát cháo ngoài ngõ** – cô hồn / ma đói, rằm tháng Bảy · miền Tây mùa nước nổi · bà–cháu · cú lật: một cô hồn mỗi năm đều đến đúng nhà bà và chưa lần nào ăn · điềm: rải cháo không gọi tên, đếm số chén, không ngoái lại.
+3. **Mật ong tháng chạp** – kiêng cữ rừng tràm U Minh, gác kèo ong · thầy–trò · cú lật: người thầy giữ luật kiêng vì từng phạm luật · điềm: không gọi tên ông Ba Mươi, không nói bậy, đếm kèo ong.
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
@@ -14,6 +18,7 @@
 - Các tập khác đã thấy tên: Chằn Tinh núi Cấm, Quỷ Dữ Tây Bắc (nhân vật thầy Sáu, Thiện). Không dùng tên, nhân vật, logo của họ. Nếu định làm cùng loại ma, tìm xem tóm tắt tập của họ rồi đổi quan hệ, luật và cú lật.
 
 ## Hướng chưa chạm tới
-Ma trơi, ma xó, thần trùng, ma trành, ma giấu người, thần vòng, bùa Lỗ Ban, mộc tinh, heo năm móng, oan hồn giếng làng, đò đêm, trại rừng; quan hệ bà–cháu, cha–con gái, thầy–trò, vợ–chồng, chị dâu–em chồng, hai người bạn lính. Đổi vùng và đổi quan hệ giữa hai tập liền nhau.
+(Đã đối chiếu 20/12/2026: kênh mẫu đã có thần trùng, ma trành, ma giấu người, thần vòng, bùa Lỗ Ban, mộc tinh, heo 5 móng, ma da, ma vọng phu, ma ăn hồn, phi phông, quỷ nhập tràng, ma báo oán, ma nữ mất con.)
+Ma trơi, ma xó, cô hồn, oan hồn giếng làng, đò đêm, trại rừng; quan hệ bà–cháu, cha–con gái, thầy–trò, vợ–chồng, chị dâu–em chồng, hai người bạn lính. Đổi vùng và đổi quan hệ giữa hai tập liền nhau.
 
 ## Kho thêm theo tập
