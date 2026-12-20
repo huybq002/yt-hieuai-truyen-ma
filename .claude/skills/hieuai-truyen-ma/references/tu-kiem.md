@@ -1,0 +1,26 @@
+# Tự kiểm trước khi giao
+
+`tm.py dung`/`soi` ghi `ra/SOI.md`. Rồi tự xem bảng ảnh `xem` (và 6–8 ảnh liên tiếp quanh lúc ma hiện: `xem <đoạn> 28.8 29.4 30 30.1 30.2 30.6`).
+
+**Đo bằng máy**
+- [ ] Không góc máy > 5,6 giây; không khung đứng yên ngoài chỗ tối cố ý
+- [ ] Phụ đề lệch ≤ 0,2 giây, không dòng nào hiện < 0,7 giây
+- [ ] Nghe lại bằng máy khớp ≥ 90%; từng chữ lệch đã xem là đọc sai hay máy nghe nhầm
+- [ ] −14 ± 0,5 LUFS, đỉnh ≤ −1; nhạc thấp hơn giọng 14–20 dB
+- [ ] Không góc nào tối < 7/100
+
+**Xem bằng mắt**
+- [ ] Nét mặt đúng câu (không cười trong đám tang); mắt nhìn đúng phía người đối thoại
+- [ ] Tay chạm đúng đồ vật; chân chạm đất; người không lơ lửng, không bị cắt đầu; không che mất phụ đề
+- [ ] Ánh sáng đúng phía nguồn sáng; không trăng sáng giữa mưa; ngày/đêm đúng lời kể
+- [ ] Mặt ma mở mắt đúng chữ; đom đóm đã tắt; tối đen rồi mới sang cảnh
+- [ ] Nhân vật giữ nguyên tóc, áo giữa các góc; hai người không trùng màu áo
+- [ ] Lời kể nói gì hình cho thấy đúng vậy (kể "quay lưng" thì không vẽ mặt)
+- [ ] Tên kênh đọc được, tên truyện đúng tập này
+
+**Truyện**
+- [ ] Điềm nào cài cũng đã trả; không còn [CẦN KIỂM CHỨNG] ở xương sống
+- [ ] Không trùng `so-tap.md`; không dùng tên, nhân vật, hình, tiếng kênh khác
+
+**Báo cho người dùng** ngắn và thật: đã làm gì, tốn bao nhiêu credit, chỗ chưa ổn, chỗ cần tai người nghe. Những giới hạn đã biết: môi chỉ đóng/mở theo độ to; cử động đơn giản; giọng máy khó khóc nấc; một số chữ dễ nghe nhầm (chôn, gốc gáo, giàn).
+Ảnh so với video mẫu chỉ để xem riêng, không đăng, không đưa vào skill.

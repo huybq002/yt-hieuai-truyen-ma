@@ -1,0 +1,42 @@
+# Góc máy, chuyển động, nhịp, phụ đề
+
+Khuôn sống: `templates/vi-du-mien-bac/doan-01/doan.py` (12 góc máy / 30 giây). Mọi hàm nằm trong `engine/dien.py`.
+
+## Nhịp
+- **Không góc nào quá ~5 giây, không góc nào dưới 1,2 giây.** Trung bình 3–4,5 giây. Mỗi câu kể một hình mới. Đoạn căng 2–3 giây; đoạn buồn, kể phong tục 4–5 giây.
+- Cắt sớm hơn lời 0,1–0,3 giây. Cắt thẳng là chính. Chồng mờ (`nen2`) chỉ cho đổi thời gian, hồi tưởng; tối dần cho hết chương.
+- Xen cỡ cảnh: toàn → trung → cận → vật. Không hai góc liền nhau cùng nền cùng cỡ; cùng nền thì cỡ phải chênh từ 1,4 lần.
+- Máy luôn trôi nhẹ (phóng 4–14% mỗi góc). Mỗi góc = **một cử động chính đúng câu kể + một thứ sống ở nền** (lửa, nước, sương, khói).
+
+## Mốc từ giọng thật
+Trong `doan.py` không gõ số giây tay (giọng thật sẽ khác giọng nháp):
+`M.cau('Đó là')` lúc bắt đầu dòng phụ đề · `M.cau('Mót ơi',1)` lần thứ hai · `M.het('…')` lúc dứt câu · `M.chu('cất',sau)` lúc nói một chữ. Cất vào `moc(M)` rồi dùng `T['tên']` trong góc máy; hàm góc máy tạo bằng xưởng mà cần `T` thì bọc: `def g(t,a,b): return MaHien('gao',T['nguoc'],T['mo'])(t,a,b)`.
+
+## Xưởng góc máy
+| Hàm | Dùng khi |
+|---|---|
+| `Toan(nền,(phóng,x,y)đầu,(phóng,x,y)cuối,lop=,nguoi=,sau=,tren=,vang=,phu=)` | toàn/trung cảnh. `nguoi=[dict(nv='thanh',x=,y=,s=1.3,anh='lua_xa',noi='THANH',dang='ngoi',mat_='buon',moc=[(giây,dict(mat_='to'))])]` |
+| `Can(nền mờ,'thanh',vai='THANH',moc=[(0,dict(mat_='buon')),(T['x'],dict(mat_='to',may_='lo'))],L='lua_trai')` | cận mặt đang nói/phản ứng |
+| `MaXa(nền,x,y,s=.92)` → `MaHien(nền,nguoc,mo)` → `MaCan(nền mờ,'MA')` | ba nấc lộ mặt ma. `nuoc=False` nếu đứng trên đất; `ten='hongai'` hoặc ma khác |
+| `Soi([dict(nv='hon',x=1285,y=478,s=1.75,loc='lanh',mo=T['mo']),dict(nv='ti',x=610,y=650,s=2.1,chim=False)],(phóng,x,y)đầu,cuối)` | bóng người dưới mặt giếng (nền `matgieng`): `mo` giây mở mắt, `ro` độ rõ (số hoặc hàm của t), `loc` lanh/thuong/am, `noi` vai đang nói |
+| `CanVat(nền mờ,lambda t: denbao(0,0,1),s=3)` | cận đồ vật; `lac` = đung đưa |
+| `NguoiKe()` | người kể lúc già bên đèn: mở chương, câu "biết trước tương lai", kết |
+| `Cat((0,g1),(T['x'],g2))` | gộp nhiều góc vào một mục |
+
+Lớp hiệu ứng `lop=[(tên,…)]`: `lua(x,y,s)` `khoi(x,y,s)` `tan(x,y)` tàn lửa · `domdom([(x,y,rộng,cao)…])` · `gon(x,y,r)` `nuoc([(x,y,dài)…])` · `suong(y)` · `la(số)` · `den(x,y,s)` đèn dầu sống. Mưa: `tren=lambda t:mua(t,.35)`. Quầng thở: `vang=(x,y,r,màu,độ)`. Tự viết góc máy riêng: hàm trả `(nền,giu(phóng,x,y),defs,svg,{})`.
+Đồ vật người cầm/chạm: tính cho tay chạm thật rồi xem ảnh; tập 1 từng bị hụt tay khỏi cái đèn.
+
+## Mặt ma
+1. Xa, tối, mặt cúi (`MaXa`). 2. Ngước lên; đom đóm tắt trước 0,5 giây; **mở mắt trùng đúng chữ báo hiệu** trong lời kể (`mo=M.chu('cất')-.05`). 3. Im lặng hẳn ~1 giây, cận mặt, ma cất tiếng (miệng theo giọng). 4. Tối đen ~1,3 giây, tiếng trầm, rồi sang cảnh yên.
+Khai báo trong `ma(M)`: `dict(mo=,goi=,toi=(từ,đến))`; tiếng nền và nhạc tự rút trước đó. Mỗi 5–7 phút nhiều nhất một lần lộ mặt; còn lại dùng bóng, tiếng, đồ vật tự chuyển. Chuyện kể quay lưng thì hình phải quay lưng.
+
+## Cử động sẵn có
+Thở, chớp mắt không đều, môi đổi 12 lần/giây theo độ to của giọng (đóng/mở, chưa theo từng âm), đầu gật nhẹ khi nói, lửa bập bùng, đèn lụi rồi bùng, xuồng dập dềnh (`xuongnguoi`). Không có bước chân thật: đi lại bằng trượt + nhún, quay cận mặt, hoặc cắt sang lúc đã tới nơi. Tránh cảnh ôm, vật lộn, chạy toàn thân; gợi bằng bóng, bàn tay, tiếng động.
+
+## Phụ đề
+Giữa đáy, cả câu hiện cùng lúc, mờ vào 0,1 giây, sớm hơn giọng 0,05 giây. Kể: trắng 39 px vừa. Thoại: kem 43 px, rất đậm nghiêng, trong “ ”, nhãn tên cam nhỏ phía trên (`ten` trong VAI). Nền ngày có dải tối phía sau. Câu > 66 ký tự tự xuống hai dòng; tốt hơn là tự ngắt bằng `|` ở chỗ nghỉ hơi. Phụ đề chép đúng lời đọc, kể cả từ địa phương.
+Tên kênh góc trên trái, tên truyện nhỏ bên dưới; ẩn lúc tối đen. `chu_man(M)` cho câu rào và mốc thời gian ("Ba năm sau"): `(từ,đến,[dòng…],y)`; đổi `y` (mặc định 190) khi chữ đè lên trăng hay mặt người.
+Mở đoạn bằng tối dần sáng mất ~0,9 giây: cảnh đầu nên dài trên 2 giây. Tắt cuối mất 1,5 giây: cảnh cuối phải vào trước lúc tắt ít nhất 1 giây.
+
+## Dựng
+Đoạn 1–5 phút (dài hơn thì file tạm quá lớn). Chạy `dung` ở chế độ nền. Đoạn giữa phim: `MO_DEN=TAT_DEN=False; DUOI=.6`. Cảnh đầu đoạn sau nên khác nền với cảnh cuối đoạn trước để chỗ nối không lộ. Dung lượng ~45 MB mỗi phút: kiểm tra ổ đĩa trước khi dựng phim dài.
