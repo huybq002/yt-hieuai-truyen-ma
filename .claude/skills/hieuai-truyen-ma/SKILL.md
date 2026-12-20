@@ -9,7 +9,7 @@ Người dùng không rành kỹ thuật. Nói tiếng Việt đơn giản, khô
 
 **Lần dùng đầu tiên:** hỏi tên kênh của người dùng rồi sửa `KENH` trong `engine/canh.py`; cho họ chọn giọng người kể (xem `references/giong-ancavn.md`).
 
-Phong cách chuẩn: hình phẳng viền đen, đầu to dễ thương, đêm tối có một nguồn sáng, kể chậm rãi, ít hù doạ. Xem `assets/anh-mau/` và `templates/vi-du-mien-bac/` trước khi dựng hình (chỉ gợi ý hay viết truyện thì chưa cần). Phong cách học từ kênh mẫu, nhưng **truyện, nhân vật, tên, hình, tiếng đều phải là của mình**.
+Phong cách chuẩn: hình phẳng viền đen, đầu to dễ thương, đêm tối có một nguồn sáng, kể chậm rãi; sợ bằng luật cụ thể, tiếng trước hình và nỗi chờ đợi, không bằng hù giật mình (xem `references/rung-ron.md`). Xem `assets/anh-mau/` và `templates/vi-du-mien-bac/` trước khi dựng hình (chỉ gợi ý hay viết truyện thì chưa cần). Phong cách học từ kênh mẫu, nhưng **truyện, nhân vật, tên, hình, tiếng đều phải là của mình**.
 
 ## Bộ đồ nghề
 `SK` = thư mục chứa file này. `PY=$(bash SK/scripts/tim_python.sh)`. Windows không có Git Bash thì chạy bằng PowerShell: `$PY="$env:USERPROFILE\.venvs\hieuai-truyen-ma\Scripts\python.exe"`, rồi `& $PY SK\scripts\tm.py …`. Mọi việc chạy qua một lệnh: `$PY SK/scripts/tm.py <lệnh>` (không có lệnh → in hướng dẫn; `kho` → người, nền, tiếng đang có).
@@ -22,6 +22,7 @@ Phong cách chuẩn: hình phẳng viền đen, đầu to dễ thương, đêm t
 | Góc máy, hiệu ứng, nhịp cắt, mặt ma, phụ đề | `references/dung-phim.md` |
 | Giọng từng vai, tạo giọng trên ancavn, credit | `references/giong-ancavn.md` |
 | Nhạc, tiếng động, âm lượng | `references/am-thanh.md` |
+| Làm truyện rùng rợn hơn, nguyên liệu ma gà/ma lai, từ ngữ vùng miền | `references/rung-ron.md` |
 | Soi lỗi trước khi giao | `references/tu-kiem.md` |
 
 Thiếu Python/Playwright: nói rõ thiếu gì và **hỏi trước** rồi mới chạy bộ cài: Mac `bash SK/setup.sh`, Windows `powershell -ExecutionPolicy Bypass -File SK\setup.ps1` (chỉ lấy từ npm, PyPI chính thức).

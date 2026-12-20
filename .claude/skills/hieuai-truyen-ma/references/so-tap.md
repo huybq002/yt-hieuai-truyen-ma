@@ -11,6 +11,9 @@ Gợi ý ngày 20/12/2026, dựa trên phân tích 21 tập kênh mẫu. Mọi c
 1. **Ngọn lửa xanh bãi sậy** – ma trơi · đồng chiêm Bắc Bộ, mùa gặt · cha–con gái · cú lật: ngọn lửa không dụ người đi lạc mà dẫn tới nấm mồ vô danh của người cha mất tích · điềm: cấm chạy khi gặp lửa, ngọn đèn bão tắt, con chó không chịu qua bờ ruộng.
 2. **Bát cháo ngoài ngõ** – cô hồn / ma đói, rằm tháng Bảy · miền Tây mùa nước nổi · bà–cháu · cú lật: một cô hồn mỗi năm đều đến đúng nhà bà và chưa lần nào ăn · điềm: rải cháo không gọi tên, đếm số chén, không ngoái lại.
 3. **Mật ong tháng chạp** – kiêng cữ rừng tràm U Minh, gác kèo ong · thầy–trò · cú lật: người thầy giữ luật kiêng vì từng phạm luật · điềm: không gọi tên ông Ba Mươi, không nói bậy, đếm kèo ong.
+4. **Chum trong xó tối** – ma gà · Lạng Sơn–Cao Bằng (Tày/Nùng) · mẹ chồng–nàng dâu · cú lật: cải táng thả con ma ra; điềm: nhà không mạng nhện, mắt trong vắt, quên cúng gà sống. (Mạnh nhất, nên làm trước nếu muốn rùng rợn; nguyên liệu trong `rung-ron.md`.)
+5. **Tiếng chim lợn** – ma lai · Tây Nguyên · kể từ phía người bị nghi · cú lật: ma có thật hay không đều không cứu được người bị làng nghi. (Rất nhạy cảm; phải câu rào kỹ, nhờ người địa phương duyệt.)
+6. **Ma nhà không đưa ra cửa** – ma nhà Hà Nhì/miền núi Bắc · thuê nhà · cú lật: chủ cũ để lại hồn ở nhà. (Nguồn mỏng, cần tra thêm.)
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
