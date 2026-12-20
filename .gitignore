@@ -1,3 +1,7 @@
 node_modules/
 __pycache__/
 .DS_Store
+
+# sản phẩm dựng (nặng, tạo lại được bằng tm.py dung)
+**/ra/
+*.mp4
