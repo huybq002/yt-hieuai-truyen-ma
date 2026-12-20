@@ -101,7 +101,7 @@
 [KỂ] Điều tôi nhớ nhất về chuyện ấy không phải cái chum, không phải tiếng nhai, cũng không phải bóng người sau lưng trong nước.
 [KỂ] Tôi nhớ bàn tay bà Vi. Bàn tay gầy khô bám xuống ván, kéo cả thân người và cái chân gãy qua một gian nhà. Tôi chưa từng thấy một thứ can đảm nào lặng lẽ như thế.
 
-[CẢNH 065 | 26:21] Nhiều năm sau. Cùng ngôi nhà sàn nửa lưng đồi, nay đã có cầu thang bê tông, có chiếc xe máy dựng gần cột. Trong sân, một cậu bé ba tuổi chạy lăng quăng. Thu già hơn, tóc điểm bạc, ngồi bên bậc thềm. Chiều xuống.
+[CẢNH 065 | 26:21] Ba năm sau. Cùng ngôi nhà sàn nửa lưng đồi, nay có cầu thang bê tông, xe máy dựng gần cột. Trong sân, một cậu bé ba tuổi chạy lăng quăng. Thu lớn hơn, tóc buộc gọn, ngồi bên bậc thềm. Chiều xuống. Lời kể là tiếng Thu lúc đã lớn tuổi, đọc phủ lên cảnh.
 [NHẠC] mo
 [KỂ] Bây giờ nghĩ lại, chuyện ấy đã hơn hai mươi năm. Nhung và anh Hải có thêm một thằng cu, giờ cũng đã lớn. Bé Nga đi học xa, làm cô giáo như tôi.
 [KỂ] Ngôi nhà vẫn nằm nửa lưng đồi. Nhà giờ nhiều mạng nhện lắm, Nhung chẳng quét cái nào.
