@@ -1,1 +1,1 @@
-tự tải ảnh và update environment để làm việc này
+check repo xem có sửa gì không
