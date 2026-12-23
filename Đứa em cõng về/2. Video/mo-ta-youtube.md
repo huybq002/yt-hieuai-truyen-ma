@@ -44,7 +44,7 @@ Truyện ma Tây Bắc: tôi cõng em gái về nhà giữa đêm sương. Nhưn
 
 ## Thẻ (tags)
 ```
-truyện ma, truyện ma kinh dị, truyện ma tây bắc, truyện ma vùng cao, truyện ma miền núi, truyện ma hoạt hình, truyện ma có thật, truyện ma đêm khuya, nghe truyện ma, kể chuyện ma, chuyện tâm linh, truyện kinh dị, ma huýt sáo, huýt sáo ban đêm, truyện ma dân gian, truyện ma bản làng, hoạt hình ma, đứa em cõng về
+truyện ma, truyện ma kinh dị, truyện ma tây bắc, truyện ma vùng cao, truyện ma miền núi, truyện ma hoạt hình, truyện ma đêm khuya, nghe truyện ma, kể chuyện ma, chuyện tâm linh, truyện kinh dị, ma huýt sáo, huýt sáo ban đêm, truyện ma dân gian, truyện ma bản làng, hoạt hình ma, đứa em cõng về
 ```
 
 ## Prompt ảnh bìa
