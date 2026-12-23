@@ -1,0 +1,22 @@
+# Tiến độ
+
+- Loại ma: ma huýt sáo (hư cấu, dựa trên tục kiêng huýt sáo)
+- Vùng – thời kỳ – mùa: bản người Mông vùng cao Tây Bắc, khoảng 50 năm trước, cuối đông
+- Tình cảm: anh em, ân hận
+- Người kể: Páo, kể hồi tưởng
+- Thời lượng đích: 35 phút (bản hiện tại ước khoảng 30 phút)
+- Chế độ: chờ duyệt kịch bản
+
+## Việc
+- [x] 1. Ý tưởng
+- [x] 2. Dàn ý + kiểm chứng (`1. Truyện/00-dan-y.md`)
+- [x] 3. Kịch bản (`1. Truyện/kich-ban.md`)
+- [x] 4. Bộ sản xuất (`bo-san-xuat.md`, `loi-doc-sach.md`)
+- [ ] 5. Đoạn thử 30 giây bằng giọng nháp
+- [ ] 6. Giọng thật
+- [ ] 7. Dựng từng đoạn
+- [ ] 8. Ghép, tự soi, giao
+
+## Ghi chú
+- Chưa vẽ nền, trang phục Mông (tra ảnh trước). Chưa chốt giọng người kể, bà, ông Sử.
+- Kiểm chứng còn thiếu: lễ gọi hồn, trang phục.
