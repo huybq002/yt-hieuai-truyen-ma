@@ -64,7 +64,7 @@ Lấy 30 giây mở đầu của kịch bản, không dựng dài hơn khi chưa
 `xem` → sửa → `dung` (chạy nền; khoảng 2–5 phút máy cho mỗi phút phim, cảnh soi nước chậm nhất). `dung` tự chạy tự soi. Mắt mình phải xem bảng ảnh: máy không biết nhân vật cầm hụt cái đèn hay cười lúc đang khóc. Sửa hết mục "Cần sửa" rồi mới sang đoạn sau.
 
 ### 6. Ghép và giao
-`tm.py ghep "<thư mục tập>"` nối các đoạn, chỉnh âm lượng một lần cho cả phim, ra `2. Video/`. Soi theo `tu-kiem.md`. Giao video + mô tả YouTube + bảng nhân vật; nói thẳng chỗ chưa ổn và chỗ cần tai người nghe.
+`tm.py ghep "<thư mục tập>"` nối các đoạn, chỉnh âm lượng một lần cho cả phim, ra `2. Video/`. Soi theo `tu-kiem.md`. **Chỉ giao bản 1080p, không sinh bản 720p** (luật người dùng đặt). File gốc quá nặng để gửi thì nén lại vẫn giữ 1920×1080: `ffmpeg -i <phim>.mp4 -c:v libx264 -crf 23 -tune animation -pix_fmt yuv420p -c:a copy -movflags +faststart <bản giao>.mp4`. Giao video + mô tả YouTube + bảng nhân vật; nói thẳng chỗ chưa ổn và chỗ cần tai người nghe.
 
 ### 7. Làm giàu kho
 Nhân vật, nền, đồ vật mới dùng được cho tập khác thì chuyển vào `engine/` (nhanvat.py, canh.py, nen.py), vẽ lại bảng bằng `python engine/bang.py`, ghi vào `so-tap.md`. Sửa engine xong phải dựng lại thử `templates/vi-du-mien-bac` (chép ra chỗ khác, giọng nháp) để chắc không hỏng tập cũ. Người dùng chê điều gì thì ghi luật mới vào đúng file references để tập sau không lặp lại.
