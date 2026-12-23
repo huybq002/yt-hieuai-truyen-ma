@@ -1,3 +1,6 @@
 node_modules/
 __pycache__/
 .DS_Store
+
+# nhật ký tạm của plugin hezbit (theo từng phiên)
+.claude/hezbit/
