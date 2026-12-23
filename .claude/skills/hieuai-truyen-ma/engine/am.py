@@ -42,9 +42,10 @@ def duong(lop,bang,cot,len_,xuong):
     return db(d)*(d>-75)
 # ---------- tiếng thu thật CC0 (assets/am-thanh, xem NGUON.md); thiếu tệp thì dùng tiếng tự tổng hợp ----------
 KHO_MO=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','assets','am-thanh')
+KHO_TAP=os.path.join(os.path.dirname(os.getcwd()),'am-thanh')  # tiếng tìm riêng theo kịch bản của tập (3. Dựng/am-thanh), ưu tiên hơn tiếng của skill
 def thu(ten):
-    f=os.path.join(KHO_MO,ten+'.ogg')
-    if not os.path.exists(f): return None
+    f=next((f for f in(os.path.join(K,ten+'.ogg') for K in(KHO_TAP,KHO_MO)) if os.path.exists(f)),None)
+    if not f: return None
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float)
     k=min(int(.008*SR),len(x)//4); x[:k]*=np.linspace(0,1,k); x[-k:]*=np.linspace(1,0,k); return x/(np.abs(x).max()+1e-9)
 def vong(x,rms):
@@ -146,6 +147,10 @@ for m in MA:
     if G is not None: dat_(SFX,whoosh(1.0,180,900,2.4),G-.85,.10); dat_(SFX,tram(95,38,2.6),G,.21); dat_(SFX,bp(R.standard_normal(int(1.1*SR)),300,1400)*np.exp(-np.linspace(0,7,int(1.1*SR))),G,.05)
     if im is not None: dat_(SFX,whoosh(1.1,300,1600,3),im-1.12,.06)
     if toi: dat_(SFX,tram(80,34,2.2),toi[0]-.02,.22)
+for f_ in sorted(os.listdir(KHO_TAP)) if os.path.isdir(KHO_TAP) else []:
+    ten,duoi=os.path.splitext(f_)
+    if duoi=='.ogg' and not ten.startswith('nhac-') and ten not in('de','gio','lua'):
+        KHO[ten]=((lambda x_:lambda **k:x_)(thu(ten)),KHO[ten][1] if ten in KHO else .10,ten+' (của tập)')
 for c in (doan.tieng(M) if hasattr(doan,'tieng') else []): c=list(c); k=c.pop() if isinstance(c[-1],dict) else {}; keu(c[0],c[1],*c[2:],**k)
 SFX=vang(SFX,1.5,.22,3800)
 # ---- nhạc: drone trầm → căng → im lặng → đàn gảy buồn + nền ấm
@@ -173,6 +178,14 @@ if dung(3,NHAC,'dan'): # đàn gảy: câu nhạc tự đi quanh thang âm, mỗ
             k=int(np.clip(k+R.choice([-2,-1,-1,1,1,2]),0,7)); l=float(R.choice([1.0,1.2,1.3,1.5,2.2,2.6])); dat_(DAN,gay(THANG[k]),q,.034,.18 if l>1.3 else -.18); q+=l
         i=1
     NH+=vang(DAN,2.6,.40,3600)*A2('dan')
+# ---- nhạc nguồn mở của tập: nhac-<kiểu>.ogg thay nhạc tổng hợp ở các cảnh dùng kiểu đó, khớp theo độ to nhạc tổng hợp
+phu=np.zeros(N); them_=Z((2,N))
+for kieu in NHAC:
+    x=thu('nhac-'+kieu)
+    if x is None or not dung(3,{k:({'f':0} if k==kieu else {}) for k in NHAC},'f'): continue
+    A=duong('f',{k:({'f':0} if k==kieu else {}) for k in NHAC},3,1.4,1.0); A=np.clip(A,0,1); o=A>.9
+    r=np.sqrt(np.mean(NH[:,o]**2)) if o.any() else 0; phu=np.maximum(phu,A); them_+=vong(x,r if r>1e-4 else .02)*A
+NH=NH*(1-phu)+them_
 # ---- né giọng (hạ nhạc khi có lời) và trộn
 V=np.load(RA+'/thoai.npy').astype(float)[:,:N]; e=np.sqrt(sosfilt(butter(1,4,'low',fs=SR,output='sos'),V.mean(0)**2).clip(0)); co=np.clip(e/(.16*np.percentile(e,97)),0,1); co=sosfiltfilt(butter(1,1.6,'low',fs=SR,output='sos'),co).clip(0,1)
 NH*=1-.42*co; NEN*=1-.28*co

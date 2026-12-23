@@ -2,6 +2,9 @@
 
 `tm.py dung`/`soi` ghi `ra/SOI.md`. Rồi tự xem bảng ảnh `xem` (và 6–8 ảnh liên tiếp quanh lúc ma hiện: `xem <đoạn> 28.8 29.4 30 30.1 30.2 30.6`).
 
+**Trước khi dựng**
+- [ ] Đã đọc hết kịch bản và tìm nhạc, hiệu ứng nguồn mở hợp với nó (am-thanh.md); có `3. Dựng/am-thanh/NGUON.md`, mục nào dùng tiếng skill thì đã ghi
+
 **Đo bằng máy**
 - [ ] Không góc máy > 5,6 giây; không khung đứng yên ngoài chỗ tối cố ý
 - [ ] Phụ đề lệch ≤ 0,2 giây, không dòng nào hiện < 0,7 giây

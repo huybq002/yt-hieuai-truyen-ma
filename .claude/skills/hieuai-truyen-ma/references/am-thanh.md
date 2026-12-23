@@ -1,6 +1,16 @@
 # Nhạc, tiếng động, âm lượng
 
-Nhạc tự tổng hợp trong `engine/am.py`. Tiếng nền và hiệu ứng ưu tiên bản thu **CC0** trong `assets/am-thanh/` (nguồn ghi ở `NGUON.md`); thêm tiếng mới chỉ lấy giấy phép CC0, ghi nguồn. Không lấy nhạc hay tiếng của kênh khác. Thứ tự quan trọng: **giọng > im lặng > tiếng động > nhạc**.
+Nhạc: bản nguồn mở của tập nếu có, không thì tự tổng hợp trong `engine/am.py`. Tiếng nền và hiệu ứng ưu tiên bản thu **CC0** trong `assets/am-thanh/` (nguồn ghi ở `NGUON.md`); thêm tiếng mới chỉ lấy giấy phép CC0, ghi nguồn. Không lấy nhạc hay tiếng của kênh khác. Thứ tự quan trọng: **giọng > im lặng > tiếng động > nhạc**.
+
+## Tìm âm thanh theo kịch bản (bắt buộc trước khi dựng video)
+1. Đọc hết `1. Truyện/kich-ban.md`. Lập bảng: đoạn/cảnh → cảm xúc (kiểu nhạc), không gian (tiếng nền), hiệu ứng được nhắc.
+2. Với mỗi mục, tìm bản nguồn mở hợp với truyện (vùng miền, nhạc cụ, không khí). Chỉ lấy CC0 (hoặc giấy phép cho dùng kiếm tiền mà người dùng đã đồng ý ghi công). Kho đã dùng được: FSD50K trên huggingface.co (lọc CC0). Không lấy nhạc, tiếng của kênh khác; giấy phép không rõ thì bỏ.
+3. Lưu vào `3. Dựng/am-thanh/` của tập (tiếng riêng của tập, ưu tiên hơn tiếng skill) và ghi `NGUON.md` cùng chỗ: tệp, đường dẫn gốc, tên, người đăng, giấy phép.
+   - Hiệu ứng: `<tên>.ogg` (trùng tên trong `tm.py kho` thì thay tiếng đó, tên mới thì gọi được trong `tieng(M)`).
+   - Tiếng nền lặp: `de.ogg`, `gio.ogg`, `lua.ogg`.
+   - Nhạc nền lặp: `nhac-mo.ogg`, `nhac-tram.ogg`, `nhac-cang.ogg`, `nhac-am.ogg`, `nhac-am_nhe.ogg`.
+4. Mục nào không tìm được bản hợp → dùng tiếng sẵn của skill (`assets/am-thanh/` hoặc tổng hợp).
+5. Khi giao, nói rõ mục nào lấy mới, mục nào dùng của skill. Máy không nghe được nên nhờ người dùng nghe xem có hợp không.
 
 ## Khai trong danh sách cảnh (cột 3, 4; bỏ trống = giữ như cảnh trước)
 - Không gian: `dem_nuoc` dế, ếch, nước vỗ · `dem` · `rung_dem` · `trong_nha` lửa lách tách · `nha_den` trong nhà đèn dầu · `ngay` `ngay_nuoc` chim, gió · `ngay_mua` · `mua_dem` · `im`. Thêm riêng: `AMB_THEM={'ten':dict(de=-6,gio=0)}` (lớp: de nuoc lua mua muato gio chim).
