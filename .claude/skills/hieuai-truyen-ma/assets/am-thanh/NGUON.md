@@ -13,3 +13,13 @@ Lấy từ bộ FSD50K (https://huggingface.co/datasets/Fhrozen/FSD50k), các đ
 | buoc.ogg | https://freesound.org/s/166510/ | dirt/gravel footstep 2 | Yoyodaman234 |
 | cu.ogg | https://freesound.org/s/164651/ | Hoot_1.wav | Adam_N |
 | cho.ogg | https://freesound.org/s/54545/ | distant_dog.wav | Heigh-hoo |
+| chieng.ogg | https://freesound.org/s/98494/ | H001_Gong.wav | tec studios |
+| gru.ogg | https://freesound.org/s/268019/ | Crow and Dog.wav | luckylittleraven |
+| ga.ogg | https://freesound.org/s/268018/ | Rooster - single cry.wav | luckylittleraven |
+| ho.ogg | https://freesound.org/s/272029/ | Male cough | aldenroth2 |
+| tat.ogg | https://freesound.org/s/33941/ | Slap.wav | scarbelly25 |
+| khuc.ogg | https://freesound.org/s/257926/ | Bones Crack.wav | Kane53126 |
+| xeo.ogg | https://freesound.org/s/213802/ | burning-fire-steam.wav | laribum |
+| khen.ogg | https://freesound.org/s/148845/ | bamboo flute | iluppai |
+| tho.ogg | https://freesound.org/s/252222/ | heavy sigh.wav | Reitanna |
+| cao.ogg | https://freesound.org/s/63538/ | squeak.wav | florian_reinke |

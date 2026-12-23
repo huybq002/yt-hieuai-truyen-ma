@@ -25,6 +25,7 @@ def cat_lang(x,sr,tran=.012):
     return x[max(0,ix[0]-int(.03*sr)):ix[-1]+int(.08*sr)] if len(ix) else x
 def main():
     d=Path(sys.argv[1]); giong=dict(a.split('=',1) for a in sys.argv[2:])
+    sys.path[:0]=[str(d.resolve()),str(d.resolve().parent)]
     sp=importlib.util.spec_from_file_location('doan',d/'doan.py'); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
     ra=d/'giong'; ra.mkdir(exist_ok=True); tts=mo_hinh(); sr=tts.sample_rate
     for v in dict.fromkeys(x[0] for x in m.LOI):
