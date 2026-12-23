@@ -99,10 +99,18 @@ def _mo(f=520): n=int(.35*SR);d=np.arange(n)/SR; return np.sin(2*np.pi*f*d)*np.e
 def _chuong(f=392): n=int(4.5*SR);d=np.arange(n)/SR; return sum(a*np.sin(2*np.pi*f*k*d+i)*np.exp(-d*c) for i,(k,a,c) in enumerate(((1,1,.9),(2.01,.6,1.4),(2.74,.45,1.9),(4.1,.3,2.8),(5.4,.2,4))))*np.minimum(1,d/.003)/2
 def _sam(dai=3.2): n=int(dai*SR);d=np.linspace(0,1,n); return lp(R.standard_normal(n),170)*4*np.exp(-d*3.5)*(1+.7*np.sin(d*31)*np.sin(d*13))*np.minimum(1,d/.02)
 def _tum(): n=int(.9*SR);d=np.arange(n)/SR; return bp(R.standard_normal(n),250,1800)*np.exp(-d*6)+tram(120,60,.9)[:n]*.6
+def _huyt(hut=False,f=1400,dai=1.0): # ba nốt huýt sáo: cao, cao hơn, thả xuống; hut=True thì nốt cuối đứt thành hơi
+    ra=[]
+    for i,(k,l) in enumerate(((1.0,.34),(1.26,.34),(.84,.72))):
+        n=int(l*dai*SR);d=np.arange(n)/SR; u=d/(l*dai); ph=2*np.pi*np.cumsum(f*k*(1+.012*np.sin(2*np.pi*5.5*d)-.05*np.exp(-d*30)))/SR
+        x=(np.sin(ph)+.06*np.sin(2*ph))*np.minimum(1,d/.03)*np.minimum(1,(1-u)*8)+.03*bp(R.standard_normal(n),900,3200)
+        if hut and i==2: x*=np.clip(1-(u-.12)*6,0,1); x+=.35*bp(R.standard_normal(n),900,4000)*np.sin(np.pi*np.clip((u-.1)/.6,0,1))
+        ra+=[x,np.zeros(int(.05*SR))]
+    return np.concatenate(ra)
 KHO={ # tên: (hàm, độ to mặc định, giải thích)
  'giot':(giot,.10,'giọt nước'),'sot':(sot,.05,'mền, áo, lá sột soạt'),'whoosh':(lambda dai=1,a=180,b=900,k=2.4:whoosh(dai,a,b,k),.10,'gió hút / lướt'),'tram':(lambda f0=80,f1=36,dai=2.2:tram(f0,f1,dai),.18,'tiếng trầm giật mình'),
  'cheo':(_cheo,.045,'mái chèo khua'),'ket':(ket,.045,'tre, võng, cửa cọt kẹt'),'queo':(_queo,.07,'quẹt diêm, lửa bén'),'gio_lua':(lambda:whoosh(1.5,160,520,1),.20,'gió lùa tắt đèn'),'buoc':(_buoc,.12,'bước chân sàn gỗ/đất'),'go':(_go,.10,'gõ cửa, gõ gỗ'),
- 'mo':(_mo,.09,'mõ'),'chuong':(_chuong,.06,'chuông đồng'),'sam':(_sam,.16,'sấm xa'),'tum':(_tum,.16,'rơi xuống nước')}
+ 'mo':(_mo,.09,'mõ'),'chuong':(_chuong,.06,'chuông đồng'),'sam':(_sam,.16,'sấm xa'),'tum':(_tum,.16,'rơi xuống nước'),'huyt':(_huyt,.12,'huýt sáo ba nốt')}
 def keu(ten,t,g=None,pan=0,**k):
     if ten not in KHO: raise SystemExit(f'Không có tiếng “{ten}” – có: {list(KHO)}')
     f,g0,_=KHO[ten]; dat_(SFX,f(**k),t,g0 if g is None else g,pan)

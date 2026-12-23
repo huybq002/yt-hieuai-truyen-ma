@@ -4,3 +4,9 @@ __pycache__/
 
 # nhật ký tạm của plugin hezbit (theo từng phiên)
 .claude/hezbit/
+
+# sản phẩm dựng (tạo lại được bằng tm.py)
+*.mp4
+**/3. Dựng/**/ra/
+**/3. Dựng/**/giong-nhap/
+**/3. Dựng/nen/

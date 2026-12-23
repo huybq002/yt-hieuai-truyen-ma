@@ -12,7 +12,7 @@
 - [x] 2. Dàn ý + kiểm chứng (`1. Truyện/00-dan-y.md`)
 - [x] 3. Kịch bản (`1. Truyện/kich-ban.md`)
 - [x] 4. Bộ sản xuất (`bo-san-xuat.md`, `loi-doc-sach.md`)
-- [ ] 5. Đoạn thử 30 giây bằng giọng nháp
+- [ ] 5. Đoạn thử 30 giây bằng giọng nháp — đã dựng (giọng nháp VieNeu), CHỜ DUYỆT; trang phục, nhà Mông chưa đối chiếu ảnh thật
 - [ ] 6. Giọng thật
 - [ ] 7. Dựng từng đoạn
 - [ ] 8. Ghép, tự soi, giao
