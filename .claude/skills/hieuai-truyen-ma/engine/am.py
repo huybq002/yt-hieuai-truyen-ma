@@ -1,6 +1,6 @@
 """Nhạc nền + tiếng động TỰ TỔNG HỢP (không dùng âm thanh của ai), trộn với thoại → ra/mix.wav và các lớp ra/gi_*.wav
 Tự suy từ doan.py: cột 3–4 của mỗi cảnh = không gian tiếng + kiểu nhạc; ma(M) = lúc ma mở mắt/cất tiếng; tieng(M) = tiếng động đúng lúc; chinh_am(M) = chỉnh tay."""
-import numpy as np,json
+import numpy as np,json,os,subprocess
 from scipy.signal import butter,sosfilt,sosfiltfilt,fftconvolve
 from scipy.io import wavfile
 from nap import doan,tap,RA,lay
@@ -40,6 +40,19 @@ def duong(lop,bang,cot,len_,xuong):
     for k in (lop,nhom):
         for m in LECH.get(k,[]): a,b=zip(*m); d=d+np.interp(tt,a,b)
     return db(d)*(d>-75)
+# ---------- tiếng thu thật CC0 (assets/am-thanh, xem NGUON.md); thiếu tệp thì dùng tiếng tự tổng hợp ----------
+KHO_MO=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','assets','am-thanh')
+def thu(ten):
+    f=os.path.join(KHO_MO,ten+'.ogg')
+    if not os.path.exists(f): return None
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float)
+    k=min(int(.008*SR),len(x)//4); x[:k]*=np.linspace(0,1,k); x[-k:]*=np.linspace(1,0,k); return x/(np.abs(x).max()+1e-9)
+def vong(x,rms):
+    """lặp một đoạn nền cho hết phim (nối chồng mờ 1 giây), hai tai lệch nhau cho rộng; đỉnh lẻ được nén mềm để không rè"""
+    k=min(SR,len(x)//4); x=sosfilt(butter(2,90,'high',fs=SR,output='sos'),x); doan=x[:-k].copy(); doan[:k]=x[:k]*np.sqrt(np.linspace(0,1,k))+x[-k:]*np.sqrt(np.linspace(1,0,k))
+    y=np.tile(doan,N//len(doan)+2)[:N]*rms/(np.sqrt(np.mean(doan**2))+1e-9); y=rms*6*np.tanh(y/(rms*6))
+    return np.stack([y,np.roll(y,len(doan)//2)])
+NEN_THU={l:thu(l) for l in('de','gio','lua')}
 # ---------- con ma: im bặt rồi mới tới ----------
 for m in MA:
     G,im,toi=m.get('mo'),m.get('goi'),m.get('toi'); sau=toi[1] if toi else (im or G)+3
@@ -55,7 +68,8 @@ A_=lambda l:duong(l,AMB,2,.18,.12)
 # ---- nền đêm: dế + ếch nhái + nước vỗ
 def de(f,k,rate,seed):
     r=np.random.default_rng(seed); p=(tt*rate)%1; xung=(np.sin(2*np.pi*tt*k)>.1)*np.clip(1-abs(p-.3)/.28,0,1); return np.sin(2*np.pi*f*tt+.4*np.sin(2*np.pi*tt*31))*xung*(.75+.25*np.sin(2*np.pi*tt*.13+seed))
-if dung(2,AMB,'de'):
+if NEN_THU['de'] is not None and dung(2,AMB,'de'): NEN+=vong(NEN_THU['de'],.006)*A_('de')
+elif dung(2,AMB,'de'):
     dem=np.stack([de(4250,42,1.35,1)*.8+de(4730,55,.9,2)*.35,de(4380,45,1.2,3)*.6+de(4900,50,1.05,4)*.5])*.012
     ech=Z((2,N)); t=.3
     while t<TG and lay('ECH',True):
@@ -70,13 +84,15 @@ if dung(2,AMB,'nuoc'):
     while t<TG-1:
         n=int(R.uniform(.7,1.3)*SR); d=np.linspace(0,1,n); y=bp(R.standard_normal(n),R.uniform(250,450),R.uniform(900,1500))*np.sin(np.pi*d)**2; dat_(nuoc,y*.022,t,1,R.uniform(-.7,.7)); t+=R.uniform(.5,1.2)
     NEN+=nuoc*A_('nuoc')
-if dung(2,AMB,'lua'):
+if NEN_THU['lua'] is not None and dung(2,AMB,'lua'): NEN+=vong(NEN_THU['lua'],.009)*A_('lua')
+elif dung(2,AMB,'lua'):
     lu=lp(nhieu_hong(N),260)*.016*(1+.5*np.sin(2*np.pi*tt*.7)); cr=Z((2,N)); t=0
     while t<TG: n=int(R.uniform(.004,.02)*SR); y=bp(R.standard_normal(n+200),1400,7000)[:n]*np.exp(-np.linspace(0,6,n)); dat_(cr,y*R.uniform(.02,.11),t,1,R.uniform(-.5,.3)); t+=R.exponential(.11)
     NEN+=(np.stack([lu,lu])+cr)*A_('lua')
 if dung(2,AMB,'mua'): NEN+=(np.stack([hp(nhieu_hong(N),1200),hp(nhieu_hong(N),1200)])*.024+np.stack([bp(nhieu_hong(N),200,700),bp(nhieu_hong(N),200,700)])*.014*(1+.5*np.sin(2*np.pi*tt*.17)))*A_('mua')
 if dung(2,AMB,'muato'): NEN+=(np.stack([hp(nhieu_hong(N),700),hp(nhieu_hong(N),700)])*.05+np.stack([lp(nhieu_hong(N),300)]*2)*.03*(1+.4*np.sin(2*np.pi*tt*.11)))*A_('muato')
-if dung(2,AMB,'gio'):
+if NEN_THU['gio'] is not None and dung(2,AMB,'gio'): NEN+=vong(NEN_THU['gio'],.012)*A_('gio')
+elif dung(2,AMB,'gio'):
     w=1+.6*np.sin(2*np.pi*tt*.09)+.4*np.sin(2*np.pi*tt*.23+1); NEN+=np.stack([bp(nhieu_hong(N),180,620),bp(nhieu_hong(N),220,700)])*.022*w.clip(.15)*A_('gio')
 if dung(2,AMB,'chim'):
     ch=Z((2,N)); t=.4
@@ -111,6 +127,9 @@ KHO={ # tên: (hàm, độ to mặc định, giải thích)
  'giot':(giot,.10,'giọt nước'),'sot':(sot,.05,'mền, áo, lá sột soạt'),'whoosh':(lambda dai=1,a=180,b=900,k=2.4:whoosh(dai,a,b,k),.10,'gió hút / lướt'),'tram':(lambda f0=80,f1=36,dai=2.2:tram(f0,f1,dai),.18,'tiếng trầm giật mình'),
  'cheo':(_cheo,.045,'mái chèo khua'),'ket':(ket,.045,'tre, võng, cửa cọt kẹt'),'queo':(_queo,.07,'quẹt diêm, lửa bén'),'gio_lua':(lambda:whoosh(1.5,160,520,1),.20,'gió lùa tắt đèn'),'buoc':(_buoc,.12,'bước chân sàn gỗ/đất'),'go':(_go,.10,'gõ cửa, gõ gỗ'),
  'mo':(_mo,.09,'mõ'),'chuong':(_chuong,.06,'chuông đồng'),'sam':(_sam,.16,'sấm xa'),'tum':(_tum,.16,'rơi xuống nước'),'huyt':(_huyt,.12,'huýt sáo ba nốt')}
+for ten,g0,mo_ta in(('go',.10,'gõ cửa, gõ gỗ'),('ket',.045,'cửa gỗ cọt kẹt'),('buoc',.12,'bước chân đất sỏi'),('sam',.16,'sấm xa'),('cu',.07,'cú kêu'),('cho',.08,'chó sủa xa')):
+    x_=thu(ten)
+    if x_ is not None: KHO[ten]=((lambda x_:lambda **k:x_)(x_),g0,mo_ta+' (thu thật, CC0)')
 def keu(ten,t,g=None,pan=0,**k):
     if ten not in KHO: raise SystemExit(f'Không có tiếng “{ten}” – có: {list(KHO)}')
     f,g0,_=KHO[ten]; dat_(SFX,f(**k),t,g0 if g is None else g,pan)

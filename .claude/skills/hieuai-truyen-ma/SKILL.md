@@ -54,6 +54,7 @@ Lấy 30 giây mở đầu của kịch bản, không dựng dài hơn khi chưa
 `tm.py nhap` → `nen` (nếu có nền mới) → `xem` (nhìn bảng ảnh, sửa tới khi ổn) → `dung` (30 giây mất 1–3 phút máy; đoạn dài hơn thì dùng `nhanh` để xem trước). Gửi kèm `tm.py dem` (credit). **Dừng chờ duyệt.** Nói rõ giọng nháp là giọng máy, chỉ để xem truyện và hình.
 
 ### 4. Giọng thật
+**Người dùng đã chốt giọng VieNeu** (miễn phí, Apache-2.0, dùng được cho video kiếm tiền): chạy `python scripts/giong_vieneu.py <đoạn> KE="Thiện Minh" …` (môi trường có `vieneu`), rồi `tm.py chep`. Không cần hỏi về ancavn hay credit. Chỉ dùng cách dưới đây khi họ đổi ý.
 `tm.py loi` ghi sẵn lời từng vai. Tạo theo `giong-ancavn.md`, lưu `giong/<VAI>.mp3`, rồi `tm.py chep`. Lời khớp dưới 0,9 thì nghe/đọc lại chữ trước khi dựng.
 
 ### 5. Dựng từng đoạn

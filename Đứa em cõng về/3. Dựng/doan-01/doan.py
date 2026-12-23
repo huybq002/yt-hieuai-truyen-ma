@@ -96,6 +96,6 @@ def canh(M):
         (c('Vì muốn')-.2,g_nuong,'dem','am'),(c('phải kể')-.1,g_gia_ke,'nha_den','am'),(c('Từ cái tát')-.2,g_lung,'nha_den','im')]
 def tieng(M):
     c=M.cau
-    return [('huyt',.25,.14,-.1),('huyt',T['dap'],.045,.6,dict(f=1400)),('sot',c('Vai nó')+.3,.05),('sot',c('Nó bò')+.2,.05),
+    return [('huyt',.25,.14,-.1),('cu',c('Rồi từ ngoài')-.35,.035,-.6),('huyt',T['dap'],.045,.6,dict(f=1400)),('sot',c('Vai nó')+.3,.05),('sot',c('Nó bò')+.2,.05),
             ('tram',T['anh']+.75,.14),('tram',T['cuoi']-.45,.10)]
 def chu_man(M): return [(.5,5.6,['Truyện hư cấu, sáng tác để giải trí. Nhân vật, sự việc và luật về ma không có thật.','Địa danh, phong tục chỉ được dùng làm bối cảnh.'])]

@@ -21,4 +21,5 @@
 - Chưa vẽ nền, trang phục Mông (tra ảnh trước). Chưa chốt giọng người kể, bà, ông Sử.
 - Kiểm chứng còn thiếu: lễ gọi hồn, trang phục.
 
-- Đoạn 1/21 đã dựng trọn bằng giọng nháp (82 giây). Chờ chốt giọng thật.
+- Đoạn 1/21 đã dựng trọn bằng giọng nháp (82 giây).
+- Giọng đã chốt: VieNeu. Âm nền/hiệu ứng: bản CC0 (FSD50K). Đoạn 1 dựng lại xong (82 giây), tiếp theo: đoạn 2–21.

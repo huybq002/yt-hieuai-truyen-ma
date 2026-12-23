@@ -1,6 +1,6 @@
 # Nhạc, tiếng động, âm lượng
 
-Tất cả tự tổng hợp trong `engine/am.py`; không lấy nhạc hay tiếng của kênh khác. Thứ tự quan trọng: **giọng > im lặng > tiếng động > nhạc**.
+Nhạc tự tổng hợp trong `engine/am.py`. Tiếng nền và hiệu ứng ưu tiên bản thu **CC0** trong `assets/am-thanh/` (nguồn ghi ở `NGUON.md`); thêm tiếng mới chỉ lấy giấy phép CC0, ghi nguồn. Không lấy nhạc hay tiếng của kênh khác. Thứ tự quan trọng: **giọng > im lặng > tiếng động > nhạc**.
 
 ## Khai trong danh sách cảnh (cột 3, 4; bỏ trống = giữ như cảnh trước)
 - Không gian: `dem_nuoc` dế, ếch, nước vỗ · `dem` · `rung_dem` · `trong_nha` lửa lách tách · `nha_den` trong nhà đèn dầu · `ngay` `ngay_nuoc` chim, gió · `ngay_mua` · `mua_dem` · `im`. Thêm riêng: `AMB_THEM={'ten':dict(de=-6,gio=0)}` (lớp: de nuoc lua mua muato gio chim).
