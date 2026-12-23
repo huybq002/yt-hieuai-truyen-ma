@@ -12,7 +12,7 @@
 - [x] 2. Dàn ý + kiểm chứng (`1. Truyện/00-dan-y.md`)
 - [x] 3. Kịch bản (`1. Truyện/kich-ban.md`)
 - [x] 4. Bộ sản xuất (`bo-san-xuat.md`, `loi-doc-sach.md`)
-- [ ] 5. Đoạn thử 30 giây bằng giọng nháp — đã dựng (giọng nháp VieNeu), CHỜ DUYỆT; trang phục, nhà Mông chưa đối chiếu ảnh thật
+- [x] 5. Đoạn thử 30 giây bằng giọng nháp — người dùng đã duyệt (đã sửa tiếng rè)
 - [ ] 6. Giọng thật
 - [ ] 7. Dựng từng đoạn
 - [ ] 8. Ghép, tự soi, giao
@@ -20,3 +20,5 @@
 ## Ghi chú
 - Chưa vẽ nền, trang phục Mông (tra ảnh trước). Chưa chốt giọng người kể, bà, ông Sử.
 - Kiểm chứng còn thiếu: lễ gọi hồn, trang phục.
+
+- Đoạn 1/21 đã dựng trọn bằng giọng nháp (82 giây). Chờ chốt giọng thật.
