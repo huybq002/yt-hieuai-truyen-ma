@@ -32,10 +32,15 @@ def do(f): s=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',f,'-af','eb
 def master(vao,ra):
     g=-14-do(vao)
     for _ in range(4): # bù dần tới đúng −14 LUFS
-        ch(['ffmpeg','-y','-v','error','-i',vao,'-af',f'volume={g:.2f}dB,aresample=192000,alimiter=limit=0.82:attack=4:release=90:level=false,aresample=48000','-c:a','pcm_s24le',ra]); l=do(ra)
+        ch(['ffmpeg','-y','-v','error','-i',vao,'-af',f'volume={g:.2f}dB,aresample=192000,alimiter=limit=0.82:attack=10:release=200:asc=1:level=false,aresample=48000','-c:a','pcm_s24le',ra]); l=do(ra)
         if abs(l+14)<.15: break
         g+=-14-l
-    print(f'độ to {l:.1f} LUFS')
+    ep=ep_dinh(vao,g); print(f'độ to {l:.1f} LUFS | bộ chặn đỉnh phải ép {ep:.1f}% thời lượng'+(' – DỄ BỊ RÈ, xem references/am-thanh.md' if ep>1 else ''))
+def ep_dinh(f,g):
+    """% số khúc 10 ms mà sau khi bù g dB đỉnh vượt trần hơn 1,5 dB (bộ chặn phải ép mạnh → rè)"""
+    import numpy as np
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','2','-ar','48000','-f','f32le','-'],capture_output=True).stdout,np.float32)
+    n=len(x)//960; a=np.abs(x[:n*960]).reshape(n,960).max(1)*10**(g/20); return 100*float((a>.82*10**(1.5/20)).mean())
 def xoa(f):
     try: os.remove(f)
     except PermissionError: sys.exit('File đang mở ở chương trình khác, đóng video rồi chạy lại: '+f)

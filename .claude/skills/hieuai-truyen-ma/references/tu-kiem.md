@@ -7,6 +7,7 @@
 - [ ] Phụ đề lệch ≤ 0,2 giây, không dòng nào hiện < 0,7 giây
 - [ ] Nghe lại bằng máy khớp ≥ 90%; từng chữ lệch đã xem là đọc sai hay máy nghe nhầm
 - [ ] −14 ± 0,5 LUFS, đỉnh ≤ −1; nhạc thấp hơn giọng 14–20 dB
+- [ ] Không rè: “bộ chặn đỉnh phải ép” ≤ 1% thời lượng (xem am-thanh.md)
 - [ ] Không góc nào tối < 7/100
 
 **Xem bằng mắt**

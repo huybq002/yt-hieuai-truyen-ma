@@ -1,6 +1,7 @@
 """Cắt câu từ file giọng, chỉnh nhịp, đặt lên trục thời gian → ra/thoai.npy, ra/dong.json.
 Lời chuẩn là lời trong doan.py; whisper chỉ cho biết GIỜ của từng chữ (dò khớp bằng difflib nên máy nghe sai vài chữ vẫn chạy)."""
 import json,subprocess,numpy as np,glob,re,os,sys,difflib
+from scipy.ndimage import minimum_filter1d,uniform_filter1d
 from scipy.signal import fftconvolve,butter,sosfilt
 from scipy.io import wavfile
 from nap import doan,VAI,RA,lay
@@ -77,6 +78,9 @@ for k,x in kh.items():
     elif k=='xa': S_+=lp(hp(x,220),4600)*.86+vang(x,2.4,.05)*.42
     elif k=='ap': S_+=hp(x,120)*.85+vang(x,1.6,.03)*.34+np.stack([np.roll(x,int(.021*SR)),np.roll(x,int(.034*SR))])*.22
     else: sys.exit('kg không có: '+k)
+# CHỐNG RÈ: ghìm đỉnh giọng từ từ (±20 ms) ở đây, để bước chỉnh âm lượng cuối không phải ép đỉnh (ép gấp = tiếng rè)
+TRAN=10**(-20/20)*3.4; w=int(.02*SR)
+g_=np.minimum(1,TRAN/(np.abs(S_).max(0)+1e-9)); g_=uniform_filter1d(minimum_filter1d(g_,w),w); S_=S_*g_
 np.save(RA+'/thoai.npy',S_.astype(np.float32))
 for i,s in enumerate(subs): nx=subs[i+1]['bd'] if i+1<len(subs) else TONG; s['hien']=round(s['bd']-.04,3); s['an']=round(min(max(s['kt']+.45,s['hien']+1.1),nx-.04),3)
 env={v:[round(float(q),4) for q in nl(st[v],int(SR*.035))[::SR//60]] for v in st}

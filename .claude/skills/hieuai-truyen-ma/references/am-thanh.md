@@ -18,3 +18,9 @@ Xem tên bằng `tm.py kho`. Mỗi câu nhiều nhất 1–2 tiếng, độ to .
 - Giọng là mốc; nhạc thấp hơn 14–20 dB, tiếng nền 14–20 dB; nhạc tự né thêm khi có lời. Toàn tập nhạc to/nhỏ hơn: `NHAC_DB=±3`. Người xem kênh mẫu chê nhạc quá nhỏ, nên đừng hạ quá 20.
 - Bản giao **−14 LUFS ± 0,5, đỉnh ≤ −1 dBFS** (tm.py tự bù). Ghép phim: chỉnh một lần cho cả phim, không từng đoạn.
 - Phim đêm khuya: không tiếng đột ngột to hơn giọng.
+
+## Chống tiếng rè (người dùng đã chê, không để lặp lại)
+- Nguyên nhân đã đo: bản trộn nhỏ hơn đích khoảng 12 dB, bù lên thì đỉnh giọng vượt trần, bộ chặn đỉnh ép gấp và liên tục → rè.
+- Cách làm: ghìm đỉnh giọng từ từ trong `engine/thoai.py` trước khi trộn; bộ chặn cuối (`tm.py`) chỉ đỡ đỉnh lẻ, nhả chậm (`attack=10:release=200`). Không chỉnh cho gắt hơn.
+- Sau mỗi lần `dung`/`ghep`: dòng “bộ chặn đỉnh phải ép …%” phải ≤ 1%. Cao hơn thì hạ tiếng gây đỉnh (tiếng động, giọng), không tăng ép.
+- Số đo đạt vẫn chưa chắc hết rè: máy không nghe được, luôn nhờ người dùng nghe và báo giây bị rè.
