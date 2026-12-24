@@ -60,7 +60,7 @@ def tach(d):
             if len(khuc)==len(dong): break
         if len(khuc)!=len(dong): print(f'  KHÔNG TÁCH ĐƯỢC {d.name} {v} ({len(khuc)} khúc / {len(dong)} câu): bỏ qua đoạn này, tránh đổi cả câu đang đúng'); return False
         for (a,b),c in zip(khuc,cs):
-            if not c.exists(): sf.write(c,x[a*h:b*h],sr)
+            if not c.exists(): sf.write(c,gv.cat_lang(x[a*h:b*h],sr),sr)   # cắt lặng đầu cuối: giọng ghép lại không dài thêm
     return True
 def main():
     global tap
