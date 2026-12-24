@@ -80,13 +80,16 @@ def ban_tay(x,y,goc,s=1.0,mau='url(#r_da)'):
     t+=p('M-18,-6 L18,-6 L20,20 Q0,30 -20,20Z',mau,6)
     return f'<g transform="translate({x},{y}) rotate({goc-90}) scale({s})">{t}</g>'
 
-def ma_doi(x,y,s=1.0,tay='buong',seed=5,mieng=1.0,sang=1.0,flip=False,vien=True,cui=0.0):
+def ma_doi(x,y,s=1.0,tay='buong',seed=5,mieng=1.0,sang=1.0,flip=False,vien=True,cui=0.0,ngoi=False):
     """ma đói đứng, chân ở (x,y), cao chừng 640 lúc s=1. tay: buong | voi (vươn ra phía trước) | vai (đặt lên vai người); cui 1 = cúi gằm, mặt chìm trong tóc (lần đầu cho thấy ma thì dùng)"""
     R=random.Random(seed+1)
     t=''
     # chân
     for sx in(-1,1):
+        if ngoi:
+            t+=_khuc(34*sx,-90,112*sx,-176,19,13)+_khuc(112*sx,-176,62*sx,-12,13,10)+p(f'M{62*sx-12},-18 Q{62*sx+30*sx},-6 {62*sx+46*sx},6 L{62*sx-16},8Z','url(#r_da)',5); continue
         t+=_khuc(34*sx,-230,48*sx,-120,19,12)+_khuc(48*sx,-120,42*sx,-14,12,9)+p(f'M{42*sx-12},-18 Q{42*sx+30*sx},-6 {42*sx+46*sx},6 L{42*sx-16},8Z','url(#r_da)',5)
+    chan_=len(t)
     t+=p('M-66,-262 L66,-262 L74,-150 L56,-178 L46,-118 L30,-170 L14,-134 L0,-190 L-18,-128 L-32,-176 L-50,-116 L-60,-168 L-76,-140Z','#20231F',6)
     # thân: lồng ngực, xương sườn
     t+=p('M-70,-430 C-92,-400 -66,-330 -44,-290 C-36,-270 -54,-262 -62,-250 L62,-250 C54,-262 36,-270 44,-290 C66,-330 92,-400 70,-430 C30,-452 -30,-452 -70,-430Z','url(#r_da)',7)
@@ -111,6 +114,7 @@ def ma_doi(x,y,s=1.0,tay='buong',seed=5,mieng=1.0,sang=1.0,flip=False,vien=True,
         che=f'<g opacity="{min(1,cui):.2f}">'+_mo('M-86,-70 Q0,-112 86,-70 Q96,40 46,116 Q0,150 -46,116 Q-96,40 -86,-70Z','#06080A',.92,9)
         che+=''.join(_net(f'M{x:.0f},{-104+r.uniform(-14,14):.0f} q{r.uniform(-18,18):.0f},{r.uniform(70,120):.0f} {r.uniform(-20,20):.0f},{r.uniform(130,240):.0f}','#0C0E10',r.uniform(3,9)) for x in range(-74,80,9))+'</g>'
     t+=f'<g transform="translate({-4-6*cui:.0f},{-548+52*cui:.0f}) rotate({-13-9*cui:.1f})">{dau_ma(seed,mieng,sang)}{che}</g>'
+    if ngoi: t=t[:chan_]+f'<g transform="translate(0,160)">{t[chan_:]}</g>'
     t=f'<g filter="url(#r_ban)">{t}</g>'
     if vien: t=f'<g filter="url(#r_vien)">{t}</g>'
     return f'<g transform="translate({x},{y}) scale({-s if flip else s},{s})">{t}</g>'
@@ -125,16 +129,20 @@ def _cut(x,y,goc):
     """cổ tay trái gãy, buộc mảnh vải"""
     return (f'<g transform="translate({x},{y}) rotate({goc})">'+p('M-24,8 L-22,-20 L-12,-10 L-5,-34 L4,-14 L12,-28 L18,-8 L24,-18 L24,8Z','#C9B08A',5)
         +p('M-28,2 L28,-4 L30,22 L6,20 L-4,62 L-18,24 L-30,28Z','#6A302A',5)+_net('M-24,12 L26,6','#3A1712',4)+'</g>')
-def tuong(x,y,s=1.0,tay='che',mat=True,flip=False,vien=True,moi=False,mat_mo=1.0):
+def tuong(x,y,s=1.0,tay='che',mat=True,flip=False,vien=True,moi=False,mat_mo=1.0,dung=0.0,quay=0.0):
     """tượng gỗ đàn bà ngồi chồm hổm trên cọc; chân cọc ở (x,y), cao chừng 540. Tay PHẢI của tượng ở bên trái màn hình.
     moi=True: mới đẽo (gỗ sáng, chưa rêu) – tượng của truyện đang kể; moi=False: tượng cũ phơi mưa nắng
     tay: che (tay phải ôm mặt, hé một mắt; cổ tay trái gãy buộc vải) | ha (tay phải hạ xuống cằm, lộ mặt) | nguc (hạ xuống ngực) | bat (hai tay nâng bát)"""
     t=_go('M-118,-146 L-112,4 Q0,26 112,4 L118,-146Z')+el(0,-146,118,22,'url(#r_gomau)',6)+el(0,-146,74,12,'none',3)+_net('M-74,-128 l-4,104 M46,-122 l6,96','#241811',5,.6)
     # tóc khắc dài sau lưng
+    than=len(t)
     t+=_go('M-66,-470 C-92,-420 -92,-340 -74,-286 L-44,-300 L-40,-400Z M66,-470 C92,-420 92,-340 74,-286 L44,-300 L40,-400Z',6)
-    # chân co, đầu gối xoè hai bên
-    for sx in(-1,1):
+    chan_=len(t)
+    for sx in(-1,1):   # chân: co (đầu gối xoè) hoặc duỗi dần khi đứng dậy
+        if dung>0:
+            h=170*dung; t+=f'<g transform="scale({sx},1)">'+_go(f'M14,{-224-h:.0f} L66,{-222-h:.0f} L{92-30*dung:.0f},{-196-h*.45:.0f} L{42-10*dung:.0f},{-190-h*.45:.0f}Z')+_go(f'M{42-10*dung:.0f},{-200-h*.45:.0f} L{94-30*dung:.0f},{-200-h*.45:.0f} L86,-154 L48,-152Z')+_go('M40,-166 L104,-166 L118,-146 L40,-146Z',6)+'</g>'; continue
         t+=f'<g transform="scale({sx},1)">'+_go('M10,-216 L112,-306 Q140,-322 150,-294 L146,-262 L60,-184Z')+_go('M112,-290 L150,-292 L112,-158 L74,-160Z')+_go('M66,-168 L130,-166 L142,-148 L64,-148Z',6)+'</g>'
+    tren=len(t)
     t+=_go('M-52,-372 C-66,-320 -40,-262 -42,-206 Q0,-164 42,-206 C40,-262 66,-320 52,-372 C24,-390 -24,-390 -52,-372Z')
     t+=_net('M0,-362 L0,-216 M-34,-336 q16,18 32,0 M34,-336 q-16,18 -32,0 M-30,-290 q30,10 60,0 M-28,-268 q28,10 56,0','#2A1E17',5,.75)
     # đầu + mặt khắc
@@ -143,6 +151,7 @@ def tuong(x,y,s=1.0,tay='che',mat=True,flip=False,vien=True,moi=False,mat_mo=1.0
         dau_+=_mo('M-50,-492 Q-26,-514 -4,-488 Q-26,-476 -50,-492Z M50,-492 Q26,-514 4,-488 Q26,-476 50,-492Z','#140C08',.92,3)
         dau_+=''.join(el(x_,-482,17,12,'#0A0504',0)+f'<circle cx="{x_+3}" cy="-481" r="4.4" fill="#E9E2C8"/>' for x_ in(-27,27))
         dau_+=_net('M-58,-500 Q-30,-518 -4,-498 M58,-500 Q30,-518 4,-498 M-4,-498 L-8,-440 L9,-440 M4,-498 L7,-452','#241811',7)+p('M-30,-414 Q0,-426 30,-414 Q22,-392 0,-391 Q-22,-392 -30,-414Z','#160B08',5)+_net('M-20,-413 l2,9 M-8,-418 l1,10 M6,-418 l0,10 M19,-414 l-2,9','#B7A98A',3.4)
+    if quay: dau_=f'<g transform="translate({quay*34:.1f},0) translate(0,-470) scale({1-abs(quay)*.3:.2f},1) rotate({quay*7:.1f}) translate(0,470)">{dau_}</g>'
     t+=dau_
     canh=lambda sx,x2,y2: _go(f'M{sx*46},-374 L{sx*120},-312 L{sx*114},-280 L{sx*88},-282 L{sx*38},-340Z')+_go(f'M{sx*122},-304 L{x2+sx*24},{y2} L{x2-sx*14},{y2+16} L{sx*92},-282Z')
     if tay=='che':
@@ -153,6 +162,8 @@ def tuong(x,y,s=1.0,tay='che',mat=True,flip=False,vien=True,moi=False,mat_mo=1.0
         t+=canh(1,92,-378)+_cut(92,-382,24)+canh(-1,-36,-336+dy)+_tay_go(-20,-346+dy,30,1.0)
     else:
         t+=canh(-1,-40,-286)+canh(1,40,-286)+p('M-70,-298 L70,-298 Q60,-238 0,-232 Q-60,-238 -70,-298Z','#6B4A30',7)+el(0,-298,70,14,'#2A1A10',6)+_tay_go(-48,-262,62,.82)+_tay_go(48,-262,-62,.82)
+    if dung>0:   # nâng phần thân trên lên khi đứng (tóc, thân, đầu, tay); chân vẽ ở dưới
+        h=170*dung; t=t[:than]+t[chan_:tren]+f'<g transform="translate(0,{-h:.0f})">'+t[than:chan_]+t[tren:]+'</g>'
     t=f'<g filter="url(#r_go)">{t}</g>'
     if moi:
         t=t.replace('url(#r_gomau)','url(#r_gomoi)')
@@ -173,34 +184,58 @@ def com(x,y,s=1.0):
     return f'<g transform="translate({x},{y}) scale({s})">{t}</g>'
 
 # ---------- NGƯỜI DÁNG RỢN ----------
-def net_so(n,fx=0,fy=0,mo_mieng=.35,liec=0.0,chop=0.0):
-    """nét mặt SỢ kiểu rợn (bớt tròn trĩnh): mắt hẹp có mí, tròng nhỏ, má hóp, miệng mím hở, mồ hôi"""
-    mau=C[n].get('may_mau') or C[n]['toc']; s=''
+def net_ron(n,bieu='so',fx=0,fy=0,mo_mieng=0.0,liec=0.0,chop=0.0,lech=0.0):
+    """nét mặt kiểu rợn (bớt tròn trĩnh): mắt hẹp có mí, quầng tối, má hóp.
+    bieu: so | thuong | buon | gian | cuoi | nham (nhắm) | khoc | sung (sững) | hon (mặt người chết: tròng trắng)"""
+    mau=C[n].get('may_mau') or C[n]['toc']; gia=bool(C[n].get('mat_gia') or C[n].get('gia')); s=''
+    mo=dict(so=1.0,sung=1.15,thuong=.72,buon=.5,gian=.62,cuoi=.55,nham=0,khoc=0,hon=.95)[bieu]*(1-.92*chop)
+    may_=dict(so=(7,-9),sung=(4,-12),thuong=(1,-2),buon=(8,-8),gian=(-8,9),cuoi=(0,-3),nham=(0,-1),khoc=(9,-10),hon=(0,0))[bieu]
     for sx in(-1,1):
-        x=sx*37+fx; y=-6+fy; h=11*(1-.9*chop)
-        s+=_mo(f'M{x-25},{y-6} Q{x},{y-24} {x+25},{y-6} Q{x+22},{y+22} {x},{y+24} Q{x-22},{y+22} {x-25},{y-6}Z','#5A3540',.34,3)
-        s+=f'<path d="M{x-19},{y} Q{x},{y-h-3:.1f} {x+19},{y} Q{x},{y+h:.1f} {x-19},{y}Z" fill="#DDD8C4" stroke="{K}" stroke-width="3.5" stroke-linejoin="round"/>'
-        s+=f'<circle cx="{x+liec-sx*2}" cy="{y-1}" r="{6*(1-chop):.1f}" fill="#1B0F0C"/><circle cx="{x+liec-sx*2-2}" cy="{y-3}" r="{1.6*(1-chop):.1f}" fill="#fff"/>'
-        s+=_net(f'M{x-21},{y} Q{x},{y-h-8:.1f} {x+21},{y}',K,6)+_net(f'M{x-15},{y+h+5:.1f} q15,7 30,0','#7A4A42',2.5,.8)+_net(f'M{x-12},{y+h+13:.1f} q12,5 24,-1','#7A4A42',2,.55)
-        s+=_net(f'M{sx*14+fx},{-34+fy} Q{sx*34+fx},{-34+fy} {sx*58+fx},{-24+fy}',mau,7)
-    s+=_net(f'M{-7+fx},{-32+fy} l3,13 M{7+fx},{-32+fy} l-3,13','#8A5A4A',3,.8)
+        x=sx*37+fx; y=-6+fy+sx*lech; h=12*mo
+        s+=_mo(f'M{x-25},{y-6} Q{x},{y-24} {x+25},{y-6} Q{x+22},{y+22} {x},{y+24} Q{x-22},{y+22} {x-25},{y-6}Z','#5A3540',.46 if bieu in('so','khoc','hon','sung') else .24,3)
+        if mo>.12:
+            s+=f'<path d="M{x-19},{y} Q{x},{y-h-3:.1f} {x+19},{y} Q{x},{y+h:.1f} {x-19},{y}Z" fill="{"#C9D1C6" if bieu=="hon" else "#DDD8C4"}" stroke="{K}" stroke-width="3.5" stroke-linejoin="round"/>'
+            r=min(6,h*.75) if bieu!='sung' else 4
+            s+=f'<circle cx="{x+liec-sx*2}" cy="{y-1}" r="{r:.1f}" fill="{"#8E9A93" if bieu=="hon" else "#1B0F0C"}"/>'+('' if bieu=='hon' else f'<circle cx="{x+liec-sx*2-2}" cy="{y-3}" r="1.6" fill="#fff"/>')
+            s+=_net(f'M{x-21},{y} Q{x},{y-h-8:.1f} {x+21},{y}',K,6)
+        elif bieu=='cuoi': s+=_net(f'M{x-18},{y+5} Q{x},{y-9} {x+18},{y+5}',K,6)
+        else: s+=_net(f'M{x-19},{y} Q{x},{y+9} {x+19},{y}',K,6)
+        s+=_net(f'M{x-15},{y+17} q15,7 30,0','#7A4A42',2.5,.75)+(_net(f'M{x-12},{y+25} q12,5 24,-1','#7A4A42',2,.55) if gia or bieu in('so','khoc') else '')
+        trong,ngoai=may_
+        s+=_net(f'M{sx*14+fx},{-30+fy-trong+sx*lech} Q{sx*36+fx},{-35+fy+sx*lech} {sx*59+fx},{-28+fy-ngoai*.6+sx*lech}','#D8D3C8' if gia else mau,7)
+    if bieu in('so','khoc','gian','buon'): s+=_net(f'M{-7+fx},{-32+fy} l3,13 M{7+fx},{-32+fy} l-3,13','#8A5A4A',3,.8)
+    if gia: s+=_net(f'M{-30+fx},{-52+fy} q30,-6 60,0 M{-24+fx},{-64+fy} q24,-5 48,0 M{-66+fx},{2+fy} l-12,6 M{66+fx},{2+fy} l12,6 M{-26+fx},{34+fy} q-10,14 -8,30 M{26+fx},{34+fy} q10,14 8,30','#8A5A4A',3.2,.85)
     s+=_net(f'M{3+fx},{-2+fy} L{6+fx},{24+fy} Q{2+fx},{32+fy} {-8+fx},{27+fy}',K,4.5)+_mo(f'M{7+fx},{2+fy} L{17+fx},{28+fy} L{5+fx},{29+fy}Z','#6A3E36',.55,3)
-    k=4+20*mo_mieng
-    s+=f'<path d="M{-19+fx},{52+fy} Q{-8+fx},{46+fy} {1+fx},{49+fy} Q{10+fx},{46+fy} {18+fx},{51+fy} Q{9+fx},{52+k+fy:.1f} {-1+fx},{51+k+fy:.1f} Q{-12+fx},{52+k+fy:.1f} {-19+fx},{52+fy}Z" fill="#2A0C10" stroke="#5A2A2A" stroke-width="4" stroke-linejoin="round"/>'
-    if mo_mieng>.25: s+=_net(f'M{-12+fx},{52+fy} L{12+fx},{52+fy}','#C9C2A8',3.5,.85)
-    s+=_net(f'M{-64+fx},{14+fy} Q{-48+fx},{40+fy} {-30+fx},{56+fy} M{66+fx},{14+fy} Q{50+fx},{40+fy} {32+fx},{56+fy}','#8A5A4A',3,.6)+_net(f'M{-12+fx},{68+fy} q12,5 24,0','#8A5A4A',3,.7)
-    s+=''.join(f'<path d="M{x},{y} q-6,10 0,14 q6,-4 0,-14z" fill="#CFE4EA" opacity=".75"/>' for x,y in((-66,-28),(-56,-44),(70,-8)))
+    if bieu=='cuoi':
+        k=10+14*mo_mieng
+        s+=f'<path d="M{-24+fx},{46+fy} Q{fx},{52+fy} {24+fx},{44+fy} Q{16+fx},{50+k+fy:.1f} {fx},{51+k+fy:.1f} Q{-16+fx},{50+k+fy:.1f} {-24+fx},{46+fy}Z" fill="#2A0C10" stroke="#4A2222" stroke-width="4" stroke-linejoin="round"/>'+_net(f'M{-18+fx},{50+fy} L{18+fx},{49+fy}','#CFC8AE',4,.9)
+    elif mo_mieng>.12 or bieu in('so','sung','hon'):
+        k=4+22*mo_mieng+(6 if bieu=='sung' else 0)
+        s+=f'<path d="M{-18+fx},{52+fy} Q{-8+fx},{46+fy} {1+fx},{49+fy} Q{10+fx},{46+fy} {17+fx},{51+fy} Q{9+fx},{52+k+fy:.1f} {-1+fx},{51+k+fy:.1f} Q{-12+fx},{52+k+fy:.1f} {-18+fx},{52+fy}Z" fill="#2A0C10" stroke="{"#3B3346" if bieu=="hon" else "#5A2A2A"}" stroke-width="4" stroke-linejoin="round"/>'
+        if mo_mieng>.25: s+=_net(f'M{-11+fx},{52+fy} L{11+fx},{52+fy}','#C9C2A8',3.5,.85)
+    else:
+        cg=dict(buon=8,khoc=10,gian=4,thuong=0,nham=0)[bieu]
+        s+=_net(f'M{-17+fx},{54+fy+cg*.4} Q{fx},{54+fy-cg} {17+fx},{54+fy+cg*.4}','#5A2A2A',5)+_net(f'M{-9+fx},{62+fy} q9,4 18,0','#8A5A4A',2.5,.6)
+    if gia or bieu in('so','khoc','hon'):   # má hóp: chỉ người già, người đang sợ/khóc, người chết
+        s+=_net(f'M{-64+fx},{14+fy} Q{-48+fx},{40+fy} {-30+fx},{56+fy} M{66+fx},{14+fy} Q{50+fx},{40+fy} {32+fx},{56+fy}','#8A5A4A',3,.5 if gia else .35)+_net(f'M{-12+fx},{70+fy} q12,5 24,0','#8A5A4A',3,.6)
+    if bieu=='so': s+=''.join(f'<path d="M{x},{y} q-6,10 0,14 q6,-4 0,-14z" fill="#CFE4EA" opacity=".75"/>' for x,y in((-66,-28),(-56,-44),(70,-8)))
+    if bieu=='khoc': s+=''.join(_net(f'M{sx*46+fx},{8+fy} q{sx*6},24 {-sx*2},58','#CFE4EA',5,.75)+f'<path d="M{sx*44+fx},{62+fy} q-7,12 0,17 q7,-5 0,-17z" fill="#CFE4EA" opacity=".9"/>' for sx in(-1,1))
     return s
 
-def mat_nguoi(n,so=True,quang=True,mo_mieng=.35,liec=0.0,**f):
+def net_so(n,fx=0,fy=0,mo_mieng=.35,liec=0.0,chop=0.0): return net_ron(n,'so',fx,fy,mo_mieng,liec,chop)
+
+def mat_nguoi(n,so=True,quang=True,mo_mieng=None,liec=0.0,bieu=None,lech=0.0,**f):
     """đầu người: bỏ má hồng, thêm quầng mắt, nửa mặt chìm trong bóng"""
-    if so: f.setdefault('mat_','to'); f.setdefault('may_','lo'); f.setdefault('mieng_','so')
+    if bieu is None and so: bieu='so'
+    if bieu: f.setdefault('mat_','mo')
     d=dau(n,**f)[0]
-    if so:
-        i=d.index('<g id="net-mat">'); j=d.index('<g id="toc-truoc"')
-        d=d[:i]+'<g id="net-mat">'+net_so(n,f.get('fx',0),f.get('fy',0),mo_mieng,liec,f.get('chop',0))+'</g>'+d[j:]
-        quang=False
     d=re.sub(r'<ellipse [^>]*fill="#E0664E"[^>]*/>','',d)
+    if bieu:
+        i=d.index('<g id="net-mat">'); j=d.index('<g id="toc-truoc"')
+        rau=''
+        if C[n].get('rau')=='dai': rau=p('M-34,66 Q-30,56 0,72 Q30,56 34,66 C36,112 14,150 0,166 C-14,150 -36,112 -34,66Z',C[n].get('rau_mau','#D8D3C8'),5)+ln('M-12,88 Q-10,120 -2,142 M12,88 Q10,120 2,142',c='#9A948A',w=3)
+        d=d[:i]+'<g id="net-mat">'+net_ron(n,bieu,f.get('fx',0),f.get('fy',0),(.35 if bieu=='so' else 0) if mo_mieng is None else mo_mieng,liec,f.get('chop',0),lech)+rau+'</g>'+d[j:]
+        quang=False
     b=''
     if quang: b+=''.join(_mo(f'M{x-22},{14} Q{x},{34} {x+22},{14} Q{x},{24} {x-22},{14}Z','#4A2F3C',.62,3) for x in(-39,39))
     b+=f'<clipPath id="r_cm"><path d="{MAT_MAT}"/></clipPath><g clip-path="url(#r_cm)"><rect x="-120" y="-120" width="240" height="220" fill="url(#r_bong)"/>'+_mo('M-110,-70 L110,-70 L110,-36 Q0,-58 -110,-36Z','#0A1020',.5,9)+'</g>'
@@ -276,11 +311,9 @@ def canh_nha_mo():
     s+=_la_kho(720,520,8)+suong(770,.22,6)
     s+=cay(-40,1110,330,-78,74,21,'#030406',5)+cay(1985,1100,300,-106,66,33,'#030406',5)
     return s
-def canh_cau_thang():
-    """sân nhà sàn lúc nửa đêm, cầu thang đẽo từ một thân cây, một đốm lửa sau cửa"""
-    s=_troi(1610,190,70)
-    s+=''.join(cay(x,700,l,-92,w,i+40,'#0C1620',4) for i,(x,l,w) in enumerate(((1180,100,11),(1420,130,14),(1800,120,12),(60,90,9))))
-    s+=suong(670,.3,9)+'<path d="M0,690 Q900,660 1920,712 L1920,1080 L0,1080Z" fill="#211817"/>'
+def nha_san():
+    """thân nhà sàn dài (cột, sàn, vách nan, mái tranh, ô cửa)"""
+    s=''
     # nhà sàn dài: cột, gầm tối, vách nan, mái tranh
     s+='<rect x="-20" y="520" width="1120" height="330" fill="#05060A"/>'
     s+=''.join(p(f'M{x},480 L{x+44},480 L{x+40},{838+x*.03:.0f} L{x+4},{838+x*.03:.0f}Z','#1B130F',6) for x in(30,250,470,690,910,1050))
@@ -288,13 +321,25 @@ def canh_cau_thang():
     s+=p('M-20,150 L1080,190 L1080,452 L-20,452Z','#241C17',8)+''.join(_net(f'M{a},{160+a*.037:.0f} L{a},450','#0F0B09',5,.9) for a in range(0,1080,34))
     s+=p('M-20,-20 L920,-20 L1170,250 L1120,232 L1090,268 L1040,224 L990,250 L940,214 L880,240 L-20,196Z','#171210',9)+''.join(_net(f'M{a},-10 L{a+a*.12:.0f},214','#342A1C',4,.7) for a in range(10,900,30))
     s+=p('M800,232 L960,238 L960,452 L800,452Z','#060304',8)
-    s+='<radialGradient id="r_lua" gradientUnits="userSpaceOnUse" cx="872" cy="420" r="300"><stop offset="0" stop-color="#FF8A2A" stop-opacity=".75"/><stop offset=".35" stop-color="#B4431A" stop-opacity=".3"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>'
-    s+=f'<rect x="560" y="200" width="640" height="460" fill="url(#r_lua)" style="mix-blend-mode:screen"/>'+_mo('M846,436 q26,-18 52,0Z','#FFB347',1,3)
+    return s
+def thang_go():
+    """cầu thang đẽo từ một thân cây: đỉnh ~(880,452), chân ~(1150–1300,950)"""
+    s=''
     # thang: một thân cây đẽo bậc
     s+=p('M830,452 L930,452 L1300,950 L1150,970Z','#3A2A1E',9)
     for i in range(7):
         u=i/7+.07; x=845+(1175-845)*u; y=466+(930-466)*u; w=92+40*u
         s+=p(f'M{x:.0f},{y:.0f} L{x+w:.0f},{y:.0f} L{x+w+26:.0f},{y+22:.0f} L{x+22:.0f},{y+26:.0f}Z','#6A5038',5)+_net(f'M{x+22:.0f},{y+30:.0f} L{x+w+22:.0f},{y+27:.0f}','#0E0806',9,.8)
+    return s
+def canh_cau_thang():
+    """sân nhà sàn lúc nửa đêm, cầu thang đẽo từ một thân cây, một đốm lửa sau cửa"""
+    s=_troi(1610,190,70)
+    s+=''.join(cay(x,700,l,-92,w,i+40,'#0C1620',4) for i,(x,l,w) in enumerate(((1180,100,11),(1420,130,14),(1800,120,12),(60,90,9))))
+    s+=suong(670,.3,9)+'<path d="M0,690 Q900,660 1920,712 L1920,1080 L0,1080Z" fill="#211817"/>'
+    s+=nha_san()
+    s+='<radialGradient id="r_lua" gradientUnits="userSpaceOnUse" cx="872" cy="420" r="300"><stop offset="0" stop-color="#FF8A2A" stop-opacity=".75"/><stop offset=".35" stop-color="#B4431A" stop-opacity=".3"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>'
+    s+=f'<rect x="560" y="200" width="640" height="460" fill="url(#r_lua)" style="mix-blend-mode:screen"/>'+_mo('M846,436 q26,-18 52,0Z','#FFB347',1,3)
+    s+=thang_go()
     s+=_net('M300,704 h2 M326,704 h2','#E9F4D8',11)+f'<circle cx="314" cy="704" r="34" fill="#B8D8B0" opacity=".07" filter="url(#r_mo9)"/>'   # hai đốm mắt dưới gầm sàn
     s+=_la_kho(800,260,13)
     s+=cay(1990,1100,280,-108,62,71,'#030406',5)
