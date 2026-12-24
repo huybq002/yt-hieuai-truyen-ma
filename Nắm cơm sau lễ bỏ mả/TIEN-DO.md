@@ -12,7 +12,7 @@
 - [x] 2. Dàn ý + bảng điềm + bảng kiểm chứng
 - [x] 3. Kịch bản: đủ 27 đoạn, 162 cảnh, ~5.100 chữ đọc, đã trau chuốt một lượt (chờ duyệt)
 - [ ] 4. Bộ sản xuất (câu rào, nhân vật, bối cảnh, mô tả, tag)
-- [ ] 5. Đoạn thử 30 giây bằng giọng nháp → người dùng duyệt kịch bản + credit
+- [ ] 5. Đoạn thử 30 giây (`3. Dựng/doan-01`, giọng VieNeu, kiểu rợn): đã dựng 1080p và gửi, chờ người dùng duyệt. Lời lược vài câu cho vừa 30 giây; khi dựng cả đoạn 1 phải trả đủ lời kịch bản.
 - [ ] 6. Giọng thật
 - [ ] 7. Dựng từng đoạn
 - [ ] 8. Ghép, tự soi, giao
@@ -28,3 +28,4 @@
 - Chỉ giao bản 1080p.
 
 - Hình: dùng **kiểu rợn** (`engine/ron.py`, xem references/hinh.md). Đã vẽ 4 khung mẫu, chờ người dùng xem. Tượng và nhà mồ đã đối chiếu ảnh trong bài báo nguồn (ảnh chụp ban ngày, tượng mới đẽo và một nhà mồ trong lễ); tượng ngồi ôm mặt thì chưa có ảnh đối chiếu.
+- Tiếng riêng của đoạn thử: `3. Dựng/am-thanh/` (CC0, xem NGUON.md). Giọng KHOI đọc tên “Len” máy nghe thành “lên”: nhờ người dùng nghe.

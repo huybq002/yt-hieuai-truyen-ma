@@ -13,6 +13,12 @@ Luật người dùng đặt (24/12/2026): **đồ họa phải ghê rợn hơn,
 
 Các xưởng góc máy cũ (`MaHien`, `MaCan`, `dat_nguoi`, `Can`) và bảng nhân vật đầu to là **kiểu cũ**: tập mới dùng hàm trong `ron.py`.
 
+Đã dùng khi dựng (mẫu: `Nắm cơm sau lễ bỏ mả/3. Dựng/doan-01/doan.py`):
+- Cận mặt người sợ: `ron.mat_nguoi(n, so=True, mo_mieng=0…1, liec=…)` (mắt hẹp có mí, má hóp, mồ hôi). Đừng phủ `r_ban` lên mặt người: thành vết mốc.
+- Lần đầu cho thấy ma: `ron.ma_doi(..., cui=1, sang=0, mieng=0)`; chỉ lộ mặt ở cận cảnh lúc nó cất tiếng.
+- Góc đêm dễ bị tự soi báo quá tối: thêm vệt trăng (`r_mo30`, `screen`) và quầng nhạt sau đầu ma.
+- Giọng đọc sai dấu: khai `DOC={chữ: cách viết}` trong `tap.py`. Tạo giọng xong, xoá `giong/*.chu.json` rồi `tm.py chep` để có giờ chữ thật.
+
 ## Luật vẽ (kiểu cũ, chỉ để sửa các tập đã làm)
 - Hình phẳng một lớp màu, **viền gần đen K `#17100F`**. Người: viền 8; nhà cửa, đồ vật: 4–6; càng xa càng mảnh (`manh(svg,.62–.8)`).
 - Đầu to gần nửa người, má phính, mắt chấm, mũi một nét, thân hình chuông, tay ngắn. Nhận ra nhau bằng **tóc + màu áo**: hai người cùng khung không được trùng màu.
