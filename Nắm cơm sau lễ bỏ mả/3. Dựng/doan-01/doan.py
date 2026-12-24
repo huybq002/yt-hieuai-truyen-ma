@@ -1,26 +1,19 @@
-"""Đoạn 1 – Còn cơm không (đoạn thử ~30 giây, kiểu rợn). Lời lấy từ kịch bản Đoạn 1, lược vài câu cho vừa thời lượng."""
-import ron
+"""Đoạn 1 – Còn cơm không. Góc máy dựng tay (giữ các góc của đoạn thử 30 giây đã duyệt), lời lấy đủ từ kịch bản."""
+import ron,hinh_tap as H
 from dien import *
-LOI=[
-('KE','Đêm thứ bảy,|có người gõ hai tiếng vào cầu thang nhà tôi.', 1.5),
-('KHOI','Còn cơm không?', .8),
-('KE','Gai ốc nổi từ gáy xuống gót chân.', .8),
-('KE','Đó là giọng anh rể tôi.', .15),
-('KE','Anh chết đã hơn một năm.', .35),
-('KE','Chị tôi ôm nồi cơm,|môi mấp máy mà không ra tiếng.', .5),
-('DIN','Trả lời đi chị. Nói đi.', .3),
-('KE','Dưới chân thang không có người.', .7),
-('KE','Chỉ có một bức tượng gỗ.', .6),
-('KE','Bức tượng chính tay tôi đẽo.', .4),
-('KHOI','Còn cơm không, Len?', 1.5),
-]
-MO_DEN=TAT_DEN=True
-DUOI=2.4
+from dao_dien import lam,C,T as TOAN,V,DAUMA
+import dao_dien as dd
+LOI=lam(1)[0]
+MO_DEN=True; TAT_DEN=False
+DUOI=1.2
 AMB_THEM={'dem_kho':dict(de=0,gio=1),'nha_dem':dict(lua=-6,de=-12)}
 def moc(M):
     g=M.cau('Còn cơm không, Len')
-    return dict(go=.35, bac=M.cau('có người')-.1, go2=M.chu('gõ'), c1=M.cau('Còn cơm không?'), gai=M.cau('Gai ốc'), ro=M.cau('Đó là giọng'), chet=M.cau('Anh chết'), chi=M.cau('Chị tôi ôm'), din=M.cau('Trả lời'),
-                duoi=M.cau('Dưới chân'), chi_co=M.cau('Chỉ có'), buc=M.cau('Bức tượng'), mo=M.chu('đẽo',M.cau('Bức tượng'))-.05, goi=g, het=M.het('Còn cơm không, Len'))
+    return dict(go=.35, bac=M.chu('có')-.1, go2=M.chu('gõ'), c1=M.cau('Còn cơm không?'), gai=M.cau('Gai ốc'), ro=M.cau('Đó là giọng'), chet=M.cau('Anh chết'), le=M.cau('Làng làm lễ'),
+                chi=M.cau('Chị tôi không'), om=M.cau('Chị ôm nồi'), din=M.cau('Trả lời'), ghe=M.cau('Tôi ghé mắt'), duoi=M.cau('Dưới chân'), chi_co=M.cau('Chỉ có'), buc=M.cau('Bức tượng chính'),
+                mo=M.chu('đẽo',M.cau('Bức tượng chính'))-.05, no=M.cau('Nó phải'), goi=g, gia=M.cau('Bây giờ'), muon=M.cau('Muốn hiểu'), tay=M.cau('Bàn tay này'))
+def chu_man(M): return [(.4,5.8,['Đây là truyện hư cấu, sáng tác để giải trí. Phong tục của người Jrai chỉ được mượn làm bối cảnh;',
+                                 'những điều kiêng và chuyện ma trong truyện không phải là tín ngưỡng thật của một cộng đồng nào.'])]
 F=ron.DEFS; TREN=ron.toi_goc()
 def ra(nen,cam_,s,d='',tren=''): return nen,giu(*cam_),F+DD+d,s,{'tren':TREN+tren}
 def u_(t,a,b): return em((t-a)/(b-a))
@@ -98,9 +91,32 @@ def g_ma(t,a,b):       # cận mặt khi nó cất tiếng
     s+=f'<rect width="1920" height="1080" fill="#000" opacity="{.75*(1-em((t-a)/.6)):.2f}"/>'
     sang='<filter id="sang" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="1.5"/><feFuncG type="linear" slope="1.55"/><feFuncB type="linear" slope="1.6"/></feComponentTransfer></filter>'
     return ra('thang_toi',(1.02+.08*u,960,540),s,sang)
+# ---------- góc thêm khi dựng đủ đoạn ----------
+def g_vong(t,a,b):     # tiếng hỏi vọng lên: cửa trên đầu thang, than đỏ, hai chấm mắt dưới gầm
+    u=u_(t,a,b); return ra('thang',(1.55+.12*u,800,520),suong_(t,930)+suong_(t+40,1010,.1))
+def g_le(t,a,b):       # nhớ lại đêm bỏ mả: lửa, vòng người múa
+    u=u_(t,a,b); sau,truoc=H.mua(t,960,900,520,120,('lang','co','lang2','ba','lang','co','lang2','lang','co'),s=.6)
+    return ra('le_hoi',(1.06+.1*u,960,560),f'<g filter="url(#f_lua)">{sau}</g>'+lua(960,930,1.9)+f'<g filter="url(#f_lua)">{truoc}</g>',tren='<rect width="1920" height="1080" fill="#2A4460" opacity=".2"/>')
+g_om=C('len',bieu='khoc',bg='bepron',s=3.3,c0=(1.02,960,540),c1=(1.14,960,520),truoc=None,sau=noi_com(960,1010,2.3))
+def g_xa(t,a,b):       # ngoài nhà mồ: chỗ tượng ngồi giờ trống, có vệt lê
+    u=u_(t,a,b); return ra('mo_trong',(1.75-.55*u,1120-120*u,860-180*u),suong_(t,900,.16))
+def g_bac2(t,a,b):     # hai tiếng gõ nữa, bậc thang cót két
+    u=u_(t,a,b); r=rung_(t,T['goi']-1.45,9)+rung_(t,T['goi']-1.03,9)
+    s=ron.tuong(1330,1030,.8,tay='che',moi=True)
+    return ra('thang',(1.95+.2*u,1250+r*math.sin(t*70),840),s+gon_go(t,T['goi']-1.45,1180,940)+suong_(t,970,.16))
+g_gia=V('toi',lambda t,u:H.tay(0,200,2.1,-6,da='#D8B090',ao='#3E4A52',nam=.55+.04*math.sin(t*9)),x=960,y=560,sang=('#7A3A1A',.35),loc='lua')
+g_bepgia=C('din_gia',bieu='buon',bg='bepron',s=3.1,c0=(1.0,960,540),c1=(1.12,960,520))
+def g_ten(t,a,b):
+    u=u_(t,a,b); o=em((t-a-.6)/1.0)
+    chu=(f'<g opacity="{o:.2f}"><text x="960" y="520" text-anchor="middle" font-family="Be Vietnam Pro, DejaVu Sans" font-size="92" font-weight="800" fill="#E8DCC0" stroke="#1A0C08" stroke-width="10" paint-order="stroke">NẮM CƠM SAU LỄ BỎ MẢ</text>'
+         f'<rect x="660" y="560" width="600" height="4" fill="#8A3A24"/></g>')
+    return ra('mo_trong',(1.12+.1*u,960,520),suong_(t,900,.14),tren=f'<rect width="1920" height="1080" fill="#000" opacity=".5"/>'+chu)
 def canh(M):
-    return [(0,g_nha,'dem_kho','im'),(T['bac'],g_bac),(T['c1']-.12,g_din1),(T['gai']-.15,g_din2,'dem_kho','mo'),(T['ro']-.1,g_khoi,'nha_dem'),(T['chet']-.15,g_motrong,'dem_kho','tram'),
-            (T['chi']-.2,g_chi,'nha_dem'),(T['din']-.12,g_din3),(T['duoi']-.3,g_trong,'dem_kho'),(T['chi_co']-.15,g_cotuong),(T['buc']-.12,g_mat),(T['mo']+.75,g_day,'dem_kho','cang'),(T['goi']-.08,g_ma)]
-def ma(M): return [dict(mo=T['mo'],goi=T['goi'],toi=(T['het']+.55,M.tong))]
+    giua=(T['gia']+T['muon'])/2
+    return [(0,g_nha,'dem_kho','im'),(T['bac'],g_bac),(T['c1']-1.9,g_vong),(T['c1']-.12,g_din1),(T['gai']-.15,g_din2,'dem_kho','mo'),(T['ro']-.1,g_khoi,'nha_dem'),(T['chet']-.15,g_motrong,'dem_kho','tram'),
+            (T['le']-.15,g_le),(T['chi']-.2,g_chi,'nha_dem'),(T['om']-.12,g_om),(T['din']-.12,g_din3),(T['ghe']-.3,g_trong,'dem_kho'),(T['chi_co']-.15,g_cotuong),(T['buc']-.12,g_mat),(T['mo']+.75,g_day,'dem_kho','cang'),
+            (T['no']-.15,g_xa,'dem_kho','tram'),(T['goi']-1.6,g_bac2),(T['goi']-.08,g_ma,'dem_kho','cang'),(T['gia']-.4,g_gia,'im','im'),(T['tay']+1.9,g_bepgia,'nha_dem'),(T['muon']-.2,g_ten,'dem_kho','mo')]
+def ma(M): return [dict(mo=T['mo'],goi=T['goi'])]
 def tieng(M):
-    return [('go',T['go'],.22,0),('go',T['go2'],.12,0),('ket',T['gai']-.55,.06,-.3),('ket',T['chi_co']-.45,.05,.3),('nut',T['mo']+.8,.12,.25),('tho',T['mo']+1.0,.05,.2)]
+    return [('go',T['go'],.22,0),('go',T['go2'],.12,0),('ket',T['gai']-.55,.06,-.3),('ket',T['chi_co']-.45,.05,.3),('nut',T['mo']+.8,.12,.25),('tho',T['mo']+1.0,.05,.2),
+            ('go',T['goi']-1.45,.2,0),('ket',T['goi']-.75,.07,0),('cong_chieng',T['le']-.3,.07,0)]
