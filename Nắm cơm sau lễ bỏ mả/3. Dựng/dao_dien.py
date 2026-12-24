@@ -109,9 +109,13 @@ def nguoi_lung(t,n,x,y,s):
     m=f'<g transform="translate({x},{y+1.6*tho(t)}) scale({s})">'+el(0,4,130,20,'#000',0,'opacity=".4"')+p('M-96,0 C-116,-26 -72,-48 0,-48 C72,-48 116,-26 96,0Z',quan,8)
     m+=p('M-44,-178 C-78,-148 -86,-80 -78,-30 Q0,-8 78,-30 C86,-80 78,-148 44,-178Z',ao,9)+ln('M-76,-46 Q0,-22 76,-46',c=vien,w=9)
     if c.get('toc_kieu') in('toc_dai','ma'): m+=p('M-74,-250 C-92,-170 -76,-90 -54,-60 Q0,-40 54,-60 C76,-90 92,-170 74,-250Z',toc,8)
+    da='#D8A887'
+    m+=p('M-24,-196 h48 v30 h-48Z',da,6)+el(-78,-228,13,19,da,6)+el(78,-228,13,19,da,6)
     m+=f'<g transform="translate(0,-238)">'+p('M-76,20 C-92,-56 -50,-90 0,-90 C50,-90 92,-56 76,20 C80,46 62,62 44,58 C20,66 -20,66 -44,58 C-62,62 -80,46 -76,20Z',toc,8)+ln('M0,-84 Q-5,-24 0,22',c='#4A3A40',w=4)
     if c.get('rau')=='dai': m+=p('M-60,44 Q-70,70 -48,76 Z M60,44 Q70,70 48,76Z',c.get('rau_mau','#D8D3C8'),4)
-    return m+'</g></g>'
+    m+=ln('M26,-88 C74,-80 92,-40 78,16',c='#A8CCDC',w=6,e='opacity=".6"')
+    m+='</g>'+ln('M50,-176 C80,-146 86,-84 80,-36',c='#A8CCDC',w=6,e='opacity=".6"')+ln('M-50,-176 C-80,-146 -86,-84 -80,-36',c='#A8CCDC',w=5,e='opacity=".35"')
+    return m+'</g>'
 def T(bg,ds=(),c0=(1.02,960,540),c1=(1.11,960,540),sau=None,truoc=None,suong=None,tren=None,loc=None,amb=None):
     """toàn/trung cảnh: truoc(t,a,b) vẽ sau lưng người, sau(t,a,b) vẽ trước người"""
     ls=loc or anh_sang(bg)
