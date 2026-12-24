@@ -6,7 +6,7 @@
 | # | Tên | Loại ma · vùng · thời | Tình cảm | Cú lật | Motif đã dùng | Tình trạng |
 |---|---|---|---|---|---|---|
 | 2 | Đứa em cõng về | Ma huýt sáo · bản Mông, Tây Bắc, cuối đông | anh em, ân hận | em thật còn sống ngoài hốc đá, không dám đáp | huýt sáo ba tiếng, nốt hụt, cái mang hình người, con Mực | Đã dựng xong 1080p, có bộ đăng YouTube |
-| 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Xong kịch bản (~29 phút), chờ duyệt |
+| 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Xong kịch bản (~30 phút), chờ duyệt |
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)

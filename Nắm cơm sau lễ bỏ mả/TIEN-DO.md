@@ -4,13 +4,13 @@
 - Vùng – thời kỳ – mùa: làng Jrai, Tây Nguyên, khoảng năm mươi năm trước, mùa khô
 - Tình cảm: vợ chồng, ân hận
 - Người kể: cậu Đin (em vợ), nay đã già
-- Thời lượng đích: kịch bản hiện ước ~29 phút
+- Thời lượng đích: kịch bản hiện ước ~30 phút
 - Chế độ: chờ người dùng duyệt kịch bản
 
 ## Việc
 - [x] 1. Ý tưởng (đã ghi vào sổ tập)
 - [x] 2. Dàn ý + bảng điềm + bảng kiểm chứng
-- [x] 3. Kịch bản: đủ 27 đoạn, 161 cảnh, ~4.960 chữ đọc (chờ duyệt)
+- [x] 3. Kịch bản: đủ 27 đoạn, 162 cảnh, ~5.100 chữ đọc, đã trau chuốt một lượt (chờ duyệt)
 - [ ] 4. Bộ sản xuất (câu rào, nhân vật, bối cảnh, mô tả, tag)
 - [ ] 5. Đoạn thử 30 giây bằng giọng nháp → người dùng duyệt kịch bản + credit
 - [ ] 6. Giọng thật
