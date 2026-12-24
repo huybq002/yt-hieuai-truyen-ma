@@ -67,6 +67,8 @@ AMB_BG=dict(bepron='nha_dem',bep_ong='trong_nha',bepam='trong_nha',nha_toi='nha_
     duong_chieu='ngay_kho',san_chieu='ngay_kho',goc_cay='ngay',mo_ngay='ngay_kho',mo_cu='gio_kho',choi='gio_kho',choi_trong='gio_kho',san_som='gio_kho',le_sang='gio_kho',rao='gio_kho',rang='ngay',
     rung_dem='rung_dem',nga_ba='rung_dem',toi='im')
 def AMB_CUA(bg): return AMB_BG.get(bg,'dem_kho')
+# lớp tiếng nền riêng của làng mùa khô (doan.py phải nhập AMB_THEM để am.py thấy)
+AMB_THEM={'dem_kho':dict(de=0,gio=1),'nha_dem':dict(lua=-6,de=-12),'ngay_kho':dict(chim=-3,gio=-2),'gio_kho':dict(gio=3,chim=-12)}
 F=ron.DEFS+LOC
 
 # ================= KHUNG GÓC MÁY =================

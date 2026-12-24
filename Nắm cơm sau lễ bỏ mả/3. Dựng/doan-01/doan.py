@@ -107,15 +107,15 @@ def g_bac2(t,a,b):     # hai tiếng gõ nữa, bậc thang cót két
 g_gia=V('toi',lambda t,u:HT.tay(0,200,2.1,-6,da='#D8B090',ao='#3E4A52',nam=.78+.04*math.sin(t*9)),x=960,y=560,sang=('#7A3A1A',.35),loc='lua')
 g_bepgia=C('din_gia',bieu='buon',bg='bepron',s=3.1,c0=(1.0,960,540),c1=(1.12,960,520))
 def g_ten(t,a,b):
-    u=u_(t,a,b); o=em((t-a-.6)/1.0)
+    u=u_(t,a,b); o=em((t-a-.3)/.8)
     chu=(f'<g opacity="{o:.2f}"><text x="960" y="520" text-anchor="middle" font-family="Be Vietnam Pro, DejaVu Sans" font-size="92" font-weight="800" fill="#E8DCC0" stroke="#1A0C08" stroke-width="10" paint-order="stroke">NẮM CƠM SAU LỄ BỎ MẢ</text>'
          f'<rect x="660" y="560" width="600" height="4" fill="#8A3A24"/></g>')
-    return ra('mo_trong',(1.12+.1*u,960,520),suong_(t,900,.14),tren=f'<rect width="1920" height="1080" fill="#000" opacity=".5"/>'+chu)
+    return ra('mo_trong',(1.12+.1*u,960,520),suong_(t,900,.14),tren=f'<rect width="1920" height="1080" fill="#000" opacity=".2"/>'+chu)
 def canh(M):
     giua=(T['gia']+T['muon'])/2
     return [(0,g_nha,'dem_kho','im'),(T['bac'],g_bac),(T['c1']-1.9,g_vong),(T['c1']-.12,g_din1),(T['gai']-.15,g_din2,'dem_kho','mo'),(T['ro']-.1,g_khoi,'nha_dem'),(T['chet']-.15,g_motrong,'dem_kho','tram'),
-            (T['le']-.15,g_le),(T['chi']-.2,g_chi,'nha_dem'),(T['om']-.12,g_om),(T['din']-.12,g_din3),(T['ghe']-.3,g_trong,'dem_kho'),(T['chi_co']-.15,g_cotuong),(T['buc']-.12,g_mat),(T['mo']+.75,g_day,'dem_kho','cang'),
-            (T['no']-.15,g_xa,'dem_kho','tram'),(T['goi']-1.6,g_bac2),(T['goi']-.08,g_ma,'dem_kho','cang'),(T['gia']-.4,g_gia,'im','im'),(T['tay']+1.9,g_bepgia,'nha_dem'),(T['muon']-.2,g_ten,'dem_kho','mo')]
+            (T['le']-.15,g_le),(T['chi']-.2,g_chi,'nha_dem'),(T['om']-.12,g_om),(T['din']-.12,g_din3),(T['ghe']-.3,g_trong,'dem_kho'),(T['chi_co']-.15,g_cotuong),(T['buc']-.12,g_mat,'dem_kho','cang'),
+            (T['no']-.15,g_xa,'dem_kho','tram'),(T['goi']-1.6,g_bac2),(T['goi']-.08,g_ma,'dem_kho','cang'),(T['gia']-.4,g_gia,'im','im'),(T['tay']+1.9,g_bepgia,'nha_dem'),(T['muon']+2.1,g_ten,'dem_kho','mo')]
 def ma(M): return [dict(mo=T['mo'],goi=T['goi'])]
 def tieng(M):
     return [('go',T['go'],.22,0),('go',T['go2'],.12,0),('ket',T['gai']-.55,.06,-.3),('ket',T['chi_co']-.45,.05,.3),('nut',T['mo']+.8,.12,.25),('tho',T['mo']+1.0,.05,.2),
