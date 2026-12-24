@@ -54,5 +54,5 @@
 - Hình: kiểu rợn (`engine/ron.py`). Góc máy đoạn 2–27 ở `3. Dựng/canh_bang.py`, đạo cụ ở `hinh_tap.py`, cách ghép ở `dao_dien.py`; đoạn 1 viết riêng trong `doan-01/doan.py`.
 - Tiếng: CC0 trong `3. Dựng/am-thanh/` (xem NGUON.md); nhạc và dế, gió, lửa là tiếng tự tổng hợp của skill.
 - Giọng nằm trong git, video thì không (dựng lại được từ giọng và mã).
-- File cả tập hơn 500 MB thì không gửi được trong app: nén lại 1080p (video ~2100k, 2 lượt) trước khi gửi.
+- Gửi trong app có giới hạn dung lượng (gặp 500 MB, sau đó 400 MB). Đã gửi bản nén 1080p, video 1550k, 2 lượt, khoảng 384 MB; bản gốc khoảng 1 GB nằm ở `2. Video/`.
 - Câu nên nhờ người dùng nghe: tên “Len” máy dễ nghe thành “lên”.
