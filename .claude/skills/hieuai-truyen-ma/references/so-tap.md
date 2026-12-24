@@ -5,8 +5,13 @@
 ## Đã làm / đang làm
 | # | Tên | Loại ma · vùng · thời | Tình cảm | Cú lật | Motif đã dùng | Tình trạng |
 |---|---|---|---|---|---|---|
+| 2 | Đứa em cõng về | Ma huýt sáo · bản Mông, Tây Bắc, cuối đông | anh em, ân hận | em thật còn sống ngoài hốc đá, không dám đáp | huýt sáo ba tiếng, nốt hụt, cái mang hình người, con Mực | Đã dựng xong 1080p, có bộ đăng YouTube |
+| 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Xong kịch bản (~29 phút), chờ duyệt |
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
+- **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
+- **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
+- **Ghế đầu bàn** – bản Mông · cha con · thứ ngồi vào ghế cha, ăn đủ bảy bữa thì thành cha. (Cũng đếm bảy bữa như tập 3: đổi luật nếu làm.)
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
