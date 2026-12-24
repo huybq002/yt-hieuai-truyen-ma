@@ -8,6 +8,7 @@ Luật người dùng đặt (24/12/2026): **đồ họa phải ghê rợn hơn,
 - **Người:** `ron.nguoi` (đầu nhỏ, thân dài, không má hồng, quầng mắt, nửa mặt chìm trong bóng), `so=True` khi hoảng.
 - **Bối cảnh:** tối, một nguồn sáng, cây khẳng khiu (`ron.cay`), trăng, sương (`ron.suong`), lá khô, chi tiết lạ giấu trong góc tối (đốm mắt dưới gầm sàn). Viền sáng lạnh `url(#r_vien)`. Phủ `ron.phu()` (tối bốn góc + nhiễu phim) lên trên cùng.
 - **Nơi/đồ riêng:** `ron.canh_nha_mo`, `ron.canh_cau_thang`, `ron.tuong` (tượng nhà mồ), `ron.com`. Truyện khác thì vẽ thêm cùng tinh thần này.
+- **Nhà mồ, tượng Tây Nguyên** (đối chiếu ảnh baophapluat.vn, 24/12/2026): nhà mồ mái dốc, nóc võng hai đầu vểnh, hoa văn đỏ đen, cột trang trí cao; tượng đẽo từ nguyên khúc gỗ, đứng trên khúc gỗ tròn, gò mày liền sống mũi; mới đẽo thì gỗ sáng (`moi=True`), lâu năm mới xám, rêu.
 - Cảnh ban ngày êm ấm vẫn được sáng, để lúc tối xuống mới tương phản; nhân vật vẫn dáng `ron.nguoi`.
 
 Các xưởng góc máy cũ (`MaHien`, `MaCan`, `dat_nguoi`, `Can`) và bảng nhân vật đầu to là **kiểu cũ**: tập mới dùng hàm trong `ron.py`.

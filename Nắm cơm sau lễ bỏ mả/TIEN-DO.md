@@ -27,4 +27,4 @@
 - Trước khi dựng: tìm nhạc và tiếng mã nguồn mở theo kịch bản (cồng chiêng, gà, gỗ lê, chày giã, côn trùng); tra ảnh nhà, trang phục, tượng nhà mồ.
 - Chỉ giao bản 1080p.
 
-- Hình: dùng **kiểu rợn** (`engine/ron.py`, xem references/hinh.md). Đã vẽ 4 khung mẫu, chờ người dùng xem. Chưa đối chiếu được ảnh thật của tượng và nhà mồ.
+- Hình: dùng **kiểu rợn** (`engine/ron.py`, xem references/hinh.md). Đã vẽ 4 khung mẫu, chờ người dùng xem. Tượng và nhà mồ đã đối chiếu ảnh trong bài báo nguồn (ảnh chụp ban ngày, tượng mới đẽo và một nhà mồ trong lễ); tượng ngồi ôm mặt thì chưa có ảnh đối chiếu.
