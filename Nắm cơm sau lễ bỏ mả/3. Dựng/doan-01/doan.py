@@ -1,5 +1,5 @@
 """Đoạn 1 – Còn cơm không. Góc máy dựng tay (giữ các góc của đoạn thử 30 giây đã duyệt), lời lấy đủ từ kịch bản."""
-import ron,hinh_tap as H
+import ron,hinh_tap as HT
 from dien import *
 from dao_dien import lam,C,T as TOAN,V,DAUMA
 import dao_dien as dd
@@ -95,7 +95,7 @@ def g_ma(t,a,b):       # cận mặt khi nó cất tiếng
 def g_vong(t,a,b):     # tiếng hỏi vọng lên: cửa trên đầu thang, than đỏ, hai chấm mắt dưới gầm
     u=u_(t,a,b); return ra('thang',(1.55+.12*u,800,520),suong_(t,930)+suong_(t+40,1010,.1))
 def g_le(t,a,b):       # nhớ lại đêm bỏ mả: lửa, vòng người múa
-    u=u_(t,a,b); sau,truoc=H.mua(t,960,900,520,120,('lang','co','lang2','ba','lang','co','lang2','lang','co'),s=.6)
+    u=u_(t,a,b); sau,truoc=HT.mua(t,960,900,520,120,('lang','co','lang2','ba','lang','co','lang2','lang','co'),s=.6)
     return ra('le_hoi',(1.06+.1*u,960,560),f'<g filter="url(#f_lua)">{sau}</g>'+lua(960,930,1.9)+f'<g filter="url(#f_lua)">{truoc}</g>',tren='<rect width="1920" height="1080" fill="#2A4460" opacity=".2"/>')
 g_om=C('len',bieu='khoc',bg='bepron',s=3.3,c0=(1.02,960,540),c1=(1.14,960,520),truoc=None,sau=noi_com(960,1010,2.3))
 def g_xa(t,a,b):       # ngoài nhà mồ: chỗ tượng ngồi giờ trống, có vệt lê
@@ -104,7 +104,7 @@ def g_bac2(t,a,b):     # hai tiếng gõ nữa, bậc thang cót két
     u=u_(t,a,b); r=rung_(t,T['goi']-1.45,9)+rung_(t,T['goi']-1.03,9)
     s=ron.tuong(1330,1030,.8,tay='che',moi=True)
     return ra('thang',(1.95+.2*u,1250+r*math.sin(t*70),840),s+gon_go(t,T['goi']-1.45,1180,940)+suong_(t,970,.16))
-g_gia=V('toi',lambda t,u:H.tay(0,200,2.1,-6,da='#D8B090',ao='#3E4A52',nam=.55+.04*math.sin(t*9)),x=960,y=560,sang=('#7A3A1A',.35),loc='lua')
+g_gia=V('toi',lambda t,u:HT.tay(0,200,2.1,-6,da='#D8B090',ao='#3E4A52',nam=.78+.04*math.sin(t*9)),x=960,y=560,sang=('#7A3A1A',.35),loc='lua')
 g_bepgia=C('din_gia',bieu='buon',bg='bepron',s=3.1,c0=(1.0,960,540),c1=(1.12,960,520))
 def g_ten(t,a,b):
     u=u_(t,a,b); o=em((t-a-.6)/1.0)

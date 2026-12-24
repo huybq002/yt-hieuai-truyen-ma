@@ -158,7 +158,7 @@ def TG(bg,x=960,y=900,s=1.2,tay='che',c0=(1.02,960,540),c1=(1.14,960,540),mo=Non
     def than(t,a,b):
         m=0 if mo is None else kep((t-a-mo)/.14)
         g_=_ve(truoc,t,a,b) if truoc else ''
-        tg=ron.tuong(x,y,s,tay=tay,moi=moi,mat_mo=m,dung=gt(dung,t,a),quay=gt(quay,t,a),flip=flip)
+        tg=ron.tuong(x,y,s,tay=tay,moi=moi,mat_mo=m,dung=gt(dung,t,a),quay=gt(quay,t,a),flip=flip,vien=(loc or anh_sang(bg)) in('dem','lanh'))
         g_+=f'<g filter="url(#f_{loc})">{tg}</g>' if loc else tg
         if sau: g_+=_ve(sau,t,a,b)
         if suong: g_+=suong_(t,suong[0],suong[1])

@@ -50,7 +50,7 @@ def main():
             W+=[(w,round(t+q[i],3),round(t+q[i+1],3),1.0) for i,w in enumerate(ws)]
             x+=[y,np.zeros(int(.7*sr))]; t+=len(y)/sr+.7
         f=ra/f'{v}.mp3'; w_=str(f)+'.wav'; sf.write(w_,np.concatenate(x),sr); subprocess.run(['ffmpeg','-y','-v','error','-i',w_,str(f)],check=True); os.remove(w_)
-        j=str(f)+'.chu.json'; json.dump(W,open(j,'w'),ensure_ascii=False); u=os.path.getmtime(f)-5; os.utime(j,(u,u))   # cũ hơn file giọng để `chep` dò lại giờ thật; print(v,giong[v],f'{t:.1f}s',len(W),'chữ')
+        j=str(f)+'.chu.json'; json.dump(W,open(j,'w'),ensure_ascii=False); u=os.path.getmtime(f)+(5 if sum(map(len,x))/sr<2.5 else -5); os.utime(j,(u,u))   # file quá ngắn: whisper hay bịa chữ → giữ giờ chia đều theo kịch bản   # còn lại: cũ hơn file giọng để `chep` dò lại giờ thật; print(v,giong[v],f'{t:.1f}s',len(W),'chữ')
     k=ra/'KHONG-LOI.txt'
     if k.exists(): k.unlink()
 if __name__=='__main__': main()

@@ -4,6 +4,7 @@ import hinh_tap as H
 import ron
 
 def P(n,x,y=1000,s=1.7,**k): return dict(n=n,x=x,y=y,s=s,**k)
+def tn(*a,**k): return ron.tuong(*a,vien=False,**k)   # tượng ban ngày: không viền trăng
 ONG=dict(tt=(-18,-58),tp=(18,58))            # hai tay đưa ra trước
 ONH=dict(tt=(-10,-70),tp=(10,70))            # ôm sát bụng
 LANH='<rect width="1920" height="1080" fill="#3A5E82" opacity=".24"/>'   # hồi tưởng: phủ lạnh
@@ -102,7 +103,7 @@ def D4():
  19:[T('duong_chieu',[P('me',900,960,1.55,di=(820,980),bieu='gian'),P('din_nho',1180,980,1.4,di=(1100,1260),bieu='so',nghieng=18)],c0=(1.02,960,540),c1=(1.1,1020,600)),
      C('din_nho',bieu='so',bg='duong_chieu',vai='DIN',s=3.0,liec=-8),
      C('me',bieu='gian',bg='duong_chieu',vai='ME',run=1.2),
-     V('mo_cu',lambda t,u:ron.tuong(0,330,1.0,tay='che',moi=False),y=600,c0=(1.0,960,540),c1=(1.2,960,500),loc=None)],
+     V('mo_cu',lambda t,u:tn(0,330,1.0,tay='che',moi=False),y=600,c0=(1.0,960,540),c1=(1.2,960,500),loc=None)],
  20:[T('bepam',[P('khoi',640,1010,1.6,dang='ngoi',bieu='cuoi',vai='KHOI',tp=(-150,-40)),P('len',1250,1010,1.55,dang='ngoi',bieu='gian',vai='LEN'),P('me',1640,1000,1.4,dang='ngoi'),P('din_nho',300,1010,1.5,dang='ngoi')],
        sau=lua_(960,940,1.3)),
      C('khoi',bieu='cuoi',bg='bepam',vai='KHOI'),
@@ -122,8 +123,8 @@ def D5():
      C('din',bieu='buon',bg='goc_cay',vai='DIN'),
      C('kha',bieu='cuoi',bg='goc_cay',vai='KHA')],
  24:[T('mo_cu',[P('kha',640,990,1.4,bieu='thuong',di=(460,720)),P('din',420,1000,1.4,di=(240,500))],c0=(1.0,960,540),c1=(1.16,1060,600),suong=(860,.16)),
-     V('mo_cu',lambda t,u:ron.tuong(-430,420,.95,tay='che',moi=False)+ron.tuong(60,380,.82,tay='nguc',moi=False,flip=True)+ron.tuong(500,430,.98,tay='che',moi=False),y=600,c0=(1.0,900,540),c1=(1.1,1040,540),loc=None),
-     V('mo_cu',lambda t,u:ron.tuong(0,560,1.6,tay='che',moi=False),y=600,c0=(1.05,960,500),c1=(1.3,960,420),loc=None),
+     V('mo_cu',lambda t,u:tn(-430,420,.95,tay='che',moi=False)+tn(60,380,.82,tay='nguc',moi=False,flip=True)+tn(500,430,.98,tay='che',moi=False),y=600,c0=(1.0,900,540),c1=(1.1,1040,540),loc=None),
+     V('mo_cu',lambda t,u:tn(0,560,1.6,tay='che',moi=False),y=600,c0=(1.05,960,500),c1=(1.3,960,420),loc=None),
      C('din',bieu='buon',bg='mo_cu',vai='DIN'),
      C('kha',bieu='gian',bg='mo_cu',vai='KHA')],
  25:[C('kha',bieu='thuong',bg='goc_cay',vai='KHA',s=3.6,c0=(1.0,960,540),c1=(1.22,960,500),tren='<rect width="1920" height="1080" fill="#061006" opacity=".3"/>'),
@@ -183,31 +184,31 @@ def D7():
 def D8():
     hai=lop(L(820,960,H.khuc(0,0,560,200),1,'ngay'),L(1180,960,H.khuc(0,0,520,190),1,'ngay'))
     dang=ron.tuong
-    def tac(x=1180): return lop(G(lambda t,u:ron.tuong(x,970,.92,tay='che',moi=True,mat_mo=0),'ngay'),riu_bo(x+20,560,.9,.95,'ngay'),bay(x+10,560),da(x,970,1.3,n=110))
+    def tac(x=1180): return lop(G(lambda t,u:tn(x,970,.92,tay='che',moi=True,mat_mo=0),'ngay'),riu_bo(x+20,560,.9,.95,'ngay'),bay(x+10,560),da(x,970,1.3,n=110))
     gay=G(lambda t,u:(lambda v:H.tay_go(120+90*v,-60+620*v*v,1.5,20+240*v)+''.join(f'<circle cx="{120+a*v*3:.0f}" cy="{-60+b*v*3:.0f}" r="7" fill="#C89A60" opacity="{1-v:.2f}"/>' for a,b in((-60,-20),(40,-50),(70,30),(-30,60))))(em((u-.8)/.8)))
     return {
  38:[T('goc_cay',[P('kha',360,970,1.55,vai='KHA',bieu='thuong',tp=(-70,-20)),P('din',1600,975,1.55,vai='DIN',bieu='thuong',flip=True)],c0=(1.0,960,540),c1=(1.1,960,600),truoc=hai),
      C('kha',bieu='thuong',bg='goc_cay',vai='KHA'),
      C('din',bieu='sung',bg='goc_cay',vai='DIN',doi=(.5,'cuoi')),
-     V('goc_cay',lambda t,u:ron.tuong(0,470,1.3,tay='che',moi=True,mat_mo=0),y=640,c0=(1.0,960,540),c1=(1.18,960,460),loc=None)],
+     V('goc_cay',lambda t,u:tn(0,470,1.3,tay='che',moi=True,mat_mo=0),y=640,c0=(1.0,960,540),c1=(1.18,960,460),loc=None)],
  39:[T('san',[P('din',820,980,1.55,dang='quy',bieu='thuong',**ONG)],c0=(1.15,980,720),c1=(1.3,1000,740),sau=tac(1150)),
      V('san',lambda t,u:H.khuc(0,330,640,340,9)+H.dam(70,330,40),y=600,loc='ngay',tren=None),
-     V('san',lambda t,u:ron.tuong(-60,560,1.55,tay='che',moi=True,mat_mo=0)+H.dam_bay(t,-40,-260)+H.g(260,-260,1,-60+40*abs(math.sin(t*3.3)),H.riu(0,0,1.1,-70)),y=600,loc=None)],
+     V('san',lambda t,u:tn(-60,560,1.55,tay='che',moi=True,mat_mo=0)+H.dam_bay(t,-40,-260)+H.g(260,-260,1,-60+40*abs(math.sin(t*3.3)),H.riu(0,0,1.1,-70)),y=600,loc=None)],
  40:[T('san_chieu',[P('len',1160,952,1.15,dang='ngoi',bieu='khoc',tt=(-30,-150),tp=(30,150),nghieng=10)],c0=(1.25,1050,720),c1=(1.45,1120,760),
        sau=lop(L(420,1120,H.g(0,0,1,0,'<circle cx="0" cy="-250" r="150" fill="#1A1210"/><path d="M-260,120 C-250,-60 -130,-120 0,-120 C150,-120 250,-40 270,120Z" fill="#26302A"/>'),1))),
      C('len',bieu='khoc',bg='san_chieu',rot=10,run=1.0),
      V('san_chieu',lambda t,u:H.tay(-95,250,1.9,14,ao='#4A3A52')+H.tay(95,250,1.9,-14,ao='#4A3A52',flip=True),y=600,loc='chieu',sang=('#FFB060',.2))],
- 41:[V('thang_toi',lambda t,u:ron.tuong(-40,1010,2.35,tay='che',moi=True,mat_mo=1),y=540,c0=(1.0,960,540),c1=(1.14,990,450),loc=None,sang=('#C87838',.3)),
-     V('goc_cay',lambda t,u:ron.tuong(0,330,1.15,tay='che',moi=True,mat_mo=0)+riu_bo(150,70,.8,1.6)(t,0,0)+gay,y=600,loc=None),
+ 41:[V('thang_toi',lambda t,u:tn(-40,1010,2.35,tay='che',moi=True,mat_mo=1),y=540,c0=(1.0,960,540),c1=(1.14,990,450),loc=None,sang=('#C87838',.3)),
+     V('goc_cay',lambda t,u:tn(0,330,1.15,tay='che',moi=True,mat_mo=0)+riu_bo(150,70,.8,1.6)(t,0,0)+gay(t,t-u,0),y=600,loc=None),
      V('goc_cay',lambda t,u:H.dam(120,520,90)+H.tay_go(0,0,2.4,104),y=760,loc='ngay'),
      C('din',bieu='so',bg='goc_cay',vai=None,s=3.5,run=2.0)],
  42:[V('goc_cay',lambda t,u:H.tay_go(0,60-80*max(0,1-u),1.5,100)+H.dam(int(30+90*kep(u/2.5)),360,int(60+60*kep(u/2.5)))+H.tay(-260+90*math.sin(t*5),230,1.3,48,nam=.3)+H.tay(260-90*math.sin(t*5+1),230,1.3,-48,nam=.3,flip=True),y=720,loc='ngay'),
      C('din',bieu='so',bg='goc_cay',liec=14,s=3.3),
-     V('goc_cay',lambda t,u:ron.tuong(0,480,1.45,tay='che',moi=True,mat_mo=0),y=620,c0=(1.25,960,600),c1=(1.4,1020,640),loc=None)],
- 43:[T('goc_cay',[P('kha',720,970,1.65,bieu='gian',vai='KHA'),P('din',300,990,1.5,bieu='so',vai='DIN')],c0=(1.02,900,560),c1=(1.14,960,580),sau=G(lambda t,u:ron.tuong(1300,975,.95,tay='che',moi=True,mat_mo=0),'ngay')),
+     V('goc_cay',lambda t,u:tn(0,480,1.45,tay='che',moi=True,mat_mo=0),y=620,c0=(1.25,960,600),c1=(1.4,1020,640),loc=None)],
+ 43:[T('goc_cay',[P('kha',720,970,1.65,bieu='gian',vai='KHA'),P('din',300,990,1.5,bieu='so',vai='DIN')],c0=(1.02,900,560),c1=(1.14,960,580),sau=G(lambda t,u:tn(1300,975,.95,tay='che',moi=True,mat_mo=0),'ngay')),
      C('kha',bieu='gian',bg='goc_cay',vai='KHA',s=3.6,c0=(1.0,960,540),c1=(1.14,960,500)),
      C('din',bieu='so',bg='goc_cay',vai='DIN'),
-     V('goc_cay',lambda t,u:ron.tuong(0,900,2.1,tay='che',moi=True,mat_mo=0),y=560,c0=(1.0,960,540),c1=(1.1,960,480),loc=None),
+     V('goc_cay',lambda t,u:tn(0,900,2.1,tay='che',moi=True,mat_mo=0),y=560,c0=(1.0,960,540),c1=(1.1,960,480),loc=None),
      C('din',bieu='nham',bg='goc_cay',doi=(.6,'cuoi'))]}
 # ================================================= ĐOẠN 9 – BỎ MẢ
 def D9():
@@ -221,7 +222,7 @@ def D9():
     return {
  44:[T('le_hoi',c0=(1.0,960,540),c1=(1.14,960,620),sau=hoi()),
      T('le_hoi',c0=(1.7,700,780),c1=(1.85,1160,800),sau=lop(chi,hoi())),
-     V('le_hoi',lambda t,u:H.chieng(t,-330,0,2.3)+H.chieng(t,40,60,1.9,2)+H.chieng(t,380,-20,2.1,4),y=560,loc='lua',sang=('#FF8A2A',.35))],
+     V('le_hoi',lambda t,u:'<path d="M-600,-250 H640 M-560,-250 V520 M600,-250 V520" stroke="#3A2414" stroke-width="34" fill="none"/><path d="M-330,-250 V-140 M40,-250 V-80 M380,-250 V-150" stroke="#8A6840" stroke-width="10"/>'+H.chieng(t,-330,0,2.3)+H.chieng(t,40,60,1.9,2)+H.chieng(t,380,-20,2.1,4),y=560,loc='lua',sang=('#FF8A2A',.35))],
  45:[T('mo_ngay',c0=(1.0,960,540),c1=(1.25,960,460)),
      TG('mo_ngay',x=1500,y=900,s=.62,tay='che',c0=(2.0,1500,700),c1=(2.3,1500,660),loc='ngay'),
      V('mo_ngay',lambda t,u:'<path d="M-520,120 L520,90 L540,180 L-500,210Z" fill="#6A4A2A" stroke="#120B08" stroke-width="9"/>'+H.riu(-330,60,.9,82)+H.g(-30,60,1,-12,'<path d="M-90,0 L60,0 Q100,-6 96,-52 L62,-52 L58,-24 L-90,-20Z" fill="#8A8E88" stroke="#120B08" stroke-width="8"/>')+H.noi(190,40,1.0,False)+H.bat(400,60,.9,0,go=True),y=700,loc='ngay')],
@@ -240,11 +241,11 @@ def D9():
      C('len',bieu='cuoi',bg='duong_ngay',c0=(1.0,960,540),c1=(1.14,960,500))]}
 # ================================================= ĐOẠN 10 – NẮM CƠM THỨ NHẤT
 def D10():
-    ngu=lambda:[nam('khoi' if False else 'me',720,900,1.5,-90),nam('din',1780,960,1.55,-92),nam('ne',1140,940,1.6,-90)]
+    ngu=lambda:[nam('me',720,840,1.5,-90),nam('din',1780,890,1.55,-92),nam('ne',1140,870,1.6,-90)]
     tro=lambda t: '<path d="M-260,20 Q0,-110 260,20 Q0,70 -260,20Z" fill="#8A8680" stroke="#3A342E" stroke-width="8"/>'+''.join(f'<circle cx="{(i*67)%360-180}" cy="{-8-(i*29)%40}" r="{5+i%3*3}" fill="{"#FF9A3C" if i%4==0 else "#6A645E"}"/>' for i in range(20))
     return {
  50:[T('nha_toi',ngu(),c0=(1.0,960,540),c1=(1.1,1000,640),sau=lop(lua_(960,960,.35),khoi_(960,860,.4)))],
- 51:[V('nha_toi',lambda t,u:H.g(0,40,1,0,tro(t))+H.com_la(0,-10-90*em((u-1.6)/1.2),1.9)+H.tay(90+50*math.sin(t*5)*(1-em((u-1.6)/.6)),230-120*em((u-1.6)/1.2),1.35,-38,ao='#4A3A52',nam=.35,flip=True),y=720,loc='dem',sang=('#C8601A',.3)),
+ 51:[V('nha_toi',lambda t,u:H.g(0,40,1,0,tro(t))+H.com_la(0,-10-90*em((u-1.6)/1.2),1.9)+H.tay(90+50*math.sin(t*5)*(1-em((u-1.6)/.6)),230-120*em((u-1.6)/1.2),1.35,-38,ao='#4A3A52',nam=.35,flip=True),y=720,loc='lua',sang=('#C8601A',.3)),
      C('din',bieu='sung',bg='nha_toi',rot=-12),
      V('nha_toi',lambda t,u:'<path d="M-420,-240 C-220,-300 220,-300 420,-240 L480,420 L-480,420Z" fill="#4A3A52" stroke="#120B08" stroke-width="12"/><path d="M-40,-280 L-10,420" stroke="#2E2436" stroke-width="30"/>'+H.com_la(40*(1-em(u/1.5)),120-60*em(u/1.5),1.7)+H.tay(-170,300,1.4,52,ao='#4A3A52',nam=.5),y=640,loc='dem')],
  52:[T('thang',[P('len',0,0,.95,bieu='thuong',di=(900,1150))],c0=(1.3,1050,700),c1=(1.45,1100,760),loc='dem',suong=(970,.16)) if False else
@@ -252,10 +253,10 @@ def D10():
      C('din',bieu='so',bg='nha_toi',vai='DIN'),
      C('len',bieu='thuong',bg='vach',vai='LEN',rot=-8,liec=-9)],
  53:[C('din',bieu='buon',bg='vach',s=3.5,rot=-16,c0=(1.0,960,540),c1=(1.14,980,540)),
-     V('vach',lambda t,u:nguoi_lung(t,'din',0,0,3.0),y=1020,c0=(1.0,960,540),c1=(1.1,960,520),loc='dem')],
+     C('din',bieu='nham',bg='vach',s=3.4,rot=-68,y=620,c0=(1.05,960,540),c1=(1.18,1000,560))],
  54:[T('rang',[P('len',900,985,1.55,di=(760,1020),bieu='cuoi')],c0=(1.02,900,560),c1=(1.12,940,620),loc='som'),
      V('san_som',lambda t,u:H.chan(0,0,1.7,bun=1.0),y=1000,c0=(1.0,960,640),c1=(1.12,960,700),loc='som'),
-     T('nha_toi',[nam('len',1400,940,1.75,-90,bieu='cuoi'),nam('ne',1200,970,1.5,-88)],c0=(1.15,900,720),c1=(1.3,880,740),sau=vet_trang(700,800,500,240,.14))],
+     T('nha_toi',[nam('len',1400,860,1.75,-90,bieu='cuoi'),nam('ne',1200,900,1.5,-88)],c0=(1.15,900,720),c1=(1.3,880,740),sau=vet_trang(700,800,500,240,.14))],
  55:[T('rang',c0=(1.0,960,540),c1=(1.1,1100,600),sau=G(lambda t,u:H.ga(t,1180,690,1.6,keu=(t-u)+((u)//2.4)*2.4+.6))),
      V('rang',lambda t,u:H.ga(t,0,260,3.4,keu=(t-u)+(u//2.6)*2.6+.7),y=600,c0=(1.0,960,540),c1=(1.12,1000,500),loc=None),
      C('din',bieu='sung',bg='rang',liec=8)]}
@@ -313,8 +314,8 @@ def D12():
      V('san',lambda t,u:H.coi(t,0,0,2.3),y=640,loc='ngay',sang=('#FFE0A0',.2))]}
 # ================================================= ĐOẠN 13 – MẸ CỦA ÔNG KHA
 def D13():
-    muc=lambda t,u:ron.tuong(0,520,1.55,tay='che',moi=False)
-    def muc_(x,y,s): return G(lambda t,u:ron.tuong(x,y,s,tay='che',moi=False),'ngay')
+    muc=lambda t,u:tn(0,520,1.55,tay='che',moi=False)
+    def muc_(x,y,s): return G(lambda t,u:tn(x,y,s,tay='che',moi=False),'ngay')
     lf=dict(loc='lanh')
     return {
  71:[T('mo_cu',[P('kha',600,975,1.55,dang='ngoi',bieu='buon',tp=(-84,-8)),P('din',300,995,1.45,bieu='thuong')],c0=(1.02,960,560),c1=(1.12,1060,620),sau=muc_(1300,975,.95)),
@@ -336,7 +337,7 @@ def D13():
  76:[T('bepron',[P('chakha',820,1010,1.75,dang='ngoi',bieu='thuong',**ONG)],c0=(1.02,960,560),c1=(1.12,1000,580),sau=lop(bat_c(960,860,.8,'lua',day=1),lua_(1220,950,1.4),
        G(lambda t,u:'<ellipse cx="560" cy="620" rx="210" ry="330" fill="#C86A20" opacity=".12" filter="url(#r_mo30)" style="mix-blend-mode:screen"/>')),tren=LANH),
      V('bepron',lambda t,u:'<ellipse cx="0" cy="0" rx="520" ry="430" fill="#D0762A" opacity=".42" filter="url(#r_mo30)" style="mix-blend-mode:screen"/>'+''.join(f'<path d="M{a},-560 V420" stroke="#1A100A" stroke-width="10" opacity=".7"/>' for a in range(-700,760,120)),y=520,loc=None,c0=(1.0,960,540),c1=(1.12,900,520),tren=LANH)],
- 77:[V('mo_cu',lambda t,u:ron.tuong(0,900,2.2,tay='che',moi=False)+H.tay(330-240*em(u/2.6),40+110*math.sin(t*1.4),1.35,-62,da='#D8AA84',ao='#3A2E28',flip=True),y=560,c0=(1.0,960,540),c1=(1.12,960,480),loc=None),
+ 77:[V('mo_cu',lambda t,u:tn(0,900,2.2,tay='che',moi=False)+H.tay(330-240*em(u/2.6),40+110*math.sin(t*1.4),1.35,-62,da='#D8AA84',ao='#3A2E28',flip=True),y=560,c0=(1.0,960,540),c1=(1.12,960,480),loc=None),
      C('kha',bieu='buon',bg='mo_cu',vai='KHA'),
      C('din',bieu='buon',bg='mo_cu',vai='DIN'),
      C('kha',bieu='khoc',bg='mo_cu',vai='KHA',s=3.5),
@@ -344,17 +345,17 @@ def D13():
      T('mo_cu',[P('kha',700,975,1.55,dang='ngoi',bieu='nham'),P('din',350,995,1.45,bieu='buon')],c0=(1.05,900,600),c1=(1.2,1000,640),sau=muc_(1300,975,.95))]}
 # ================================================= ĐOẠN 14 – CƠM NHẠT
 def D14():
-    cua_=lambda:[nam('din',1360,985,1.75,-90,bieu='thuong',vai='DIN')]
-    riu_om=L(830,900,H.riu(0,0,1,-74),1,'dem')
+    cua_=lambda:[nam('din',1360,915,1.75,-90,bieu='thuong',vai='DIN')]
+    riu_om=L(830,830,H.riu(0,0,1,-74),1,'dem')
     def vai_dat(o=1.0):
         return lambda t,u:nguoi_lung(t,'len',0,0,3.4)+H.tay_da_mat(-150,-545,1.25,-24,o)
     return {
  78:[T('cua',cua_(),c0=(1.02,960,560),c1=(1.12,900,620),sau=riu_om,tren=vet_trang(960,700,600,400,.1)),
-     T('cua',[P('len',960,930,1.55,bieu='thuong',vai='LEN')],c0=(1.0,960,540),c1=(1.1,960,560),sau=lop(nguoi_(nam('din',1520,1040,2.0,-90,bieu='so',vai='DIN'),'dem'),riu_om)),
+     T('cua',[P('len',960,930,1.55,bieu='thuong',vai='LEN')],c0=(1.0,960,540),c1=(1.1,960,560),sau=lop(nguoi_(nam('din',1520,950,2.0,-90,bieu='so',vai='DIN'),'dem'),riu_om)),
      C('len',bieu='thuong',bg='vach',vai='LEN',y=470,rot=10,liec=-4)],
  79:[C('din',bieu='sung',bg='cua',s=3.7,c0=(1.0,960,540),c1=(1.14,960,500)),
      V('cua',lambda t,u:H.riu(0,40+200*em((u-1.6)/2.4),1.5,78+20*em((u-1.6)/2.4))+H.tay(-40-60*em((u-1.6)/2),150+120*em((u-1.6)/2),1.6,26,nam=.75-.7*em((u-1.6)/2)),y=620,loc='dem',sang=('#8AB0C8',.2)),
-     T('cua',[P('len',1000,860,1.4,di=(820,1150),bieu='thuong')],c0=(1.0,960,540),c1=(1.06,1000,560),sau=nguoi_(nam('din',1480,1050,2.0,-90,bieu='sung'),'dem'))],
+     T('cua',[P('len',1000,860,1.4,di=(820,1150),bieu='thuong')],c0=(1.0,960,540),c1=(1.06,1000,560),sau=nguoi_(nam('din',1480,950,2.0,-90,bieu='sung'),'dem'))],
  80:[T('rang',[P('len',420,1000,1.5,di=(300,900),bieu='cuoi')],c0=(1.1,800,620),c1=(1.2,860,640),loc='som'),
      C('len',bieu='cuoi',bg='bepron',vai='LEN'),
      V('bepron',lambda t,u:H.noi(0,60,2.2)+H.tay(90,-40-130*em((u-1)/1.4),1.0,158,ao='#4A3A52',nam=.6,flip=True),y=700,loc='lua')],
@@ -367,14 +368,14 @@ def D14():
      C('din',bieu='so',bg='bepron',run=1.4,s=3.4)]}
 # ================================================= ĐOẠN 15 – NGÃ BA SUỐI
 def D15():
-    TUONG=lambda x,y,s,**k:G(lambda t,u:ron.tuong(x,y,s,tay=k.get('tay','ha'),moi=True,mat_mo=k.get('mo',0)),'ngay')
+    TUONG=lambda x,y,s,**k:G(lambda t,u:tn(x,y,s,tay=k.get('tay','ha'),moi=True,mat_mo=k.get('mo',0)),'ngay')
     loi=vet_trang(960,900,500,200,.0)
     return {
  83:[T('suoi',[P('co',600,950,1.3,bieu='so',vai='LANG',tp=(-86,-6),flip=False),P('ba',860,940,1.3,bieu='so'),P('co',1120,955,1.35,bieu='so',tp=(-90,0))],c0=(1.02,960,560),c1=(1.14,1000,620),
        sau=lop(L(420,980,H.ong_nuoc(0,0,.7),1,'ngay',r=74),L(1340,990,H.ong_nuoc(0,0,.7),1,'ngay',r=-82))),
      T('suoi',[P('co',300,990,1.55,di=(900,200),bieu='so',flip=True,run=2),P('ba',760,980,1.4,di=(1300,600),bieu='so',flip=True)],c0=(1.05,960,600),c1=(1.05,900,600))],
  84:[T('duong_ngay',c0=(1.0,960,540),c1=(1.18,960,640),sau=lop(TUONG(960,960,1.0),L(330,900,'<path d="M-260,0 Q0,-40 260,10 Q0,70 -260,0Z" fill="#4E7480" stroke="#2A3A40" stroke-width="6"/>',1,'ngay'))),
-     V('duong_ngay',lambda t,u:ron.tuong(0,330,1.3,tay='ha',moi=True,mat_mo=0)+'<path d="M-560,340 Q0,315 560,345" stroke="#9A5A38" stroke-width="30" fill="none" opacity=".6"/>',y=640,c0=(1.0,960,560),c1=(1.12,960,640),loc='ngay')],
+     V('duong_ngay',lambda t,u:tn(0,330,1.3,tay='ha',moi=True,mat_mo=0)+'<path d="M-560,340 Q0,315 560,345" stroke="#9A5A38" stroke-width="30" fill="none" opacity=".6"/>',y=640,c0=(1.0,960,560),c1=(1.12,960,640),loc='ngay')],
  85:[T('duong_ngay',[P('lang',260,960,1.3,bieu='gian',liec=8,tp=(-90,-4)),P('lang2',480,940,1.2,bieu='so',liec=8),P('lang',1640,950,1.25,bieu='so',liec=-8,flip=True)],c0=(1.0,960,540),c1=(1.12,960,600),sau=TUONG(1040,900,.62))],
  86:[TG('duong_ngay',x=960,y=1270,s=1.85,tay='ha',c0=(1.0,960,540),c1=(1.2,960,430),loc='ngay',suong=None),
      TG('duong_ngay',x=960,y=1900,s=3.1,tay='ha',c0=(1.0,960,540),c1=(1.1,960,480),loc='ngay',suong=None),
@@ -453,10 +454,13 @@ def D17():
       C('me',bieu='gian',bg='bepron',s=3.6,c0=(1.0,960,540),c1=(1.18,960,500))]}
 # ================================================= ĐOẠN 18 – MẸ KHÓA GẠO
 def D18():
-    ca_nha=lambda b='sung':[nam('me',560,860,1.35,-90,bieu=b),nam('len',1180,900,1.45,-90,bieu=b),nam('ne',1320,980,1.5,-88),nam('din',1850,1000,1.45,-92,bieu=b)]
+    ca_nha=lambda b='sung':[nam('me',560,800,1.35,-90,bieu=b),nam('len',1180,850,1.45,-90,bieu=b),nam('ne',1320,900,1.5,-88),nam('din',1850,920,1.45,-92,bieu=b)]
     def mat4(t,a,b):
         s=''
         for i,(n,x,y) in enumerate((('me',330,300),('len',880,640),('din',1500,330))):
+            s+=(f'<g transform="translate({x},{y}) rotate({(-4,3,-2)[i]})"><rect x="-190" y="-190" width="900" height="380" rx="24" fill="#6A5636" stroke="#1A1208" stroke-width="9"/>'
+                +''.join(f'<path d="M-180,{k} H700" stroke="#3A2C18" stroke-width="4" opacity=".7"/>' for k in range(-150,180,38))
+                +f'<path d="M80,-150 Q430,{-185+8*tho(t,i):.0f} 730,-130 V150 Q420,185 80,140 Q40,0 80,-150Z" fill="{("#3E3A48","#57323A","#33424A")[i]}" stroke="#120B08" stroke-width="10"/><path d="M120,-100 Q400,-60 700,-90 M130,70 Q420,110 700,60" stroke="#120B08" stroke-width="6" fill="none" opacity=".6"/></g>')
             s+=f'<g transform="translate({x},{y+4*tho(t,i)}) rotate(-78) scale(2.2)">{ron.mat_nguoi(n,bieu="sung",liec=6*math.sin(t*.9+i*2),chop=chop(t,i*5+3))}</g>'
         return f'<g filter="url(#f_dem)">{s}</g>'
     cao=lambda x0,x1:G(lambda t,u:''.join(f'<path d="M{x0+(x1-x0)*kep(u/6)-k*60:.0f},{900+k*24} q-40,-10 -90,4" stroke="#D8CDB8" stroke-width="{9-k*2}" fill="none" opacity="{.6-k*.12:.2f}" stroke-linecap="round"/>' for k in range(4)))
@@ -549,13 +553,13 @@ def D21():
       T('bepron',[P('len',520,1010,1.6,dang='ngoi',bieu='buon'),P('din',1250,1010,1.65,dang='ngoi',bieu='so',flip=True),P('kha',1700,1000,1.45,dang='ngoi',bieu='thuong')],c0=(1.02,960,600),c1=(1.12,1000,640),sau=lua_(880,950,.7)),
       C('din',bieu='so',bg='bepron',vai='DIN')],
  120:[C('len',bieu='sung',bg='bepron',vai='LEN',s=3.7,run=1.0)],
- 121:[T('cua',[nam('din',1420,980,1.75,-90,bieu='thuong')],c0=(1.02,960,560),c1=(1.12,960,600),tren=LANH,**lf),
+ 121:[T('cua',[nam('din',1420,900,1.75,-90,bieu='thuong')],c0=(1.02,960,560),c1=(1.12,960,600),tren=LANH,**lf),
       C('din',bieu='thuong',bg='vach',rot=-20,liec=9,tren=LANH,**lf),
       T('cua',c0=(1.0,960,540),c1=(1.25,960,500),truoc=liep(lambda u:.85*em((u-1.2)/1.0)),tren=LANH),
-      T('cua',[nam('din',1420,990,1.75,-90,bieu='sung',vai=None)],c0=(1.1,960,560),c1=(1.2,960,540),truoc=liep(lambda u:.85),tren=LANH,**lf)],
+      T('cua',[nam('din',1420,870,1.75,-90,bieu='sung',vai=None)],c0=(1.1,960,560),c1=(1.2,960,540),truoc=liep(lambda u:.85),tren=LANH,**lf)],
  122:[V('cua',lambda t,u:H.then(0,0,1.7)+H.tay(-600+460*em(u/1.6)-460*em((u-5.2)/.8),430-180*em(u/1.6)+180*em((u-5.2)/.8),1.6,36,nam=.1+.5*em((u-5.2)/.6)),y=520,c0=(1.0,960,540),c1=(1.14,930,540),loc='lanh',tren=LANH),
       T('cua',c0=(1.4,960,560),c1=(1.5,960,540),truoc=liep(lambda u:.85),tren=LANH),
-      T('nha_toi',[nam('din',1500,940,1.85,-90,bieu='nham')],c0=(1.1,900,720),c1=(1.22,880,740),sau=G(lambda t,u:H.chan_dap(1000,900-60*(1-em(u/1.2)),1.0,1),'lanh'),tren=LANH,**lf),
+      T('nha_toi',[nam('din',1500,870,1.85,-90,bieu='nham')],c0=(1.1,900,720),c1=(1.22,880,740),sau=G(lambda t,u:H.chan_dap(1000,900-60*(1-em(u/1.2)),1.0,1),'lanh'),tren=LANH,**lf),
       C('din',bieu='nham',bg='nha_toi',rot=-70,y=640,tren=LANH,**lf)],
  123:[T('cua',c0=(1.0,960,540),c1=(1.14,960,520),truoc=liep(lambda u:.9*(1-em((u-2.4)/1.2))),tren=LANH)],
  124:[C('din',bieu='khoc',bg='bepron',vai='DIN',run=1.6),
@@ -636,8 +640,8 @@ def D24():
         return ve
     TREN_L=vet_trang(960,500,560,440,.14)
     return {
- 136:[T('thang',c0=(1.45,1100,720),c1=(1.6,1150,780),sau=G(lambda t,u:ron.ma_doi(1090,905,.86,cui=1,sang=0,mieng=0)+ron.tuong(1400,1030,.7,tay='che',moi=True,dung=1)+ron.nguoi('din',900+34*u,500+54*u,.78,bieu='so',mo_mieng=0,tt=(-18,-58),tp=(18,58))),suong=(980,.14)),
-      V('thang_toi',lambda t,u:f'<g transform="translate(-250,0) scale(3.2)">{ron.mat_nguoi("din",bieu="so",liec=12,mo_mieng=.2)}</g><g transform="translate(420,40)"><g filter="url(#r_vien)"><g transform="scale(2.5) rotate(-6)"><g filter="url(#r_ban)">{ron.dau_ma(5,0,0)}</g></g></g></g>' if False else f'<g transform="translate(-280,20) scale(3.1)">{ron.mat_nguoi("din",bieu="so",liec=12,mo_mieng=.2)}</g>'+ron.ma_doi(430,900,1.7,cui=1,sang=0,mieng=0),y=520,c0=(1.0,960,540),c1=(1.12,960,520),loc=None,sang=('#8AB0C8',.3)),
+ 136:[T('thang',c0=(1.18,1100,585),c1=(1.3,1140,630),sau=G(lambda t,u:ron.ma_doi(1090,905,.86,cui=1,sang=0,mieng=0)+ron.tuong(1400,1030,.7,tay='che',moi=True,dung=1)+ron.nguoi('din',900+34*u,500+54*u,.78,bieu='so',mo_mieng=0,tt=(-18,-58),tp=(18,58))),suong=(980,.14)),
+      V('thang_toi',lambda t,u:f'<g transform="translate(-250,0) scale(3.2)">{ron.mat_nguoi("din",bieu="so",liec=12,mo_mieng=.2)}</g><g transform="translate(420,40)"><g filter="url(#r_vien)"><g transform="scale(2.5) rotate(-6)"><g filter="url(#r_ban)">{ron.dau_ma(5,0,0)}</g></g></g></g>' if False else '<path d="M-900,720 C-860,380 -560,270 -290,270 C-20,270 260,380 300,720Z" fill="#2E3A46" stroke="#0C0A0E" stroke-width="12"/>'+f'<g transform="translate(-280,20) scale(3.1)">{ron.mat_nguoi("din",bieu="so",liec=12,mo_mieng=.2)}</g>'+ron.ma_doi(430,900,1.7,cui=1,sang=0,mieng=0),y=520,c0=(1.0,960,540),c1=(1.12,960,520),loc=None,sang=('#8AB0C8',.3)),
       C('din',bieu='so',bg='thang_toi',run=2.0),
       DAUMA('thang_toi',vai='KHOI_MA',s=3.4,x=1150,y=560,hien=.4,to=.5,nua=True)],
  137:[T('thang',c0=(1.6,1220,800),c1=(1.75,1240,820),sau=lop(TUONG(.55,1360,1020,.8),nguoi_(P('din',1100,1020,1.1,dang='quy',bieu='khoc',vai='DIN',run=2,**ONG),'dem'),L(1180,880,H.riu(0,0,.55,30),1,'dem')),tren=vet_trang(1250,850,460,300,.18)),
@@ -667,7 +671,7 @@ def D25():
             return nguoi_lung(t,'len',0,0,3.0)+H.tay_ma(-560+350*v,-560+110*v,2.2,30)+H.tay_ma(560-350*v,-560+110*v,2.2,150)
         return ve
     return {
- 142:[T('thang',c0=(1.45,1100,720),c1=(1.65,1180,820),sau=lop(TUONG(),G(lambda t,u:ron.nguoi('len',900+75*min(u,3.4),505+135*min(u,3.4),.82,bieu='thuong',tt=(-18,-58),tp=(18,58),mo_mieng=0),'dem')),suong=(980,.14),tren=tren),
+ 142:[T('thang',c0=(1.25,1100,610),c1=(1.5,1180,740),sau=lop(TUONG(),G(lambda t,u:ron.nguoi('len',900+75*min(u,3.4),505+135*min(u,3.4),.82,bieu='thuong',tt=(-18,-58),tp=(18,58),mo_mieng=0),'dem')),suong=(980,.14),tren=tren),
       V('thang',lambda t,u:H.bat(0,0,1,1,ca=True)+H.tay(-190+40*em(u/1.2),90,.7,70,ao='#4A3A52',nam=.4)+H.tay(190-40*em(u/1.2),90,.7,-70,ao='#4A3A52',nam=.4,flip=True),x=1180,y=920,c0=(2.4,1180,860),c1=(2.7,1180,880),loc='dem',sang=('#FFB060',.34)),
       C('len',bieu='cuoi',bg='thang_toi',vai='LEN',tren=vet_trang(960,450,520,420,.14))],
  143:[T('thang',c0=(1.5,1100,720),c1=(1.65,1060,660),sau=lop(bong_(1330,1020,.8,ngoi=True),TUONG(1500,1030,.75),BAT(),G(lambda t,u:ron.nguoi('len',1050-30*u,720-42*u,.8,bieu='khoc',mo_mieng=0,flip=True),'dem')),suong=(980,.14),tren=tren),
@@ -712,8 +716,8 @@ def D26():
       C('len',bieu='khoc',bg='san_som',run=2.5,s=3.5),
       T('mo_dem',c0=(1.2,500,640),c1=(1.3,460,640),loc='som',tren='<rect width="1920" height="1080" fill="#FFB890" opacity=".14" style="mix-blend-mode:screen"/>')],
  156:[T('duong_ngay',[P('lang',560,980,1.45,di=(360,820),bieu='thuong',tp=(-110,-30)),P('lang2',1180,985,1.45,di=(980,1440),bieu='thuong',tt=(110,30))],c0=(1.0,900,560),c1=(1.08,1060,560),
-       sau=G(lambda t,u:(lambda x:H.don_khieng(x,640,1.0)+ron.tuong(x,700-abs(math.sin(t*5.6))*9,.5,tay='bat',moi=True,mat_mo=0))(760+90*u),'ngay')),
-      T('mo_ngay',c0=(1.0,960,540),c1=(1.14,800,620),sau=G(lambda t,u:ron.tuong(960,960,.85,tay='bat',moi=True,mat_mo=0),'ngay')),
+       sau=G(lambda t,u:(lambda x:H.don_khieng(x,640,1.0)+tn(x,700-abs(math.sin(t*5.6))*9,.5,tay='bat',moi=True,mat_mo=0))(760+90*u),'ngay')),
+      T('mo_ngay',c0=(1.0,960,540),c1=(1.14,800,620),sau=G(lambda t,u:tn(960,960,.85,tay='bat',moi=True,mat_mo=0),'ngay')),
       TG('mo_cu',x=960,y=940,s=1.35,tay='bat',moi=False,c0=(1.0,960,540),c1=(1.18,960,500),mo=None,loc=None,suong=(960,.16))]}
 # ================================================= ĐOẠN 27 – NHIỀU NĂM SAU
 def D27():
@@ -730,7 +734,7 @@ def D27():
       T('thang',c0=(1.0,960,540),c1=(1.1,1000,580),sau=nguoi_(P('khach',1400,1000,1.0,di=(1700,1350),bieu='thuong'),'dem'))],
  160:[C('ne_lon',bieu='khoc',bg='bepam',vai='NE_LON',doi=(.45,'cuoi'),s=3.5,c0=(1.0,960,540),c1=(1.14,960,500)),
       T('bepam',[P('ne_lon',900,1000,1.75,bieu='cuoi',vai='NE_LON',tt=(-60,-20),tp=(100,10))],c0=(1.1,940,620),c1=(1.22,960,640),sau=noi_c(1400,930,1.0,loc='am'))],
- 161:[T('bepron',[nam('din_gia',660,860,1.35,-90),nam('len_gia',1180,900,1.4,-90),nam('ne_lon',1900,1000,1.45,-92)],c0=(1.0,960,540),c1=(1.14,1000,640),sau=lop(lua_(1350,960,1.0),khoi_(1350,800,.4))),
+ 161:[T('bepron',[nam('din_gia',660,800,1.35,-90),nam('len_gia',1180,850,1.4,-90),nam('ne_lon',1900,920,1.45,-92)],c0=(1.0,960,540),c1=(1.14,1000,640),sau=lop(lua_(1350,960,1.0),khoi_(1350,800,.4))),
       V('bepron',lambda t,u:'<path d="M-380,40 Q0,-140 380,40 Q0,120 -380,40Z" fill="#8A8680" stroke="#3A342E" stroke-width="9"/>'+H.noi(0,-30,1.9,True)+''.join(f'<circle cx="{(i*97)%620-310}" cy="{30+(i*31)%50-20}" r="{6+i%3*3}" fill="#FF9A3C" opacity="{.6+.4*math.sin(t*3+i):.2f}"/>' for i in range(14)),y=760,c0=(1.0,960,560),c1=(1.3,960,640),loc=None,sang=('#C8601A',.34)),
       goc('toi',lambda t,a,b:suong_(t,700,.06)+f'<ellipse cx="960" cy="640" rx="{170+14*nhieu(t,2,1):.0f}" ry="70" fill="#C8501A" opacity="{.6*(1-.7*em((t-a-1)/4)):.2f}" filter="url(#r_mo30)"/><circle cx="960" cy="650" r="{14+2*nhieu(t,3,2):.1f}" fill="#FFB04A" opacity="{1-.6*em((t-a-2)/4):.2f}"/>',(1.0,960,540),(1.1,960,560))]}
 
