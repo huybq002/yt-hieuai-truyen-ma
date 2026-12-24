@@ -2,12 +2,22 @@
 
 Xem trước: `assets/nhan-vat/bang-nhan-vat.png`, `assets/nhan-vat/bang-net-mat-dang.png`, `assets/bang-nen.png`, `assets/anh-mau/` (ảnh chuẩn phong cách).
 
-## Luật vẽ
+## Kiểu rợn (mặc định cho mọi tập mới)
+Luật người dùng đặt (24/12/2026): **đồ họa phải ghê rợn hơn, cả nhân vật lẫn bối cảnh**. Không hỏi lại. Đồ nghề ở `engine/ron.py` (`import ron`, thêm `ron.DEFS` vào `<defs>`):
+- **Ma:** `ron.dau_ma` (cận mặt), `ron.ma_doi` (toàn thân gầy, tay ngón dài, tay: buong|voi|vai): hốc mắt sâu, đốm sáng nhỏ, miệng há lệch, răng người hỏng, da xám nứt, tóc bết. Không dùng mắt tròn xoáy nước, miệng cười khâu chỉ.
+- **Người:** `ron.nguoi` (đầu nhỏ, thân dài, không má hồng, quầng mắt, nửa mặt chìm trong bóng), `so=True` khi hoảng.
+- **Bối cảnh:** tối, một nguồn sáng, cây khẳng khiu (`ron.cay`), trăng, sương (`ron.suong`), lá khô, chi tiết lạ giấu trong góc tối (đốm mắt dưới gầm sàn). Viền sáng lạnh `url(#r_vien)`. Phủ `ron.phu()` (tối bốn góc + nhiễu phim) lên trên cùng.
+- **Nơi/đồ riêng:** `ron.canh_nha_mo`, `ron.canh_cau_thang`, `ron.tuong` (tượng nhà mồ), `ron.com`. Truyện khác thì vẽ thêm cùng tinh thần này.
+- Cảnh ban ngày êm ấm vẫn được sáng, để lúc tối xuống mới tương phản; nhân vật vẫn dáng `ron.nguoi`.
+
+Các xưởng góc máy cũ (`MaHien`, `MaCan`, `dat_nguoi`, `Can`) và bảng nhân vật đầu to là **kiểu cũ**: tập mới dùng hàm trong `ron.py`.
+
+## Luật vẽ (kiểu cũ, chỉ để sửa các tập đã làm)
 - Hình phẳng một lớp màu, **viền gần đen K `#17100F`**. Người: viền 8; nhà cửa, đồ vật: 4–6; càng xa càng mảnh (`manh(svg,.62–.8)`).
 - Đầu to gần nửa người, má phính, mắt chấm, mũi một nét, thân hình chuông, tay ngắn. Nhận ra nhau bằng **tóc + màu áo**: hai người cùng khung không được trùng màu.
 - Nền sơ sài, dồn chi tiết vào đồ vật có vai trò (đèn, khăn, nồi). Đồ vật quan trọng phải có cảnh cận riêng.
 - Ma: mặt trắng xanh, hốc mắt đen có vòng nước sáng, miệng méo khâu chỉ, đầu hơi nghiêng. Người bị nhập: `ma=True`. Người sống thì mặt có cảm xúc, ma thì mặt rỗng.
-- Cái dễ thương giữ trước, cái rợn tới sau: con ma lần đầu thấy xa, mặt cúi; chỉ lộ mặt ở nấc thứ ba.
+- Con ma lần đầu thấy xa, mặt cúi; chỉ lộ mặt ở nấc thứ ba (giữ cả ở kiểu rợn).
 
 ## Bảng màu
 | Không khí | Màu |

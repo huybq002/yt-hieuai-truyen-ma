@@ -26,3 +26,5 @@
 - Giọng: giữ cách đọc như tập "Đứa em cõng về".
 - Trước khi dựng: tìm nhạc và tiếng mã nguồn mở theo kịch bản (cồng chiêng, gà, gỗ lê, chày giã, côn trùng); tra ảnh nhà, trang phục, tượng nhà mồ.
 - Chỉ giao bản 1080p.
+
+- Hình: dùng **kiểu rợn** (`engine/ron.py`, xem references/hinh.md). Đã vẽ 4 khung mẫu, chờ người dùng xem. Chưa đối chiếu được ảnh thật của tượng và nhà mồ.

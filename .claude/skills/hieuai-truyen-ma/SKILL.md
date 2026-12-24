@@ -9,7 +9,7 @@ Người dùng không rành kỹ thuật. Nói tiếng Việt đơn giản, khô
 
 **Lần dùng đầu tiên:** hỏi tên kênh của người dùng rồi sửa `KENH` trong `engine/canh.py`; cho họ chọn giọng người kể (xem `references/giong-ancavn.md`).
 
-Phong cách chuẩn: hình phẳng viền đen, đầu to dễ thương, đêm tối có một nguồn sáng, kể chậm rãi, ít hù doạ. Xem `assets/anh-mau/` và `templates/vi-du-mien-bac/` trước khi dựng hình (chỉ gợi ý hay viết truyện thì chưa cần). Phong cách học từ kênh mẫu, nhưng **truyện, nhân vật, tên, hình, tiếng đều phải là của mình**.
+Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: đồ họa phải ghê rợn hơn ở cả nhân vật lẫn bối cảnh, không kiểu dễ thương), hình phẳng viền đen, đêm tối có một nguồn sáng, kể chậm rãi. Vẽ theo `references/hinh.md`, mục “Kiểu rợn (mặc định)”. Xem `assets/anh-mau/` và `templates/vi-du-mien-bac/` trước khi dựng hình (chỉ gợi ý hay viết truyện thì chưa cần). Phong cách học từ kênh mẫu, nhưng **truyện, nhân vật, tên, hình, tiếng đều phải là của mình**.
 
 ## Bộ đồ nghề
 `SK` = thư mục chứa file này. `PY=$(bash SK/scripts/tim_python.sh)`. Windows không có Git Bash thì chạy bằng PowerShell: `$PY="$env:USERPROFILE\.venvs\hieuai-truyen-ma\Scripts\python.exe"`, rồi `& $PY SK\scripts\tm.py …`. Mọi việc chạy qua một lệnh: `$PY SK/scripts/tm.py <lệnh>` (không có lệnh → in hướng dẫn; `kho` → người, nền, tiếng đang có).
