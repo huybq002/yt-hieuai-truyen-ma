@@ -23,8 +23,17 @@ Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: 
 | Giọng từng vai, tạo giọng trên ancavn, credit | `references/giong-ancavn.md` |
 | Nhạc, tiếng động, âm lượng | `references/am-thanh.md` |
 | Soi lỗi trước khi giao | `references/tu-kiem.md` |
+| Lỗi kỹ thuật đã gặp (đọc trước khi dựng cả tập) | `references/pitfalls.md` |
 
 Thiếu Python/Playwright: nói rõ thiếu gì và **hỏi trước** rồi mới chạy bộ cài: Mac `bash SK/setup.sh`, Windows `powershell -ExecutionPolicy Bypass -File SK\setup.ps1` (chỉ lấy từ npm, PyPI chính thức).
+
+### Máy Linux (phiên Claude Code trên mây)
+Máy phiên mới còn trống: chạy `bash SK/setup-linux.sh` (được phép chạy, chỉ lấy từ PyPI/npm). Sau đó:
+- Dựng hình: `PY=$HOME/.venvs/hieuai-truyen-ma/bin/python`, giọng đọc: `$HOME/.venvs/hieuai-truyen-ma-giong/bin/python`.
+- Môi trường mạng cần cho phép `huggingface.co` (và các máy chủ tải file của nó) để lấy mô hình giọng, dò chữ.
+- Máy không có giọng nháp `nhap` (chỉ ra tiếng ngân): đoạn thử dùng luôn giọng VieNeu (miễn phí).
+- Video, nền (`3. Dựng/nen/`) và `ra/` không lưu trong git. Phiên mới dựng lại một tập: `tm.py dung-het "<tập>"` → `tm.py ghep "<tập>"` → `tm.py gui "<tập>"`. Giọng đã nằm trong git nên không phải đọc lại.
+- Tập mẫu đầy đủ nhất để chép cách làm: `Nắm cơm sau lễ bỏ mả/3. Dựng/` (đạo diễn góc máy `dao_dien.py`, cảnh `canh_bang.py`, đạo cụ `hinh_tap.py`, nền riêng `nen_tap.py`, ảnh bìa `anh_bia.py`, tiếng CC0 `am-thanh/`).
 
 ## Hai chế độ
 - **Tự làm (mặc định)** khi người dùng đã cho loại ma + vùng miền + tình cảm: tự chọn ý hay nhất, đi một mạch tới *đoạn thử 30 giây bằng giọng nháp*, rồi mới dừng.
@@ -58,13 +67,18 @@ Lấy 30 giây mở đầu của kịch bản, không dựng dài hơn khi chưa
 
 ### 4. Giọng thật
 **Người dùng đã chốt giọng VieNeu** (miễn phí, Apache-2.0, dùng được cho video kiếm tiền): chạy `python scripts/giong_vieneu.py <đoạn> KE="Thiện Minh" …` (môi trường có `vieneu`), rồi `tm.py chep`. Không cần hỏi về ancavn hay credit. Chỉ dùng cách dưới đây khi họ đổi ý.
+Sau `chep`, chạy `python scripts/soat_giong.py "<tập>"` (Python giọng đọc) để liệt kê câu máy nghe sai; thêm `--doc-lai 5` để đọc lại riêng những câu đó, câu khác giữ nguyên.
 `tm.py loi` ghi sẵn lời từng vai. Tạo theo `giong-ancavn.md`, lưu `giong/<VAI>.mp3`, rồi `tm.py chep`. Lời khớp dưới 0,9 thì nghe/đọc lại chữ trước khi dựng.
 
 ### 5. Dựng từng đoạn
+Cả tập: `tm.py dung-het "<tập>"` (chạy nền; đoạn chưa sửa thì giữ). Trước đó chạy `tm.py thoai` rồi `tm.py am` cho mọi đoạn: lỗi âm thanh lộ ra trong vài phút, không phải sau một giờ dựng.
 `xem` → sửa → `dung` (chạy nền; khoảng 2–5 phút máy cho mỗi phút phim, cảnh soi nước chậm nhất). `dung` tự chạy tự soi. Mắt mình phải xem bảng ảnh: máy không biết nhân vật cầm hụt cái đèn hay cười lúc đang khóc. Sửa hết mục "Cần sửa" rồi mới sang đoạn sau.
 
 ### 6. Ghép và giao
-`tm.py ghep "<thư mục tập>"` nối các đoạn, chỉnh âm lượng một lần cho cả phim, ra `2. Video/`. Soi theo `tu-kiem.md`. **Chỉ giao bản 1080p, không sinh bản 720p** (luật người dùng đặt). File gốc quá nặng để gửi thì nén lại vẫn giữ 1920×1080: `ffmpeg -i <phim>.mp4 -c:v libx264 -crf 23 -tune animation -pix_fmt yuv420p -c:a copy -movflags +faststart <bản giao>.mp4`. Giao video + mô tả YouTube + bảng nhân vật; nói thẳng chỗ chưa ổn và chỗ cần tai người nghe.
+`tm.py ghep "<thư mục tập>"` nối các đoạn, chỉnh âm lượng một lần cho cả phim, ra `2. Video/`. Soi theo `tu-kiem.md`. **Chỉ giao bản 1080p, không sinh bản 720p** (luật người dùng đặt). File quá nặng để gửi trong app thì `tm.py gui "<tập>"` (nén 2 lượt, vẫn 1920×1080; mặc định 380 MB). Giao video + mô tả YouTube + ảnh bìa + bảng nhân vật; nói thẳng chỗ chưa ổn và chỗ cần tai người nghe.
+
+### 6b. Bộ đăng YouTube và ảnh bìa
+Viết `2. Video/mo-ta-youtube.md` (3 tiêu đề, mô tả có câu rào và mốc thời gian theo độ dài thật của từng đoạn, không lộ kết, thẻ, lưu ý khi đăng, bảng nhân vật – giọng). Ảnh bìa **vẽ bằng chính hình của tập** (chép `anh_bia.py` của tập trước vào `3. Dựng/` rồi đổi bố cục): 2 bản A/B, 1920×1080, dưới 2 MB, chữ chính tối đa 2 từ, chữ không che mặt ma hay đồ vật chính. Vẽ xong phải mở ảnh xem.
 
 ### 7. Làm giàu kho
 Nhân vật, nền, đồ vật mới dùng được cho tập khác thì chuyển vào `engine/` (nhanvat.py, canh.py, nen.py), vẽ lại bảng bằng `python engine/bang.py`, ghi vào `so-tap.md`. Sửa engine xong phải dựng lại thử `templates/vi-du-mien-bac` (chép ra chỗ khác, giọng nháp) để chắc không hỏng tập cũ. Người dùng chê điều gì thì ghi luật mới vào đúng file references để tập sau không lặp lại.

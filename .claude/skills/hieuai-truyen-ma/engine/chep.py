@@ -1,5 +1,5 @@
 """Dò giờ từng chữ của file giọng → <file>.chu.json. Dùng mlx_whisper (Mac chip M) hoặc faster_whisper."""
-import sys,json,os
+import sys,json,os,subprocess
 def nghe(f):
     try:
         import mlx_whisper
@@ -12,5 +12,6 @@ def nghe(f):
 if __name__=='__main__':
     for f in sys.argv[1:]:
         j=f+'.chu.json'
-        if os.path.exists(j) and os.path.getmtime(j)>os.path.getmtime(f): continue
+        # file quá ngắn (< 2,5 giây) whisper hay bịa chữ: giữ giờ chia đều theo kịch bản; git chép lại không giữ giờ sửa file
+        if os.path.exists(j) and (os.path.getmtime(j)>os.path.getmtime(f) or float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout or 9)<2.5): continue
         w=nghe(f); json.dump(w,open(j,'w'),ensure_ascii=False); print(os.path.basename(f),'|',' '.join(a if p>=.6 else f'{a}(?)' for a,_,_,p in w))

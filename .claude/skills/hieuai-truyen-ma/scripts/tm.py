@@ -12,7 +12,9 @@
   nhanh <đoạn>                     dựng bản xem nhanh nhỏ (nửa số khung)
   dung <đoạn> [số luồng]           dựng trọn đoạn + tự soi
   soi  <đoạn>                      tự soi lại
+  dung-het <thư mục tập>           vẽ nền rồi dựng lần lượt mọi đoạn (đoạn chưa đổi thì giữ); chạy lại được
   ghep <thư mục tập>               ghép mọi đoạn thành video hoàn chỉnh, chỉnh âm lượng một lần
+  gui  <thư mục tập> [MB=380]      nén bản 1080p cho vừa mức gửi trong app (mặc định 380 MB)
   kho                              in danh sách nhân vật, nền, tiếng động đang có"""
 import sys,os,subprocess,json,re,glob,shutil,unicodedata
 os.environ['PYTHONUTF8']='1'
@@ -100,6 +102,32 @@ def main():
             n=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',d+'/ra/hinh.mp4'],capture_output=True,text=True).stdout.strip().strip(',')); x=wavfile.read(d+'/ra/mix.wav')[1]; m=n*1600; x=np.pad(x,((0,max(0,m-len(x))),(0,0)))[:m]; w.append(x); ds.append("file '"+(d+'/ra/hinh.mp4').replace('\\','/').replace("'","'\\''")+"'"); nh|=json.load(open(d+'/ra/dong.json'))['nhap']
         open(T+'/ds.txt','w',newline='\n').write('\n'.join(ds)); wavfile.write(T+'/mix.wav',48000,np.concatenate(w)); master(T+'/mix.wav',T+'/chot.wav'); ch(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',T+'/ds.txt','-c','copy',T+'/hinh.mp4'])
         ra=f'{g}/2. Video/{os.path.basename(g)}'+(' (giọng nháp)' if nh else '')+'.mp4'; ghep1(T+'/hinh.mp4',T+'/chot.wav',ra); shutil.rmtree(T); return print(len(D),'đoạn →',ra)
+    if l=='dung-het':
+        g=os.path.abspath(a[0])+'/3. Dựng'; D=sorted(glob.glob(glob.escape(g)+'/doan-*')); loi=[]
+        if not D: sys.exit('Không có đoạn nào trong '+g)
+        if os.path.exists(g+'/nen_tap.py'): ch([PY,__file__,'nen',D[0]])
+        chung=glob.glob(glob.escape(g)+'/*.py')
+        for d in D:
+            ten=os.path.basename(d); o=f'{d}/{ten}.mp4'; nguon=chung+[d+'/doan.py']+glob.glob(glob.escape(d)+'/giong/*')
+            if os.path.exists(o) and os.path.exists(d+'/ra/hinh.mp4') and os.path.getmtime(o)>max(map(os.path.getmtime,[q for q in nguon if not q.endswith('anh_bia.py')])): print('giữ',ten,flush=True); continue
+            os.makedirs(d+'/ra',exist_ok=True)
+            with open(d+'/ra/dung.log','w') as f: r=subprocess.run([PY,__file__,'dung',d,str(os.cpu_count() or 4)],stdout=f,stderr=subprocess.STDOUT)
+            print('LỖI' if r.returncode else 'xong',ten,f'(xem {d}/ra/dung.log)' if r.returncode else '',flush=True)
+            if r.returncode: loi.append(ten)
+        if loi: sys.exit('Đoạn dựng lỗi: '+', '.join(loi))
+        return
+    if l=='gui':
+        g=os.path.abspath(a[0]); ten=os.path.basename(g); f=f'{g}/2. Video/{ten}.mp4'; mb=float(a[1]) if len(a)>1 else 380; o=f'{g}/2. Video/{ten} - 1080p gửi.mp4'
+        if not os.path.exists(f): sys.exit('Chưa ghép: '+f)
+        if os.path.getsize(f)<=mb*1048576: return print('Bản gốc đã vừa, gửi thẳng:',f)
+        import tempfile
+        hoi=lambda *q:float(subprocess.run(['ffprobe','-v','error',*q,'-of','csv=p=0',f],capture_output=True,text=True).stdout.strip().strip(','))
+        dai=hoi('-show_entries','format=duration'); tieng=hoi('-select_streams','a','-show_entries','stream=bit_rate')
+        v=int((mb*1048576*8/dai-tieng)*.98/1000)
+        with tempfile.TemporaryDirectory() as tm_:
+            chung=['ffmpeg','-y','-v','error','-i',f,'-c:v','libx264','-preset','medium','-tune','animation','-b:v',f'{v}k','-pix_fmt','yuv420p','-passlogfile',tm_+'/p']
+            ch(chung+['-pass','1','-an','-f','null',os.devnull]); ch(chung+['-pass','2','-c:a','copy','-movflags','+faststart',o])
+        return print(f'{o} | {os.path.getsize(o)/1048576:.0f} MB, video {v} kbit/s')
     if not a: sys.exit(__doc__)
     d=os.path.abspath(a[0]); goc=os.path.dirname(d); RA=d+'/ra'
     if l in('dem','loi'):
