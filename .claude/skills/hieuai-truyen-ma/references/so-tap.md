@@ -7,12 +7,13 @@
 |---|---|---|---|---|---|---|
 | 2 | Đứa em cõng về | Ma huýt sáo · bản Mông, Tây Bắc, cuối đông | anh em, ân hận | em thật còn sống ngoài hốc đá, không dám đáp | huýt sáo ba tiếng, nốt hụt, cái mang hình người, con Mực | Đã dựng xong 1080p, có bộ đăng YouTube |
 | 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Xong kịch bản (~30 phút), chờ duyệt |
+| 4 | Hai cái vía | Gọi vía nhầm · người Thái, Sơn La, mùa măng | vợ chồng, ân hận | người kể buông tay vợ rồi nói dối; thứ được gọi về là thứ chưa ai từng gọi | hai cầu thang, đếm bậc, bấm tay hai cái, áo biết thở, năm dấu ngón tay, đặt tên cho ma, áo thứ năm | Xong kịch bản (~23–25 phút), chờ duyệt |
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
 - **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
 - **Ghế đầu bàn** – bản Mông · cha con · thứ ngồi vào ghế cha, ăn đủ bảy bữa thì thành cha. (Cũng đếm bảy bữa như tập 3: đổi luật nếu làm.)
-- *(Gợi ý 25/12/2026, chi tiết ở "Tập 4 - ý tưởng/y-tuong.md")* **Hai cái vía** – gọi vía, người Thái, Sơn La · vợ chồng · hai cái vía cùng về, vía thật còn giận. **Mặt nạ không tháo** – người Dao · thầy trò · mặt nạ trên vách giống dần mặt trò. **Người múc nước đêm** – giếng làng, Hà Tĩnh · chị dâu, em chồng · chị gánh nước vì sợ cháy lần nữa. **Chỗ trống bên trái** – rừng táng treo, Kon Tum · cha con · giữ chỗ cho người con mất tích.
+- *(Gợi ý 25/12/2026, chi tiết ở "Tập 4 - ý tưởng/y-tuong.md")* **Mặt nạ không tháo** – người Dao · thầy trò · mặt nạ trên vách giống dần mặt trò. **Người múc nước đêm** – giếng làng, Hà Tĩnh · chị dâu, em chồng · chị gánh nước vì sợ cháy lần nữa. **Chỗ trống bên trái** – rừng táng treo, Kon Tum · cha con · giữ chỗ cho người con mất tích.
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
