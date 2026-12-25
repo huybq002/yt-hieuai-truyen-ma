@@ -12,6 +12,7 @@
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
 - **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
 - **Ghế đầu bàn** – bản Mông · cha con · thứ ngồi vào ghế cha, ăn đủ bảy bữa thì thành cha. (Cũng đếm bảy bữa như tập 3: đổi luật nếu làm.)
+- *(Gợi ý 25/12/2026, chi tiết ở "Tập 4 - ý tưởng/y-tuong.md")* **Hai cái vía** – gọi vía, người Thái, Sơn La · vợ chồng · hai cái vía cùng về, vía thật còn giận. **Mặt nạ không tháo** – người Dao · thầy trò · mặt nạ trên vách giống dần mặt trò. **Người múc nước đêm** – giếng làng, Hà Tĩnh · chị dâu, em chồng · chị gánh nước vì sợ cháy lần nữa. **Chỗ trống bên trái** – rừng táng treo, Kon Tum · cha con · giữ chỗ cho người con mất tích.
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
