@@ -428,301 +428,303 @@
 [KỂ] Nó kéo Ín về phía hốc đá. Ín bám lấy tay tôi.
 [CẢNH 137 | 14:20] Cận ngón cái cô bấm liên hồi, hai cái, hai cái, hai cái.
 [KỂ] Cô ấy bấm tay tôi. Hai cái. Hai cái. Rồi hai cái nữa.
-[CẢNH 138 | 14:24] Cận bàn tay người chồng: từng ngón tự mở ra.
+[CẢNH 138 | 14:24] Mặt Ín hiện ra giữa màn sương, sát mặt chồng, mắt mở to.
+[THOẠI | Ín | giọng: nữ, trẻ, van] Đừng bỏ em ở lại một mình.
+[CẢNH 139 | 14:28] Cận bàn tay người chồng: từng ngón tự mở ra.
 [NHẠC] im lặng
 [KỂ] Tôi không tuột tay.
 [KỂ] Tôi buông.
-[CẢNH 139 | 14:28] Người chồng chạy trong sương, không ngoái lại, bàn tay vợ còn chìa ra phía sau.
+[CẢNH 140 | 14:31] Người chồng chạy trong sương, không ngoái lại, bàn tay vợ còn chìa ra phía sau.
 [SFX] tiếng chân chạy xa dần
 [KỂ] Tôi buông tay vợ tôi, rồi tôi chạy.
-[CẢNH 140 | 14:31] Trở lại nhà ông mo, ông nhắm mắt, đặt tay lên vai người chồng.
+[CẢNH 141 | 14:34] Trở lại nhà ông mo, ông nhắm mắt, đặt tay lên vai người chồng.
 [KỂ] Ông mo không mắng. Ông chỉ nhắm mắt lại.
 [THOẠI | Ông mo Chựa | giọng: nam, già, buồn] Vía rơi ở hốc đá mà chú gọi ở đầu bản. Nó nghe làm sao được.
 
 ## Đoạn 21 – Thứ chưa ai gọi
 [NHẠC] drone trầm
-[CẢNH 141 | 14:42] Ông mo vẽ trên tro bếp một vòng tròn, giữa vòng là một chấm.
+[CẢNH 142 | 14:45] Ông mo vẽ trên tro bếp một vòng tròn, giữa vòng là một chấm.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, run] Vậy cái gì đã thưa cháu.
 [THOẠI | Ông mo Chựa | giọng: nam, già, trầm] Cái ở trong hốc. Rừng có những thứ không phải ma. Chưa từng làm người, chưa có tên, chưa có mặt.
-[CẢNH 142 | 14:52] Hình minh họa: dáng cao gầy không mặt ngồi co trong hốc đá, ngoài hốc người đi qua, qua mùa này mùa khác.
+[CẢNH 143 | 14:55] Hình minh họa: dáng cao gầy không mặt ngồi co trong hốc đá, ngoài hốc người đi qua, qua mùa này mùa khác.
 [KỂ] Nó ngồi trong hốc ấy không biết bao nhiêu đời. Nghe người ta gọi nhau ngoài rừng.
 [KỂ] Chưa một ai gọi nó.
-[CẢNH 143 | 15:00] Cũng dáng ấy ngồi cạnh người vợ trong đêm, bắt chước cô ôm gối.
+[CẢNH 144 | 15:03] Cũng dáng ấy ngồi cạnh người vợ trong đêm, bắt chước cô ôm gối.
 [KỂ] Đêm Ín ngồi trong hốc khóc, nó ngồi bên cạnh. Nó nghe Ín gọi tên tôi đến sáng.
-[CẢNH 144 | 15:06] Dáng ấy ngẩng khuôn mặt nhẵn lên khi nghe tiếng gọi vọng tới.
+[CẢNH 145 | 15:09] Dáng ấy ngẩng khuôn mặt nhẵn lên khi nghe tiếng gọi vọng tới.
 [KỂ] Rồi tôi gọi. Tôi gọi sai chỗ. Nó tưởng tôi gọi nó.
-[CẢNH 145 | 15:10] Ông mo giơ ba ngón tay.
+[CẢNH 146 | 15:13] Ông mo giơ ba ngón tay.
 [THOẠI | Ông mo Chựa | giọng: nam, già, nghiêm] Thân chỉ chứa được một vía. Quá gà gáy sáng mai, trong kia thành Ín, ngoài kia sẽ quên mình là ai.
-[CẢNH 146 | 15:18] Ông mo buộc sợi chỉ dài vào cổ tay người chồng.
+[CẢNH 147 | 15:21] Ông mo buộc sợi chỉ dài vào cổ tay người chồng.
 [THOẠI | Ông mo Chựa | giọng: nam, già, dặn] Ra đúng chỗ chú buông tay. Nói thật với nó. Nó chịu thì nắm tay dắt về, đừng buông nữa.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ] Còn cái ở trong nhà.
 [THOẠI | Ông mo Chựa | giọng: nam, già, lắc đầu] Đánh không được, đuổi không được. Chú mời nó về. Nó phải tự tay trả áo.
 
 ## Đoạn 22 – Người vợ tốt hơn
 [NHẠC] ấm
-[CẢNH 147 | 15:35] Chiều, người vợ đứng ở đầu thang đón chồng, tóc búi đẹp, cười tươi, bếp thơm.
+[CẢNH 148 | 15:39] Chiều, người vợ đứng ở đầu thang đón chồng, tóc búi đẹp, cười tươi, bếp thơm.
 [KỂ] Chiều tôi về. Nó đứng ở đầu cầu thang đón tôi.
 [KỂ] Búi tóc trên đầu nó tròn và gọn. Đẹp hơn cả Ín búi.
-[CẢNH 148 | 15:44] Mâm cơm đầy đặn, nó gắp thức ăn cho chồng, khăn lau tay đưa sẵn.
+[CẢNH 149 | 15:47] Mâm cơm đầy đặn, nó gắp thức ăn cho chồng, khăn lau tay đưa sẵn.
 [KỂ] Mâm cơm dọn sẵn. Toàn món tôi thích. Nó gắp cho tôi, không sai một món.
-[CẢNH 149 | 15:49] Cận gương mặt giống Ín hoàn toàn, chỉ có nước mắt chảy ngược từ má lên mắt.
+[CẢNH 150 | 15:52] Cận gương mặt giống Ín hoàn toàn, chỉ có nước mắt chảy ngược từ má lên mắt.
 [NHẠC] drone trầm
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, dịu dàng] Anh đi gặp ông mo à.
-[CẢNH 150 | 15:52] Người chồng đặt bát xuống, tay run.
+[CẢNH 151 | 15:56] Người chồng đặt bát xuống, tay run.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, van nài] Em làm gì hại nhà mình đâu. Em học chăm lắm mà.
 [KỂ] Tôi không đáp được. Nó nói đúng.
-[CẢNH 151 | 16:00] Nó nghiêng người, thì thầm.
+[CẢNH 152 | 16:03] Nó nghiêng người, thì thầm.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, thì thầm] Em ngồi cạnh cô ấy cả đêm. Em biết anh buông tay.
-[CẢNH 152 | 16:05] Ánh lửa hắt lên, hai cái bóng trên vách cùng quay sang nhìn người chồng.
+[CẢNH 153 | 16:08] Ánh lửa hắt lên, hai cái bóng trên vách cùng quay sang nhìn người chồng.
 [NHẠC] căng
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, rất ngọt] Cô ấy giận anh. Em thì không. Em không bao giờ giận anh.
-[CẢNH 153 | 16:10] Người chồng nhìn khuôn mặt vợ quá đỗi hoàn hảo, rồi nhìn chiếc áo nhỏ nước.
+[CẢNH 154 | 16:13] Người chồng nhìn khuôn mặt vợ quá đỗi hoàn hảo, rồi nhìn chiếc áo nhỏ nước.
 [KỂ] Mọi người ạ. Có một lúc, tôi đã muốn gật đầu.
 [SFX] giọt nước rơi, một tiếng rất to
 [KỂ] Rồi cái áo trên sào nhỏ xuống một giọt nước. Đúng vào mu bàn tay tôi. Lạnh như tay Ín hôm ấy.
 
 ## Đoạn 23 – Chuyện của nó
 [NHẠC] drone trầm
-[CẢNH 154 | 16:22] Khuya, nó ngồi ôm gối bên bếp than, bóng cao trên vách cũng ôm gối.
+[CẢNH 155 | 16:26] Khuya, nó ngồi ôm gối bên bếp than, bóng cao trên vách cũng ôm gối.
 [KỂ] Nó không giận khi thấy tôi im. Nó ngồi ôm gối, nhìn than, rồi kể.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, chậm] Ở trong ấy không có ngày. Chỉ có tiếng.
-[CẢNH 155 | 16:31] Hình minh họa: hốc đá nhìn từ trong ra, ánh sáng nhỏ, bóng người qua lại ngoài kia.
+[CẢNH 156 | 16:35] Hình minh họa: hốc đá nhìn từ trong ra, ánh sáng nhỏ, bóng người qua lại ngoài kia.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, thì thầm] Người ta đi qua, gọi nhau. Mẹ ơi. Con ơi. Mình ơi.
-[CẢNH 156 | 16:36] Trong hốc, một dáng gầy ngửa mặt nhẵn, miệng chưa có, cố há ra.
+[CẢNH 157 | 16:40] Trong hốc, một dáng gầy ngửa mặt nhẵn, miệng chưa có, cố há ra.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, ngập ngừng] Em cũng muốn thưa. Mà không ai gọi em cả.
-[CẢNH 157 | 16:40] Than hồng, cái bóng trên vách co lại nhỏ xíu.
+[CẢNH 158 | 16:44] Than hồng, cái bóng trên vách co lại nhỏ xíu.
 [KỂ] Cái bóng cao tới mái ấy co lại. Nhỏ bằng một đứa trẻ.
 [KỂ] Tôi sợ nó mấy đêm nay. Bây giờ tôi vẫn sợ. Nhưng tôi thấy thương nó nữa, và thế còn khó hơn.
-[CẢNH 158 | 16:52] Nó nhìn lên, một giọt nước chảy ngược từ má lên mắt.
+[CẢNH 159 | 16:55] Nó nhìn lên, một giọt nước chảy ngược từ má lên mắt.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, van] Anh đừng ra gỡ gai. Sáng mai là em nhớ hết rồi. Nhớ cả cái hôm cưới.
-[CẢNH 159 | 16:58] Người chồng siết sợi chỉ đen trên cổ tay.
+[CẢNH 160 | 17:02] Người chồng siết sợi chỉ đen trên cổ tay.
 [KỂ] Sáng mai. Quá gà gáy sáng mai, nó sẽ nhớ hết. Còn Ín của tôi thì quên hết.
 
 ## Đoạn 24 – Người không mặt
 [NHẠC] drone trầm
-[CẢNH 160 | 17:06] Đêm thứ ba, người chồng gỡ từng cành gai trên cầu thang nữ.
+[CẢNH 161 | 17:09] Đêm thứ ba, người chồng gỡ từng cành gai trên cầu thang nữ.
 [SFX] gai gãy
 [KỂ] Đêm thứ ba, tôi ra gỡ gai. Gỡ đến bậc cuối thì sương lên.
-[CẢNH 161 | 17:11] Dưới chân thang, một phụ nữ áo chàm, búi tóc trên đỉnh, đứng quay lưng.
+[CẢNH 162 | 17:14] Dưới chân thang, một phụ nữ áo chàm, búi tóc trên đỉnh, đứng quay lưng.
 [KỂ] Dưới chân thang có người đứng quay lưng. Áo chàm. Tóc búi cao, cài lệch một bên.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, nghẹn] Ín ơi.
-[CẢNH 162 | 17:18] Người đàn bà từ từ quay lại.
+[CẢNH 163 | 17:22] Người đàn bà từ từ quay lại.
 [SFX] gió ngừng
 [KỂ] Người ấy quay lại.
-[CẢNH 163 | 17:20] Cận: khuôn mặt mờ nhẵn, chỉ còn mờ mờ một khóe môi; mắt mũi đã tan vào da.
+[CẢNH 164 | 17:24] Cận: khuôn mặt mờ nhẵn, chỉ còn mờ mờ một khóe môi; mắt mũi đã tan vào da.
 [NHẠC] căng
 [KỂ] Không có mắt. Không có mũi. Chỉ còn một khóe môi mờ đi như vết mực gặp nước.
 [KỂ] Cái mặt trong nhà rõ thêm bao nhiêu, cái mặt ngoài này mất đi bấy nhiêu.
-[CẢNH 164 | 17:32] Người chồng lùi nửa bước, rồi dừng, nhìn xuống bàn chân trần xước bùn của cô.
+[CẢNH 165 | 17:35] Người chồng lùi nửa bước, rồi dừng, nhìn xuống bàn chân trần xước bùn của cô.
 [KỂ] Chân tôi muốn chạy. Đôi chân này đã chạy một lần rồi.
-[CẢNH 165 | 17:36] Anh bước tới, nắm lấy bàn tay lạnh ngắt.
+[CẢNH 166 | 17:39] Anh bước tới, nắm lấy bàn tay lạnh ngắt.
 [KỂ] Tôi bước xuống. Tôi nắm lấy tay cô ấy, bấm hai cái.
-[CẢNH 166 | 17:40] Cận hai bàn tay; ngón cái cô động đậy rất khẽ, một cái.
+[CẢNH 167 | 17:43] Cận hai bàn tay; ngón cái cô động đậy rất khẽ, một cái.
 [NHẠC] im lặng
 [KỂ] Rất lâu sau, ngón tay ấy động đậy. Một cái. Yếu lắm.
-[CẢNH 167 | 17:44] Cô rút tay, quay lưng đi vào sương về phía rừng; chồng đi theo.
+[CẢNH 168 | 17:48] Cô rút tay, quay lưng đi vào sương về phía rừng; chồng đi theo.
 [KỂ] Rồi cô ấy rút tay lại. Cô ấy quay lưng, đi về phía rừng.
 
 ## Đoạn 25 – Đừng buông
 [NHẠC] căng
-[CẢNH 168 | 17:51] Rừng tre đêm, sương ngập, người chồng đuổi kịp nắm tay vợ, sợi chỉ đen nối về phía sau.
+[CẢNH 169 | 17:54] Rừng tre đêm, sương ngập, người chồng đuổi kịp nắm tay vợ, sợi chỉ đen nối về phía sau.
 [KỂ] Tôi đuổi theo, chụp được tay cô ấy ở bìa rừng. Lần này tôi nắm chặt.
-[CẢNH 169 | 17:56] Bàn tay trong tay anh dài ra, đốt ngón nổi lên như đốt tre.
+[CẢNH 170 | 17:59] Bàn tay trong tay anh dài ra, đốt ngón nổi lên như đốt tre.
 [SFX] tiếng tre cọ kèn kẹt
 [KỂ] Đi được một quãng, bàn tay trong tay tôi dài ra. Tôi sờ thấy đốt tre.
 [KỂ] Tôi không buông.
-[CẢNH 170 | 18:03] Tóc ướt từ trong sương quấn quanh cổ tay anh.
+[CẢNH 171 | 18:06] Tóc ướt từ trong sương quấn quanh cổ tay anh.
 [KỂ] Có cái gì như tóc ướt quấn lên cổ tay. Quấn mãi, quấn mãi.
 [KỂ] Tôi không buông.
-[CẢNH 171 | 18:09] Trong sương quanh anh, hàng chục bàn tay chìa ra, bàn tay nào cũng giống tay Ín, cũng bấm hai cái vào không khí.
+[CẢNH 172 | 18:13] Trong sương quanh anh, hàng chục bàn tay chìa ra, bàn tay nào cũng giống tay Ín, cũng bấm hai cái vào không khí.
 [KỂ] Rồi trong sương chìa ra rất nhiều bàn tay. Tay nào cũng là tay Ín. Tay nào cũng bấm hai cái.
 [THOẠI | Ín ngoài cửa | giọng: nữ, nhiều giọng chồng nhau, thì thào] Anh ơi. Bên này. Em đây.
-[CẢNH 172 | 18:19] Người chồng nhắm mắt, ghì bàn tay xấu xí nhất vào ngực.
+[CẢNH 173 | 18:23] Người chồng nhắm mắt, ghì bàn tay xấu xí nhất vào ngực.
 [KỂ] Tôi nhắm mắt lại. Tôi ôm bàn tay thô ráp nhất vào ngực mình.
 [KỂ] Vì Ín đang giận tôi. Người đang giận thì không gọi ngọt như thế.
-[CẢNH 173 | 18:29] Những bàn tay kia tan thành sương; chỉ còn một bàn tay nhỏ lạnh.
+[CẢNH 174 | 18:32] Những bàn tay kia tan thành sương; chỉ còn một bàn tay nhỏ lạnh.
 [SFX] gió thở ra
 [KỂ] Những bàn tay kia tan đi. Chỉ còn một bàn tay nhỏ, lạnh, đầy bùn.
 
 ## Đoạn 26 – Người chạy ngược
 [NHẠC] căng
-[CẢNH 174 | 18:35] Rừng tre, sương mở ra một lối hẹp, hai người đi, sợi chỉ đen căng.
+[CẢNH 175 | 18:39] Rừng tre, sương mở ra một lối hẹp, hai người đi, sợi chỉ đen căng.
 [KỂ] Sương mở ra một lối, vừa đủ hai người đi. Rồi phía trước có tiếng chân.
 [SFX] tiếng chân chạy dồn, tới gần
-[CẢNH 175 | 18:41] Từ trong sương, một người đàn ông chạy ngược lại, mặt chưa rõ.
+[CẢNH 176 | 18:44] Từ trong sương, một người đàn ông chạy ngược lại, mặt chưa rõ.
 [KỂ] Có người chạy ngược về phía chúng tôi. Chạy rất nhanh. Tôi nhận ra cái dáng chạy ấy.
-[CẢNH 176 | 18:47] Cận mặt người chạy: chính là Pản, mắt trợn, miệng há, tay phải trống không.
+[CẢNH 177 | 18:50] Cận mặt người chạy: chính là Pản, mắt trợn, miệng há, tay phải trống không.
 [KỂ] Đó là tôi.
 [KỂ] Tôi của cái hôm mất Ín. Mắt trợn lên. Bàn tay phải xòe ra, trống không.
-[CẢNH 177 | 18:54] Người chạy lướt qua sát vai, không nhìn ai, tan vào sương.
+[CẢNH 178 | 18:57] Người chạy lướt qua sát vai, không nhìn ai, tan vào sương.
 [KỂ] Nó chạy qua sát vai tôi. Nó không nhìn tôi. Cũng không ngoái lại.
-[CẢNH 178 | 18:59] Lại một Pản nữa chạy ra từ sương, rồi một Pản nữa.
+[CẢNH 179 | 19:02] Lại một Pản nữa chạy ra từ sương, rồi một Pản nữa.
 [KỂ] Rồi lại một tôi nữa chạy ra. Rồi một tôi nữa. Cả khu rừng toàn tiếng chân tôi bỏ chạy.
-[CẢNH 179 | 19:05] Ín đứng khựng, khuôn mặt mờ quay theo từng người chạy.
+[CẢNH 180 | 19:09] Ín đứng khựng, khuôn mặt mờ quay theo từng người chạy.
 [KỂ] Ín đứng nhìn theo từng người một. Đêm nào ở ngoài này, cô ấy cũng phải nhìn cảnh đó.
-[CẢNH 180 | 19:11] Người chồng bước lên chắn trước mắt cô, quay lưng lại với đám người chạy.
+[CẢNH 181 | 19:15] Người chồng bước lên chắn trước mắt cô, quay lưng lại với đám người chạy.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, khàn] Đừng nhìn nó. Nhìn anh này. Anh đi vào, không chạy ra.
-[CẢNH 181 | 19:16] Đám người chạy tan dần, sương lặng.
+[CẢNH 182 | 19:20] Đám người chạy tan dần, sương lặng.
 [SFX] im bặt
 [KỂ] Tiếng chân thưa dần, rồi tắt hẳn. Trước mặt chúng tôi là vòng măng.
 
 ## Đoạn 27 – Nói thật
 [NHẠC] im lặng
-[CẢNH 182 | 19:23] Cửa hốc đá, vòng măng đã cao quá đầu người; cô đứng trong hốc, quay lưng.
+[CẢNH 183 | 19:26] Cửa hốc đá, vòng măng đã cao quá đầu người; cô đứng trong hốc, quay lưng.
 [KỂ] Cô ấy bước vào hốc, đứng lại đúng chỗ rêu lún.
-[CẢNH 183 | 19:27] Người chồng quỳ trên đá, tay vẫn nắm tay cô.
+[CẢNH 184 | 19:30] Người chồng quỳ trên đá, tay vẫn nắm tay cô.
 [KỂ] Tôi quỳ xuống. Tôi nói to, cho cả rừng nghe.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, khóc, nói rõ từng chữ] Anh không tuột tay. Anh buông. Em bấm tay anh sáu cái, anh vẫn buông. Anh bỏ chạy.
-[CẢNH 184 | 19:37] Cận lưng cô, vai run nhẹ.
+[CẢNH 185 | 19:40] Cận lưng cô, vai run nhẹ.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, nghẹn] Anh nói dối cả bản. Nói dối cả ông mo. Rồi em về, anh lại đuổi em.
-[CẢNH 185 | 19:43] Giọt nước rơi từ cằm nhẵn của cô xuống mu bàn tay anh.
+[CẢNH 186 | 19:46] Giọt nước rơi từ cằm nhẵn của cô xuống mu bàn tay anh.
 [SFX] giọt nước
 [KỂ] Một giọt nước rơi xuống tay tôi. Ấm.
-[CẢNH 186 | 19:46] Trên khuôn mặt nhẵn, một con mắt hiện ra, đỏ hoe, rồi con mắt nữa.
+[CẢNH 187 | 19:49] Trên khuôn mặt nhẵn, một con mắt hiện ra, đỏ hoe, rồi con mắt nữa.
 [NHẠC] ấm
 [KỂ] Trên khuôn mặt nhẵn ấy, một con mắt mở ra. Rồi con mắt kia. Đỏ hoe.
-[CẢNH 187 | 19:51] Khuôn miệng hiện ra, mếu.
+[CẢNH 188 | 19:55] Khuôn miệng hiện ra, mếu.
 [THOẠI | Ín ngoài cửa | giọng: nữ, trẻ, khóc, giận] Em gọi anh cả đêm.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ] Anh biết. Anh có nghe. Anh nghe mà anh vẫn chạy.
-[CẢNH 188 | 19:59] Cận hai bàn tay, ngón cái cô bấm mạnh một cái, rồi một cái nữa.
+[CẢNH 189 | 20:02] Cận hai bàn tay, ngón cái cô bấm mạnh một cái, rồi một cái nữa.
 [KỂ] Cô ấy nhìn tôi rất lâu. Rồi ngón tay ấy bấm.
 [KỂ] Hai cái. Đau điếng.
 [KỂ] Cô ấy chưa tha cho tôi. Cô ấy chỉ nói là, em sợ. Đưa em về.
 
 ## Đoạn 28 – Anh là ai
 [NHẠC] drone trầm
-[CẢNH 189 | 20:12] Đường về trong rừng, trời tối nhất trước rạng, hai người dắt nhau.
+[CẢNH 190 | 20:15] Đường về trong rừng, trời tối nhất trước rạng, hai người dắt nhau.
 [KỂ] Đường về xa gấp đôi đường đi. Ín bước mỗi lúc một chậm.
-[CẢNH 190 | 20:16] Cận bàn tay cô, đầu ngón trong mờ, nhìn thấy lá phía sau.
+[CẢNH 191 | 20:19] Cận bàn tay cô, đầu ngón trong mờ, nhìn thấy lá phía sau.
 [KỂ] Tôi nhìn xuống. Qua đầu ngón tay cô ấy, tôi thấy được cả lá rừng.
 [THOẠI | Ín ngoài cửa | giọng: nữ, trẻ, lơ mơ] Mình đi đâu thế anh.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ] Về nhà. Nhà mình có hai cầu thang.
-[CẢNH 191 | 20:28] Cô nghiêng đầu nhìn chồng, ánh mắt xa lạ.
+[CẢNH 192 | 20:31] Cô nghiêng đầu nhìn chồng, ánh mắt xa lạ.
 [NHẠC] im lặng
 [THOẠI | Ín ngoài cửa | giọng: nữ, trẻ, ngơ ngác] Anh là ai.
 [KỂ] Tôi tưởng mình đã nghe hết những câu đáng sợ nhất đời. Chưa. Câu ấy mới là đáng sợ nhất.
-[CẢNH 192 | 20:36] Người chồng cõng vợ lên lưng, bước tiếp, miệng nói không ngừng.
+[CẢNH 193 | 20:40] Người chồng cõng vợ lên lưng, bước tiếp, miệng nói không ngừng.
 [NHẠC] ấm
 [KỂ] Tôi cõng cô ấy lên lưng. Tôi vừa đi vừa kể. Kể hết.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, vừa thở vừa nói] Em sợ tối. Em ghét cá trê. Em búi tóc một vòng tay là xong.
-[CẢNH 193 | 20:47] Đầu cô tựa lên vai anh; sau lưng, sương trôi.
+[CẢNH 194 | 20:50] Đầu cô tựa lên vai anh; sau lưng, sương trôi.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, nghẹn] Em đứng trên tảng đá, nước lên tới gối. Em bảo, lần sau anh chạy thì nhớ cầm em theo.
-[CẢNH 194 | 20:54] Cận ngón tay cô trên vai anh khẽ cử động.
+[CẢNH 195 | 20:57] Cận ngón tay cô trên vai anh khẽ cử động.
 [KỂ] Trên vai tôi, có một ngón tay động đậy.
 [THOẠI | Ín ngoài cửa | giọng: nữ, trẻ, rất khẽ] Thế mà anh có cầm đâu.
 [KỂ] Tôi vừa khóc vừa cười. Cô ấy nhớ ra tôi. Nhớ ra bằng đúng cái tội của tôi.
 
 ## Đoạn 29 – Trước lúc gà gáy
 [NHẠC] căng
-[CẢNH 195 | 21:08] Hai người dắt nhau xuống bản, trời xanh đen, phía sau sương không đuổi theo.
+[CẢNH 196 | 21:11] Hai người dắt nhau xuống bản, trời xanh đen, phía sau sương không đuổi theo.
 [KỂ] Chúng tôi về tới sân thì trời đã chuyển màu. Gà sắp gáy.
-[CẢNH 196 | 21:12] Đầu cầu thang nữ, người mặc áo chàm đứng chắn, mặt giống hệt Ín.
+[CẢNH 197 | 21:16] Đầu cầu thang nữ, người mặc áo chàm đứng chắn, mặt giống hệt Ín.
 [KỂ] Nó đứng ở đầu cầu thang. Nó đã lấy cái áo trên sào mặc vào người.
-[CẢNH 197 | 21:18] Sau lưng nó, bên bếp, một người phụ nữ nằm nghiêng bất động, tóc xõa.
+[CẢNH 198 | 21:21] Sau lưng nó, bên bếp, một người phụ nữ nằm nghiêng bất động, tóc xõa.
 [KỂ] Nó đã bước ra khỏi Ín, như người ta bước ra khỏi cửa. Sau lưng nó, thân vợ tôi nằm im bên bếp.
-[CẢNH 198 | 21:25] Hai người giống nhau nhìn nhau, một trên một dưới, giữa là chín bậc thang.
+[CẢNH 199 | 21:28] Hai người giống nhau nhìn nhau, một trên một dưới, giữa là chín bậc thang.
 [KỂ] Hai người nhìn nhau. Ở giữa là chín bậc thang.
-[CẢNH 199 | 21:29] Người ở trên cúi xuống, bóng nó đổ dài kín cả cầu thang, cao lêu nghêu.
+[CẢNH 200 | 21:32] Người ở trên cúi xuống, bóng nó đổ dài kín cả cầu thang, cao lêu nghêu.
 [THOẠI | Người trong nhà | giọng: nữ, trẻ, giọng vỡ ra, trầm dần] Anh gọi em mà. Anh gọi em về mà.
-[CẢNH 200 | 21:33] Cổ và tay nó dài thêm trong bóng tối, móng bám vào khung cửa.
+[CẢNH 201 | 21:36] Cổ và tay nó dài thêm trong bóng tối, móng bám vào khung cửa.
 [SFX] gỗ kêu rên
 [KỂ] Người nó cao dần lên, chạm mái. Tay nó bám hai bên cửa. Cả cái nhà kêu lên.
-[CẢNH 201 | 21:39] Cận mặt nó: nét của Ín run rẩy, chảy xuống như mực ướt.
+[CẢNH 202 | 21:42] Cận mặt nó: nét của Ín run rẩy, chảy xuống như mực ướt.
 [KỂ] Khuôn mặt của Ín bắt đầu chảy ra khỏi mặt nó.
-[THOẠI | Người trong nhà | giọng: nữ, giọng trẻ con lạc đi, sợ hãi] Đừng bỏ em ở lại một mình.
-[CẢNH 202 | 21:46] Người chồng sững sờ, nhìn sang vợ bên cạnh, cô cũng khựng lại.
+[THOẠI | Người trong nhà | giọng: nữ, trẻ, lạc giọng, sợ hãi] Đừng bỏ em ở lại một mình.
+[CẢNH 203 | 21:49] Người chồng sững sờ, nhìn sang vợ bên cạnh, cô cũng khựng lại.
 [NHẠC] im lặng
 [KỂ] Tôi đã nghe câu ấy rồi. Trong sương. Từ miệng vợ tôi.
 [KỂ] Nó đâu có dọa chúng tôi. Nó đang sợ.
 
 ## Đoạn 30 – Cái áo của nó
 [NHẠC] ấm
-[CẢNH 203 | 21:55] Sau lưng nó, bà mẹ mù lần vách bước ra, tay ôm một chiếc áo mới.
+[CẢNH 204 | 21:58] Sau lưng nó, bà mẹ mù lần vách bước ra, tay ôm một chiếc áo mới.
 [KỂ] Lúc ấy mẹ tôi lần vách đi ra. Trên tay mẹ có một cái áo mới.
-[CẢNH 204 | 22:00] Cận chiếc áo: đường kim lệch lạc, một ống tay dài một ống tay ngắn, trên có vệt chàm.
+[CẢNH 205 | 22:04] Cận chiếc áo: đường kim lệch lạc, một ống tay dài một ống tay ngắn, trên có vệt chàm.
 [KỂ] Mẹ lòa. Mẹ khâu suốt ba đêm. Đường kim xiên xẹo, tay áo bên dài bên ngắn.
-[CẢNH 205 | 22:06] Mẹ ngửa mặt lên, đưa áo cho cái dáng cao lêu nghêu.
+[CẢNH 206 | 22:09] Mẹ ngửa mặt lên, đưa áo cho cái dáng cao lêu nghêu.
 [THOẠI | Mẹ | giọng: nữ, già, dịu] Áo kia của nó. Áo này của con.
-[CẢNH 206 | 22:10] Bóng cao đứng sững, khuôn mặt nhẵn nghiêng xuống chiếc áo.
+[CẢNH 207 | 22:13] Bóng cao đứng sững, khuôn mặt nhẵn nghiêng xuống chiếc áo.
 [KỂ] Nó cúi xuống. Nó sờ cái áo. Sờ từng mũi chỉ.
 [THOẠI | Người trong nhà | giọng: nữ, nhỏ, ngỡ ngàng] Của em ạ.
 [THOẠI | Mẹ | giọng: nữ, già, gật đầu] Ừ. Của con. Tao đo theo cái bước chân mày.
-[CẢNH 207 | 22:20] Người chồng bước lên một bậc, vẫn nắm tay vợ, ngước nhìn.
+[CẢNH 208 | 22:24] Người chồng bước lên một bậc, vẫn nắm tay vợ, ngước nhìn.
 [KỂ] Ông mo dặn, tôi mời nó về thì tôi phải tiễn. Mà muốn tiễn thì phải có tên.
-[CẢNH 208 | 22:26] Sương ngoài sân sáng dần lên màu sữa.
+[CẢNH 209 | 22:29] Sương ngoài sân sáng dần lên màu sữa.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, nhẹ] Em tên là Sương nhé. Sương ơi. Trả áo ấy cho chị, mặc áo của mình vào. Rồi về rừng.
-[CẢNH 209 | 22:33] Cận hai bàn tay dài đặt chiếc áo chàm đã gấp vuông lên bậc thang thứ chín.
+[CẢNH 210 | 22:37] Cận hai bàn tay dài đặt chiếc áo chàm đã gấp vuông lên bậc thang thứ chín.
 [KỂ] Nó đứng im một lúc. Rồi nó trả lại cái áo của Ín, gấp vuông vắn, đặt lên bậc thứ chín.
-[CẢNH 210 | 22:40] Nó khoác chiếc áo lệch; trên khuôn mặt nhẵn hiện ra một gương mặt lạ, trẻ, chưa ai từng thấy.
+[CẢNH 211 | 22:43] Nó khoác chiếc áo lệch; trên khuôn mặt nhẵn hiện ra một gương mặt lạ, trẻ, chưa ai từng thấy.
 [KỂ] Nó mặc áo mới vào. Và trên cái chỗ nhẵn ấy, hiện ra một khuôn mặt.
 [KỂ] Không phải mặt Ín. Mặt của nó.
-[CẢNH 211 | 22:48] Khuôn mặt mỉm cười, hai mắt chớp cùng lúc, rồi tan trong sương sáng.
+[CẢNH 212 | 22:52] Khuôn mặt mỉm cười, hai mắt chớp cùng lúc, rồi tan trong sương sáng.
 [SFX] gà gáy
 [KỂ] Gà gáy. Nó cười với mẹ tôi một cái, rồi tan ra.
 
 ## Đoạn 31 – Chín bậc
 [NHẠC] ấm
-[CẢNH 212 | 22:54] Người vợ mờ bước lên từng bậc thang nữ, nhặt chiếc áo ở bậc thứ chín.
+[CẢNH 213 | 22:57] Người vợ mờ bước lên từng bậc thang nữ, nhặt chiếc áo ở bậc thứ chín.
 [KỂ] Vợ tôi bước lên cầu thang. Lần này tôi nghe cô ấy đếm.
 [THOẠI | Ín ngoài cửa | giọng: nữ, trẻ, mệt, đếm] Bảy. Tám. Chín.
-[CẢNH 213 | 23:01] Trong nhà, thân người vợ nằm bên bếp giật mình hít một hơi sâu.
+[CẢNH 214 | 23:04] Trong nhà, thân người vợ nằm bên bếp giật mình hít một hơi sâu.
 [SFX] tiếng hít vào thật mạnh
 [KỂ] Trong nhà, bên bếp, Ín hít vào một hơi như người vừa ngoi lên khỏi nước.
-[CẢNH 214 | 23:06] Cận mắt cô mở, hai mí chớp cùng lúc, đỏ hoe.
+[CẢNH 215 | 23:09] Cận mắt cô mở, hai mí chớp cùng lúc, đỏ hoe.
 [THOẠI | Ín | giọng: nữ, trẻ, khản] Em về rồi.
-[CẢNH 215 | 23:08] Cận tay người chồng nắm gấu áo chàm trên vai vợ, gấu áo khô.
+[CẢNH 216 | 23:12] Cận tay người chồng nắm gấu áo chàm trên vai vợ, gấu áo khô.
 [KỂ] Cái áo chàm nằm trên vai cô ấy. Tôi sờ gấu áo. Khô rồi.
-[CẢNH 216 | 23:13] Trên vách, ba người ba cái bóng.
+[CẢNH 217 | 23:17] Trên vách, ba người ba cái bóng.
 [KỂ] Trên vách có ba người. Ba cái bóng.
-[CẢNH 217 | 23:16] Người chồng định nắm tay vợ, cô rụt tay lại, nhìn anh.
+[CẢNH 218 | 23:20] Người chồng định nắm tay vợ, cô rụt tay lại, nhìn anh.
 [NHẠC] im lặng
 [THOẠI | Ín | giọng: nữ, trẻ, bình thản] Anh buông tay em.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, cúi đầu] Ừ. Anh buông.
 [KỂ] Tôi không nói gì thêm. Lần này tôi không chữa lời nào.
-[CẢNH 218 | 23:25] Nhiều mùa: cô gánh nước đi trước, anh đi sau một quãng.
+[CẢNH 219 | 23:29] Nhiều mùa: cô gánh nước đi trước, anh đi sau một quãng.
 [KỂ] Suốt mùa măng ấy, cô ấy không nắm tay tôi. Tôi đi sau, cách một quãng.
-[CẢNH 219 | 23:31] Một đêm không trăng, trên bờ ruộng, bàn tay cô thò ra sau tìm tay anh.
+[CẢNH 220 | 23:34] Một đêm không trăng, trên bờ ruộng, bàn tay cô thò ra sau tìm tay anh.
 [KỂ] Đến một đêm không trăng, đi trên bờ ruộng, có bàn tay thò ra sau tìm tay tôi.
-[CẢNH 220 | 23:37] Cận hai bàn tay, bấm hai cái.
+[CẢNH 221 | 23:40] Cận hai bàn tay, bấm hai cái.
 [KỂ] Bấm hai cái.
 [KỂ] Tôi bấm lại hai cái. Và từ đó tới già, tôi chưa buông thêm lần nào.
 
 ## Đoạn 32 – Nói với cả bản
 [NHẠC] ấm
-[CẢNH 221 | 23:45] Sáng, sân nhà trưởng bản, dân bản tụ lại mừng, người chồng bước ra giữa.
+[CẢNH 222 | 23:48] Sáng, sân nhà trưởng bản, dân bản tụ lại mừng, người chồng bước ra giữa.
 [KỂ] Hôm sau cả bản kéo đến mừng. Ai cũng khen tôi thương vợ, dám vào rừng đêm.
-[CẢNH 222 | 23:51] Người chồng xắn ống tay áo, giơ cổ tay có năm dấu ngón tay.
+[CẢNH 223 | 23:54] Người chồng xắn ống tay áo, giơ cổ tay có năm dấu ngón tay.
 [KỂ] Tôi xắn tay áo lên. Năm dấu ngón tay vẫn còn đó.
 [THOẠI | Pản lúc trẻ | giọng: nam, trẻ, nói to, run] Cháu không tuột tay. Cháu buông tay vợ cháu, rồi cháu chạy.
-[CẢNH 223 | 24:00] Cả sân im phăng phắc, những khuôn mặt quay đi.
+[CẢNH 224 | 24:03] Cả sân im phăng phắc, những khuôn mặt quay đi.
 [NHẠC] im lặng
 [KỂ] Không ai mắng tôi. Họ chỉ im. Im như cái đêm tôi đuổi Ín ra khỏi nhà.
-[CẢNH 224 | 24:05] Mẹ ngồi bên bếp, gật đầu rất khẽ; Ín đứng ở cửa, nghe hết.
+[CẢNH 225 | 24:09] Mẹ ngồi bên bếp, gật đầu rất khẽ; Ín đứng ở cửa, nghe hết.
 [KỂ] Ín đứng ở cửa, nghe hết. Cô ấy không cười, cũng không khóc.
-[CẢNH 225 | 24:10] Đêm, người chồng nhìn cổ tay: dấu ngón tay nhạt đi một vệt.
+[CẢNH 226 | 24:13] Đêm, người chồng nhìn cổ tay: dấu ngón tay nhạt đi một vệt.
 [KỂ] Tối ấy tôi nhìn cổ tay. Năm dấu, còn bốn.
-[CẢNH 226 | 24:14] Người chồng và vợ đặt một bát cơm, một ống nước ở vòng măng ngoài hốc đá.
+[CẢNH 227 | 24:17] Người chồng và vợ đặt một bát cơm, một ống nước ở vòng măng ngoài hốc đá.
 [KỂ] Mùa măng sau, vợ chồng tôi mang một bát cơm ra hốc đá. Vòng măng ở đó đã thành một lũy tre.
-[CẢNH 227 | 24:21] Trên cành tre vắt một sợi chỉ chàm, đung đưa.
+[CẢNH 228 | 24:24] Trên cành tre vắt một sợi chỉ chàm, đung đưa.
 [KỂ] Trên cành thấp nhất, có ai buộc một sợi chỉ chàm. Nút buộc xiên xẹo, y như đường kim của mẹ tôi.
 
 ## Đoạn 33 – Cái áo thứ năm
 [NHẠC] ấm
-[CẢNH 228 | 24:29] Người kể đã già, ngồi bên bếp, tay buộc các ống tay áo lại.
+[CẢNH 229 | 24:33] Người kể đã già, ngồi bên bếp, tay buộc các ống tay áo lại.
 [KỂ] Dấu ngón tay cuối cùng, mười năm sau mới mất.
 [KỂ] Mẹ tôi mất đã lâu. Ông mo Chựa cũng mất rồi. Vợ chồng tôi có hai đứa con.
 [KỂ] Bây giờ đêm cuối năm, tôi là người buộc áo cho cả nhà.
-[CẢNH 229 | 24:43] Bà lão Ín búi tóc bạc trên đỉnh đầu, đưa từng chiếc áo cho chồng.
+[CẢNH 230 | 24:47] Bà lão Ín búi tóc bạc trên đỉnh đầu, đưa từng chiếc áo cho chồng.
 [KỂ] Nhà tôi bốn người. Bốn cái áo.
-[CẢNH 230 | 24:46] Bà lấy từ đáy hòm một chiếc áo cũ, ống dài ống ngắn, đặt lên trên cùng.
+[CẢNH 231 | 24:50] Bà lấy từ đáy hòm một chiếc áo cũ, ống dài ống ngắn, đặt lên trên cùng.
 [KỂ] Nhưng năm nào Ín cũng đưa cho tôi cái áo thứ năm.
 [KỂ] Tay áo bên dài, bên ngắn.
-[CẢNH 231 | 24:53] Đầu bản, sương xuống, ông lão gọi vào rừng tre.
+[CẢNH 232 | 24:56] Đầu bản, sương xuống, ông lão gọi vào rừng tre.
 [NHẠC] drone trầm
 [THOẠI | Pản về già | giọng: nam, già, gọi xa, ấm] Về ăn tết, các con ơi!
-[CẢNH 232 | 24:56] Đòn tre với năm chiếc áo trong sương; bốn chiếc rủ im.
+[CẢNH 233 | 24:59] Đòn tre với năm chiếc áo trong sương; bốn chiếc rủ im.
 [SFX] gió nhẹ
 [KỂ] Bốn cái áo kia phải gọi đủ ba lần.
-[CẢNH 233 | 24:59] Cận chiếc áo lệch: ngực áo từ từ phồng lên, rồi xẹp xuống, như thở.
+[CẢNH 234 | 25:03] Cận chiếc áo lệch: ngực áo từ từ phồng lên, rồi xẹp xuống, như thở.
 [NHẠC] im lặng
 [KỂ] Còn cái áo thứ năm thì tôi vừa mở miệng, nó đã nặng rồi.
