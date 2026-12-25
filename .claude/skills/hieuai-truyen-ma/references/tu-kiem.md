@@ -14,6 +14,7 @@
 - [ ] Không góc nào tối < 7/100
 
 **Xem bằng mắt**
+- [ ] **Không có đầu, tay, chân rời**: chạy `tm.py xem <đoạn>` (mỗi góc một hình), cận mặt phải có cổ + vai áo, tay có cẳng/tay áo ra khỏi khung, chân có ống quần ra khỏi khung, mép dưới thân không hở
 - [ ] Không máu, vết thương hở, lưỡi sắc chạm da, trẻ em bị hại (`an-toan-youtube.md`), kể cả ảnh bìa
 - [ ] Mỗi cụm chữ kể một chi tiết thì hình cho thấy đúng chi tiết đó (che phụ đề vẫn đoán được câu)
 - [ ] Nét mặt đúng câu (không cười trong đám tang); mắt nhìn đúng phía người đối thoại

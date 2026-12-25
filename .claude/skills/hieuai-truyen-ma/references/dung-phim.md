@@ -18,6 +18,8 @@ Khai góc máy theo cảnh rồi chia đều thì hình lệch lời: kể “ti
 6. Kiểm: chạy `xem`, đọc phụ đề từng ảnh rồi hỏi “tắt tiếng, che chữ, người xem có đoán được câu này không?”. Không thì vẽ lại.
 Mẫu: `Nắm cơm sau lễ bỏ mả/3. Dựng/canh_cau.py` đoạn 16 (32 góc / 68 giây); phần cắt cảnh theo chữ nằm ở `_theo_cau` trong `dao_dien.py` của tập đó, chép theo khi làm tập mới.
 
+**Cận cảnh phải liền thân (người dùng bắt lỗi 25/12/2026: “có đoạn nhân vật chỉ có mỗi cái đầu”).** Không đặt `mat_nguoi` / `dau_ma` một mình lên nền. Mẫu ở tập “Nắm cơm sau lễ bỏ mả”, `hinh_ron.py`: `nguoi_can` (đầu + vai áo, xoay cả nhóm khi nằm), `than_ma` (cổ, xương đòn, ngực của ma); `hinh_tap.py`: `tay`, `tay_ma`, `chan` đã kéo dài ra ngoài khung. Ngoại lệ duy nhất: phóng to tràn khung (một con mắt, cái miệng).
+
 ## Mốc từ giọng thật
 Trong `doan.py` không gõ số giây tay (giọng thật sẽ khác giọng nháp):
 `M.cau('Đó là')` lúc bắt đầu dòng phụ đề · `M.cau('Mót ơi',1)` lần thứ hai · `M.het('…')` lúc dứt câu · `M.chu('cất',sau)` lúc nói một chữ. Cất vào `moc(M)` rồi dùng `T['tên']` trong góc máy; hàm góc máy tạo bằng xưởng mà cần `T` thì bọc: `def g(t,a,b): return MaHien('gao',T['nguoc'],T['mo'])(t,a,b)`.

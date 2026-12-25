@@ -75,6 +75,24 @@ def mat_duc(x,y,r,lia=0.0,ho=1.0):
         f'<circle cx="{cx:.1f}" cy="{y+r*.1:.1f}" r="{min(r*.44,h):.1f}" fill="#C9D0C0"/><circle cx="{cx:.1f}" cy="{y+r*.1:.1f}" r="{r*.16:.1f}" fill="#5E6E67"/>'
         f'<path d="M{x-r*1.1:.1f},{y-r*.05:.1f} Q{x},{y-r*.62:.1f} {x+r*1.1:.1f},{y-r*.12:.1f} L{x+r*1.1:.1f},{y-r*1.1:.1f} L{x-r*1.1:.1f},{y-r*1.1:.1f}Z" fill="#140C10"/>'
         +net(f'M{x-r*.9:.1f},{y+r*.2:.1f} l{r*.4:.1f},{r*.1:.1f} M{x+r*.9:.1f},{y+r*.16:.1f} l{-r*.36:.1f},{r*.16:.1f}','#7E3230',r*.07,.8))
+def than_ma(t,tay=True):
+    """cổ, vai, ngực xương của ma, vẽ theo thước của đầu ma (cằm ở y=122). Cận mặt ma LUÔN kèm lớp này, không để cái đầu trôi"""
+    da='url(#r_da)'; h=2.2*math.sin(t*1.5); R=random.Random(8); m=''
+    for sx in(-1,1):
+        if tay: m+=ron._khuc(150*sx,238+h,196*sx,470,30,20)
+    m+=p(f'M-34,70 C-30,130 -34,170 -58,196 L58,196 C34,170 30,130 34,70Z',da,7)+net('M-20,112 C-18,150 -12,176 -4,196 M20,112 C18,150 12,176 4,196 M-30,120 l-6,60 M30,120 l6,60','#26332F',5,.9)
+    m+=p(f'M-58,{184+h:.1f} C-120,{196+h:.1f} -176,{204+h:.1f} -178,{246+h:.1f} C-150,320 -138,400 -128,560 L128,560 C138,400 150,320 178,{246+h:.1f} C176,{204+h:.1f} 120,{196+h:.1f} 58,{184+h:.1f} Q0,214 -58,{184+h:.1f}Z',da,8)
+    for sx in(-1,1):
+        m+=net(f'M{sx*10},{218+h:.1f} Q{sx*70},{196+h:.1f} {sx*156},{222+h:.1f}','#26332F',9,.95)+net(f'M{sx*12},{211+h:.1f} Q{sx*70},{189+h:.1f} {sx*150},{214+h:.1f}','#C3C9BC',3,.5)+mo(f'M{sx*24},232 Q{sx*70},214 {sx*130},236 Q{sx*70},256 {sx*24},232Z','#1C2826',.7,3)
+        for i in range(6): m+=net(f'M{sx*10},{264+i*36} Q{sx*66},{250+i*36} {sx*(132-i*3)},{292+i*36}','#232F2C',8,.85)+net(f'M{sx*12},{256+i*36} Q{sx*66},{242+i*36} {sx*(126-i*3)},{281+i*36}','#C3C9BC',3,.42)
+    m+=net('M0,226 L0,540','#232F2C',7,.9)
+    for sx in(-1,1): m+=f'<g transform="scale({sx},1)">'+p(f'M178,{240+h:.0f} C176,204 128,196 96,190 L70,300 L92,286 L84,392 L108,352 L112,470 L132,410 L140,560 L190,560 L196,330Z','#1E2320',7)+net('M150,230 q-10,60 6,130 M120,216 l-14,60','#0E1110',5)+'</g>'
+    m+=''.join(net(f'M{sx*R.uniform(52,84):.0f},{R.uniform(-20,40):.0f} q{sx*R.uniform(4,22):.0f},{R.uniform(80,130):.0f} {sx*R.uniform(-6,26):.0f},{R.uniform(180,300):.0f}','#0C0E10',R.uniform(3,8)) for sx in(-1,1) for _ in range(7))
+    return m
+def nguoi_can(n,t,s=3.0,x=0,y=0,rot=0,**k):
+    """cận mặt CÓ vai áo (đầu gắn vào thân)"""
+    from dao_dien import vai_ao
+    return vai_ao(n,x,y,s)+f'<g transform="translate({x:.1f},{y+3*tho(t):.1f}) scale({s},{s*1.06:.3f}) rotate({rot})">{ron.mat_nguoi(n,**k)}</g>'
 def dau_duc(t,mieng=.1,lia=0.0,mo_=1.0,seed=5):
     """đầu ma có hai con mắt trắng đục trong hốc (đúng lời kể “con mắt đục”)"""
     s=ron.dau_ma(seed,mieng,0)
@@ -165,12 +183,16 @@ def nam_tay_ma(x,y,s=1.0,r=0):
     return g(x,y,s,r,f'<g filter="url(#r_vien)"><g filter="url(#r_ban)">{m}</g></g>')
 # ---------- NGƯỜI SỢ ----------
 def bit_tai(t,n='din',bieu='khoc',run=5):
-    """mặt nhắm nghiền, hai bàn tay ép chặt hai tai"""
-    d=run*math.sin(t*46); m=f'<g transform="translate({d:.1f},0) scale(3.4,3.6)">{ron.mat_nguoi(n,bieu=bieu,mo_mieng=.5+.3*math.sin(t*11))}</g>'
-    return m+''.join(f'<g transform="translate({sx*318+d:.1f},176) rotate({-sx*10}) scale({sx*.92},1)">{H.tay(0,0,1.3,0,nam=.1)}</g>' for sx in(-1,1))
+    """nhắm nghiền, hai bàn tay ép chặt hai tai; có vai áo"""
+    d=run*math.sin(t*46); m=nguoi_can(n,t,2.75,d,-70,bieu=bieu,mo_mieng=.5+.3*math.sin(t*11))
+    return m+''.join(f'<g transform="translate({sx*262+d:.1f},84) rotate({-sx*9}) scale({sx*.92},1)">{H.tay(0,0,1.08,0,nam=.1,dai=1.9)}</g>' for sx in(-1,1))
 def bit_mieng(t,n='din',run=3,liec=0):
-    """tự bịt miệng mình, mắt mở trừng"""
-    d=run*math.sin(t*44); return f'<g transform="translate({d:.1f},0) scale(3.4,3.6)">{ron.mat_nguoi(n,bieu="sung",liec=liec)}</g>'+H.tay(330+d,330,1.45,-62,nam=.05)
+    """tự bịt miệng mình, mắt mở trừng; có vai áo"""
+    d=run*math.sin(t*44); return nguoi_can(n,t,2.75,d,-60,bieu='sung',liec=liec)+H.tay(270+d,232,1.2,-62,nam=.05,dai=1.5)
+def vach_la(t,u,n='din'):
+    """nấp sau bụi: vai thu lại, hai tay vạch lá, mắt nhìn qua khe"""
+    v=em(u/.9); d=2*math.sin(t*30)
+    return nguoi_can(n,t,2.7,d,-60,bieu='sung',liec=7*math.sin(u*1.7))+''.join(f'<g transform="translate({sx*(330+120*v):.0f},330) rotate({sx*(10+12*v):.0f}) scale({sx},1)">{H.tay(0,0,1.15,0,nam=.55,dai=1.6)}</g>' for sx in(-1,1))
 def lung_rach(t,u,ao='#4E5C54'):
     """nhìn sau lưng: người lăn trên đá nhọn, áo rách toạc, lấm đất, tay vẫn bịt tai (không vẽ máu)"""
     R=random.Random(5); da='#D9AE8C'
@@ -208,3 +230,18 @@ def then_tan(t,u,tan=.5):
     if k<1: m+=f'<g opacity="{1-k:.2f}" filter="url(#r_mo{9 if k>.25 else 3})">{H.then(0,-60,1.35)}</g>' if k>.02 else H.then(0,-60,1.35)
     if k>.05: m+=''.join(f'<ellipse cx="{-300+i*75+40*math.sin(t+i):.0f}" cy="{-60-120*k-20*(i%3)-60*math.sin(i):.0f}" rx="{90+90*k:.0f}" ry="{34+30*k:.0f}" fill="#5F7C8C" opacity="{.3*(1-k*.7):.2f}" filter="url(#r_mo30)"/>' for i in range(9))
     return m+H.tay(-420+330*v,360-150*v,1.55,30,nam=.15+.75*k*(.7+.3*math.sin(t*6)))
+
+# ---------- an toàn YouTube: thương tích chỉ gợi, không vẽ máu, không lưỡi sắc chạm da ----------
+def can_tay(t,n='din'):
+    """cắn vào tay mình cho khỏi kêu: mắt nhắm nghiền, nắm tay áp miệng"""
+    d=3*math.sin(t*44); return nguoi_can(n,t,2.75,d,-60,bieu='nham')+H.tay(230+d,250,1.25,-64,nam=.95)
+def riu_roi(t,u):
+    """đúng nhát rìu: màn tối; rồi cán rìu nằm giữa dăm gỗ, còn rung"""
+    k=1-em((u-.28)/.4); r=14*math.exp(-3*max(0,u-.3))*math.sin(u*42)
+    s=H.dam_bay(t,40,60,12,1.2)+H.riu(-40,150,1.7,72+r)
+    return s+f'<rect x="-1400" y="-1200" width="2800" height="2400" fill="#020203" opacity="{k:.2f}"/>'
+def tay_quan(t):
+    """cổ tay quấn vải, bàn tay rũ xuống"""
+    d=2.5*math.sin(t*23); s=H.tay(-90,20+d,1.75,104,da='#D8B49A',nam=.25)
+    v=''.join(p(f'M{a},-66 l34,2 l-6,140 l-34,-2Z','#B9AE98',6) for a in(-120,-92,-64))+p('M-96,70 l-30,74 l24,-10 l8,24 l26,-84Z','#A89C86',6)
+    return s+f'<g transform="translate(-52,{18+d:.1f}) scale(1.75)">{v}</g>'

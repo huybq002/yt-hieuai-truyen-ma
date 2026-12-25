@@ -86,7 +86,9 @@ def g_day(t,a,b):      # cái bóng xám từ từ nhô lên sau lưng tượng
 def g_ma(t,a,b):       # cận mặt khi nó cất tiếng
     u=(t-a)/(b-a); z=am('KHOI',t); r=3*z
     nen=f'<ellipse cx="960" cy="540" rx="520" ry="560" fill="#5F8894" opacity="{.42*em((t-a)/.7):.2f}" filter="url(#r_mo30)"/>'
-    s=nen+f'<g filter="url(#sang)"><g filter="url(#r_vien)"><g transform="translate({960+r*math.sin(t*83):.1f},{570+r*math.cos(t*71)+4*tho(t):.1f}) scale({3.3+1.0*em(u):.3f}) rotate({-9+2.5*nhieu(t,.5,4):.2f})"><g filter="url(#r_ban)">{ron.dau_ma(5,min(1.1,.12+1.5*z),(.85+.15*nhieu(t,3,1))*em((t-a)/.5))}</g></g></g>'
+    import hinh_ron
+    s=nen+f'<g filter="url(#r_vien)"><g transform="translate(960,{455+4*tho(t):.1f}) scale({2.64+.6*em(u):.3f})"><g filter="url(#r_ban)">{hinh_ron.than_ma(t)}</g></g></g>'
+    s+=f'<g filter="url(#sang)"><g filter="url(#r_vien)"><g transform="translate({960+r*math.sin(t*83):.1f},{455+r*math.cos(t*71)+4*tho(t):.1f}) scale({2.64+.6*em(u):.3f}) rotate({-9+2.5*nhieu(t,.5,4):.2f})"><g filter="url(#r_ban)">{ron.dau_ma(5,min(1.1,.12+1.5*z),(.85+.15*nhieu(t,3,1))*em((t-a)/.5))}</g></g></g>'
     s+='</g>'
     s+=f'<rect width="1920" height="1080" fill="#000" opacity="{.75*(1-em((t-a)/.6)):.2f}"/>'
     sang='<filter id="sang" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="1.5"/><feFuncG type="linear" slope="1.55"/><feFuncB type="linear" slope="1.6"/></feComponentTransfer></filter>'

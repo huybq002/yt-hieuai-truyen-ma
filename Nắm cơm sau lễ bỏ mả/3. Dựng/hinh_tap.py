@@ -118,7 +118,8 @@ def then(x=0,y=0,s=1.0,mo=0.0):
 def tay(x,y,s=1.0,r=0,da='#F2CDAA',ao='#4E5C54',nam=0.0,flip=False,dai=1.0):
     """bàn tay người nhìn từ mu; cổ tay ở (0,0), ngón hướng lên; nam 0..1 co ngón lại"""
     l=1-.6*nam
-    t=p(f'M-62,6 L-92,{300*dai:.0f} L96,{300*dai:.0f} L62,6Z',ao,9)+ln('M-70,42 Q0,60 70,42',c='#14100E',w=9)
+    q=max(1500,300*dai)   # tay áo dài ra khỏi khung: không để bàn tay cụt ở cổ tay
+    t=p(f'M-62,6 L-92,300 L-120,{q:.0f} L124,{q:.0f} L96,300 L62,6Z',ao,9)+ln('M-70,42 Q0,60 70,42',c='#14100E',w=9)
     for i,(a,h,goc_) in enumerate(((-46,128,-7),(-14,150,-2),(18,146,3),(50,112,9))):
         t+=g(a,-112,1,goc_,p(f'M-15,20 L-14,{-h*l:.0f} Q0,{-h*l-24:.0f} 14,{-h*l:.0f} L15,20Z',da,7)+ln(f'M-9,{-h*l*.52:.0f} q9,5 18,0',c='#B07A5A',w=3)+el(0,-h*l-4,8,10,'#F6E0CA',2))
     t+=p('M-62,10 C-74,-40 -70,-100 -56,-126 Q0,-142 62,-122 C74,-86 72,-30 62,10Z',da,8)
@@ -132,20 +133,20 @@ def chan(x=0,y=0,s=1.0,xuoc=False,bun=0.0,da='#E8BE96',quan='#2A2E36'):
     """hai cẳng chân trần, bàn chân đặt ở y=0"""
     t=''
     for sx in(-1,1):
-        t+=g(sx*78,0,1,0,bong(sx*14,6,92)+p('M-40,-470 L40,-470 L34,-280 L-34,-280Z',quan,8)+p('M-30,-286 C-38,-190 -20,-96 -20,-44 L-24,-14 Q%d,16 %d,0 Q%d,-30 %d,-40 C%d,-100 34,-190 30,-286Z'%(sx*20,sx*62,sx*60,sx*22,22),da,8)+''.join(ln(f'M{sx*(30+i*9)},-2 q{sx*3},8 0,12',w=4) for i in range(3)))
+        t+=g(sx*78,0,1,0,bong(sx*14,6,92)+p('M-52,-1500 L52,-1500 L40,-470 L34,-280 L-34,-280 L-40,-470Z',quan,8)+p('M-30,-286 C-38,-190 -20,-96 -20,-44 L-24,-14 Q%d,16 %d,0 Q%d,-30 %d,-40 C%d,-100 34,-190 30,-286Z'%(sx*20,sx*62,sx*60,sx*22,22),da,8)+''.join(ln(f'M{sx*(30+i*9)},-2 q{sx*3},8 0,12',w=4) for i in range(3)))
         if bun: t+=g(sx*78,0,1,0,f'<path d="M-27,-{170*bun:.0f} Q0,-{146*bun:.0f} 27,-{176*bun:.0f} L22,-44 Q{sx*56},-22 {sx*56},0 L-20,0Z" fill="#8A3A20" opacity=".86"/>')
         if xuoc:
-            R=random.Random(sx+9); t+=g(sx*78,0,1,0,''.join(ln(f'M{R.randint(-22,8)},{(q:=-R.randint(60,260))} l{R.randint(14,30)},{R.randint(10,34)}',c='#A02418',w=5) for _ in range(9)))
+            R=random.Random(sx+9); t+=g(sx*78,0,1,0,''.join(ln(f'M{R.randint(-22,8)},{(q:=-R.randint(60,260))} l{R.randint(14,30)},{R.randint(10,34)}',c='#8E6248',w=4) for _ in range(7)))
     return g(x,y,s,0,t)
 def nam_dam(x,y,s=1.0,r=0,da='#E8BE96',ao='#5E6B4A'):
     """nắm tay gõ, khuỷu tay ở phía phải"""
     t=p('M40,-34 L360,-70 L360,70 L40,40Z',ao,9)+p('M-60,-52 C-20,-76 40,-60 56,-30 L56,34 C34,60 -30,66 -62,44 C-90,20 -88,-28 -60,-52Z',da,9)+''.join(ln(f'M-78,{a} q30,-4 52,4',w=6) for a in(-26,-2,22))+p('M-20,-56 q34,-6 40,22 q-22,14 -46,0Z',da,7)
     return g(x,y,s,r,t)
-def tay_ma(x,y,s=1.0,r=90):
-    """bàn tay xám của ma, cổ tay ở (x,y), ngón chỉ hướng r độ"""
-    return f'<g filter="url(#r_vien)"><g filter="url(#r_ban)">{ron.ban_tay(x,y,r,s)}</g></g>'
-
-# ---------- con vật, người múa ----------
+def tay_ma(x,y,s=1.0,r=90,dai=5.0):
+    """bàn tay ma; dai: cẳng tay nối về phía sau (0 = phần tay khuất sau vật khác)"""
+    a=math.radians(r); L=150*dai*s; x0,y0=x-math.cos(a)*L,y-math.sin(a)*L
+    canh=ron._khuc(x0,y0,x,y,34*s,15*s) if dai else ''
+    return f'<g filter="url(#r_vien)"><g filter="url(#r_ban)">{canh}{ron.ban_tay(x,y,r,s)}</g></g>'
 def ga(t,x=0,y=0,s=1.0,keu=None,flip=False):
     """gà trống; keu: giây bắt đầu vươn cổ há mỏ (im hay gáy)"""
     u=0 if keu is None else max(0,math.sin(math.pi*min(1,max(0,(t-keu)/1.1))))

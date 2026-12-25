@@ -128,7 +128,7 @@ def T(bg,ds=(),c0=(1.02,960,540),c1=(1.11,960,540),sau=None,truoc=None,suong=Non
     return goc(bg,than,c0,c1,tren=tren,amb=amb)
 def vai_ao(n,x,y,s):
     c=NV[n]
-    return (f'<g transform="translate({x},{y}) scale({s/3.4:.3f})">'+p('M-640,330 C-470,190 -200,250 0,236 C220,220 520,200 690,330 L760,640 L-720,640Z',c['ao'],10)
+    return (f'<g transform="translate({x},{y}) scale({s/3.4:.3f})">'+p('M-640,330 C-470,190 -200,250 0,236 C220,220 520,200 690,330 C720,520 760,900 780,1500 L-740,1500 C-720,900 -690,520 -640,330Z',c['ao'],10)
         +ln('M-250,270 Q0,420 250,265',c=c['ao2'],w=26)+ln('M-420,360 q70,140 40,260 M430,340 q-60,150 -30,270',c='#0B0A0E',w=9)+'</g>')
 def C(n,bieu='thuong',bg='bepron',vai=None,s=3.3,x=960,y=500,rot=0,c0=(1.02,960,540),c1=(1.11,960,540),liec=0,sau=None,truoc=None,loc=None,run=0,lech=0,doi=None,tren=None,kia=None,amb=None):
     """cận mặt một người (môi theo giọng vai). doi=(tỉ lệ thời gian, nét mới)"""
@@ -180,9 +180,11 @@ def DAUMA(bg='thang_toi',vai=None,s=3.3,x=960,y=570,nua=False,hien=.55,c0=(1.02,
     """cận mặt ma; nua = chỉ ló nửa mặt từ sau mép tối bên trái"""
     def than(t,a,b):
         u=(t-a)/(b-a); z=am(vai,t) if vai else 0; r=3*z
+        import hinh_ron
+        S=s*.8; Y=y-115; than_=f'<g filter="url(#r_vien)"><g transform="translate({x:.1f},{Y+4*tho(t):.1f}) scale({S+.6*to*em(u):.3f})"><g filter="url(#r_ban)">{hinh_ron.than_ma(t)}</g></g></g>'   # cổ, vai, ngực: đầu không trôi
         nen=f'<ellipse cx="{x}" cy="540" rx="520" ry="560" fill="#5F8894" opacity="{.4*em((t-a)/.7):.2f}" filter="url(#r_mo30)"/>'
-        dau=f'<g filter="url(#sang)"><g filter="url(#r_vien)"><g transform="translate({x+r*math.sin(t*83):.1f},{y+r*math.cos(t*71)+4*tho(t):.1f}) scale({s+to*em(u):.3f}) rotate({-9+2.5*nhieu(t,.5,4):.2f})"><g filter="url(#r_ban)">{ron.dau_ma(5,min(1.1,.12+1.5*z),(.85+.15*nhieu(t,3,1))*em((t-a)/hien))}</g></g></g></g>'
-        g_=(_ve(truoc,t,a,b) if truoc else '')+nen+dau
+        dau=f'<g filter="url(#sang)"><g filter="url(#r_vien)"><g transform="translate({x+r*math.sin(t*83):.1f},{Y+r*math.cos(t*71)+4*tho(t):.1f}) scale({S+.6*to*em(u):.3f}) rotate({-9+2.5*nhieu(t,.5,4):.2f})"><g filter="url(#r_ban)">{ron.dau_ma(5,min(1.1,.12+1.5*z),(.85+.15*nhieu(t,3,1))*em((t-a)/hien))}</g></g></g></g>'
+        g_=(_ve(truoc,t,a,b) if truoc else '')+nen+than_+dau
         if nua: g_+=f'<path d="M0,0 H{x-20} Q{x+40},540 {x-60},1080 H0Z" fill="#050608" filter="url(#r_mo9)"/>'
         if sau: g_+=_ve(sau,t,a,b)
         if toi_dau: g_+=f'<rect width="1920" height="1080" fill="#000" opacity="{.75*(1-em((t-a)/hien)):.2f}"/>'
