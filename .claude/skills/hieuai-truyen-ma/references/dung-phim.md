@@ -8,6 +8,16 @@ Khuôn sống: `templates/vi-du-mien-bac/doan-01/doan.py` (12 góc máy / 30 gi�
 - Xen cỡ cảnh: toàn → trung → cận → vật. Không hai góc liền nhau cùng nền cùng cỡ; cùng nền thì cỡ phải chênh từ 1,4 lần.
 - Máy luôn trôi nhẹ (phóng 4–14% mỗi góc). Mỗi góc = **một cử động chính đúng câu kể + một thứ sống ở nền** (lửa, nước, sương, khói).
 
+## Hình theo từng cụm chữ (bắt buộc)
+Khai góc máy theo cảnh rồi chia đều thì hình lệch lời: kể “tiếng nhai” mà hình là mặt người cười. Làm như sau:
+1. Tách mỗi câu kể thành các ý nhìn thấy được. “Da xám như tro. Môi tím. Con mắt đục nhìn thẳng vào bụi cây” = 3 hình: da, môi, mắt.
+2. Mỗi ý một góc máy trong `canh_cau.py`: `CAU[đoạn]=[('cụm chữ y như kịch bản', góc máy), …]`; góc máy vào đúng lúc đọc tới chữ đó. `'cụm+0.75'` = 0,75 giây sau cụm (chỗ nghỉ). Tiếng động cũng gắn vào chữ: `TIENG[đoạn]=[('cụm', trễ, 'tên tiếng', độ to, trái/phải)]`.
+3. Câu gợi sợ thì vào thật gần: da, móng, răng, con ngươi, hạt cơm rơi. Dùng `hinh_ron.py`; chưa có hình thì vẽ thêm, không thay bằng mặt nhân vật.
+4. Động từ phải thấy được: “rụt về” thì tay rụt, “bịt tai” thì tay ở tai, “quờ vào khoảng không” thì trước tay không còn gì.
+5. Kể điều người kể nghĩ hay nhớ lại (“vẫn nhớ đứa nào giả vờ ngủ”) thì cho thấy ký ức đó (phủ lạnh), không để mặt người đứng yên.
+6. Kiểm: chạy `xem`, đọc phụ đề từng ảnh rồi hỏi “tắt tiếng, che chữ, người xem có đoán được câu này không?”. Không thì vẽ lại.
+Mẫu: `Nắm cơm sau lễ bỏ mả/3. Dựng/canh_cau.py` đoạn 16 (32 góc / 68 giây); phần cắt cảnh theo chữ nằm ở `_theo_cau` trong `dao_dien.py` của tập đó, chép theo khi làm tập mới.
+
 ## Mốc từ giọng thật
 Trong `doan.py` không gõ số giây tay (giọng thật sẽ khác giọng nháp):
 `M.cau('Đó là')` lúc bắt đầu dòng phụ đề · `M.cau('Mót ơi',1)` lần thứ hai · `M.het('…')` lúc dứt câu · `M.chu('cất',sau)` lúc nói một chữ. Cất vào `moc(M)` rồi dùng `T['tên']` trong góc máy; hàm góc máy tạo bằng xưởng mà cần `T` thì bọc: `def g(t,a,b): return MaHien('gao',T['nguoc'],T['mo'])(t,a,b)`.

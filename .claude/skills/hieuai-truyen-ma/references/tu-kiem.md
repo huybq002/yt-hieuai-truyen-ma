@@ -14,6 +14,7 @@
 - [ ] Không góc nào tối < 7/100
 
 **Xem bằng mắt**
+- [ ] Mỗi cụm chữ kể một chi tiết thì hình cho thấy đúng chi tiết đó (che phụ đề vẫn đoán được câu)
 - [ ] Nét mặt đúng câu (không cười trong đám tang); mắt nhìn đúng phía người đối thoại
 - [ ] Tay chạm đúng đồ vật; chân chạm đất; người không lơ lửng, không bị cắt đầu; không che mất phụ đề
 - [ ] Ánh sáng đúng phía nguồn sáng; không trăng sáng giữa mưa; ngày/đêm đúng lời kể

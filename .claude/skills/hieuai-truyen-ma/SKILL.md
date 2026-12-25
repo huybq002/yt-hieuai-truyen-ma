@@ -71,6 +71,7 @@ Sau `chep`, chạy `python scripts/soat_giong.py "<tập>"` (Python giọng đ�
 `tm.py loi` ghi sẵn lời từng vai. Tạo theo `giong-ancavn.md`, lưu `giong/<VAI>.mp3`, rồi `tm.py chep`. Lời khớp dưới 0,9 thì nghe/đọc lại chữ trước khi dựng.
 
 ### 5. Dựng từng đoạn
+**Hình phải cho thấy đúng chi tiết lời đang kể** (luật người dùng đặt, 25/12/2026: hình không theo lời thì người xem không sợ). Góc máy khai theo từng cụm chữ trong `canh_cau.py`, cách làm ở `references/dung-phim.md` mục “Hình theo từng cụm chữ”.
 Cả tập: `tm.py dung-het "<tập>"` (chạy nền; đoạn chưa sửa thì giữ). Trước đó chạy `tm.py thoai` rồi `tm.py am` cho mọi đoạn: lỗi âm thanh lộ ra trong vài phút, không phải sau một giờ dựng.
 `xem` → sửa → `dung` (chạy nền; khoảng 2–5 phút máy cho mỗi phút phim, cảnh soi nước chậm nhất). `dung` tự chạy tự soi. Mắt mình phải xem bảng ảnh: máy không biết nhân vật cầm hụt cái đèn hay cười lúc đang khóc. Sửa hết mục "Cần sửa" rồi mới sang đoạn sau.
 

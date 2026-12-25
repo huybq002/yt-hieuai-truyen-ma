@@ -193,6 +193,24 @@ def tay_xam(x0,y0,x1,y1,x2,y2,s=1.2,goc_=90):
     return f'<g filter="url(#r_vien)"><g filter="url(#r_ban)">{ron._khuc(x0,y0,x1,y1,30*s,18*s)}{ron._khuc(x1,y1,x2,y2,18*s,13*s)}{ron.ban_tay(x2,y2,goc_,s*1.15)}</g></g>'
 
 # ================= CẮT CẢNH =================
+def _chu(s): return re.findall(r'\w+',s.lower())
+def _theo_cau(M,ds,SC,NH,dau_):
+    """cắt cảnh theo từng cụm chữ (canh_cau.py): góc máy vào đúng lúc đọc tới cụm chữ, sớm hơn 0,12 giây"""
+    import json; from nap import RA
+    W=[(w,b,k) for v,c,b,k in json.load(open(RA+'/dong.json'))['tu'] for w in _chu(c)]
+    ra=[]; i=0; ds=list(ds)
+    for cum,f in ds:
+        c,_,tre=cum.partition('+'); q=_chu(c); n=len(q)
+        j=next((j for j in range(i,len(W)-n+1) if [w[0] for w in W[j:j+n]]==q),None)
+        if j is None: raise SystemExit(f'Không thấy cụm chữ “{c}” (sau chữ thứ {i}) trong lời kể')
+        i=j+1; t0=(W[j+n-1][2]+float(tre)) if tre else W[j][1]-.12
+        if not ra: t0=0
+        k=max([k for k in dau_ if dau_[k][0]<=t0+.6] or [0])
+        ra.append((t0,f,f.amb or AMB_CUA(f.bg),NH[k]))
+    for (a,*_),(b,*_),(cum,_) in zip(ra,ra[1:]+[(M.tong,)],ds):
+        if b-a<.7: raise SystemExit(f'Góc máy “{cum}” chỉ dài {b-a:.2f} giây, gộp lại')
+        if b-a>5.2: print(f'  góc máy “{cum}” dài {b-a:.1f} giây: nên chia thêm')
+    return ra
 def _bump(f,k):
     def g(t,a,b):
         n,c,d,s,o=f(t,a,b); return n,giu(c[0]*k,c[1],c[2]-14),d,s,o
@@ -204,6 +222,9 @@ def lam(so):
         for s in M.PD: d.setdefault(s['doan'],[]).append(s['bd'])
         return d
     def canh_(M):
+        try: from canh_cau import CAU
+        except ImportError: CAU={}
+        if so in CAU: return _theo_cau(M,CAU[so],SC,NH,_dau(M))
         from canh_bang import BANG
         bang=BANG[so]; thieu=[c for c in dict.fromkeys(SC) if c not in bang]
         if thieu: raise SystemExit(f'Đoạn {so} thiếu góc máy cho cảnh {thieu}')
@@ -247,6 +268,15 @@ def lam(so):
         for j,mo_ta in SFX:
             for s in mo_ta: r+=_tieng(s,dau_[j]-1.55)
         for s in cuoi: r+=_tieng(s,M.tong-2.6)
+        try: from canh_cau import TIENG
+        except ImportError: TIENG={}
+        if so in TIENG:
+            import json; from nap import RA
+            W=[(w,b_) for v,c,b_,k in json.load(open(RA+'/dong.json'))['tu'] for w in _chu(c)]
+            for cum,tre,ten,to,lr in TIENG[so]:
+                q=_chu(cum); j=next((j for j in range(len(W)) if [w[0] for w in W[j:j+len(q)]]==q),None)
+                if j is None: raise SystemExit(f'TIENG: không thấy cụm chữ “{cum}”')
+                r.append((ten,W[j][1]+tre,to,lr))
         return [(x[0],max(.05,min(x[1],M.tong-.3)),*x[2:]) for x in r]
     return LOI,canh_,tieng,ma
 def _tieng(s,t):
