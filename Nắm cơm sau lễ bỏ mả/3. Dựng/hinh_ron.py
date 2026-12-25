@@ -172,7 +172,7 @@ def bit_mieng(t,n='din',run=3,liec=0):
     """tự bịt miệng mình, mắt mở trừng"""
     d=run*math.sin(t*44); return f'<g transform="translate({d:.1f},0) scale(3.4,3.6)">{ron.mat_nguoi(n,bieu="sung",liec=liec)}</g>'+H.tay(330+d,330,1.45,-62,nam=.05)
 def lung_rach(t,u,ao='#4E5C54'):
-    """nhìn sau lưng: người lăn trên đá nhọn, áo rách, vết xước hiện dần, tay vẫn bịt tai"""
+    """nhìn sau lưng: người lăn trên đá nhọn, áo rách toạc, lấm đất, tay vẫn bịt tai (không vẽ máu)"""
     R=random.Random(5); da='#D9AE8C'
     m=''.join(p(f'M{sx*210},-150 C{sx*400},-190 {sx*430},-330 {sx*300},-450 L{sx*210},-420 C{sx*280},-330 {sx*250},-270 {sx*170},-240Z',ao,11)+el(sx*205,-470,62,72,da,9)+ln(f'M{sx*170},-500 l{sx*-34},-20 M{sx*168},-474 l{sx*-40},-10 M{sx*172},-446 l{sx*-38},2',w=7) for sx in(-1,1))
     m+=p('M-70,-330 h140 v100 h-140Z',da,9)+p('M-70,-270 C-200,-250 -300,-210 -310,-120 C-290,60 -280,220 -290,420 L290,420 C280,220 290,60 310,-120 C300,-210 200,-250 70,-270 Q0,-236 -70,-270Z',ao,12)
@@ -182,7 +182,9 @@ def lung_rach(t,u,ao='#4E5C54'):
     m+=mo('M-130,-90 Q-60,-130 -40,-20 Q-90,-10 -130,-90Z M130,-90 Q60,-130 40,-20 Q90,-10 130,-90Z','#B07E5E',.6,9)
     for i in range(13):
         k=kep((u-.1*i)/.35); x,y,l=R.randint(-170,40),R.randint(-120,130),R.randint(80,160)
-        if k>0: m+=net(f'M{x},{y} l{l*k*.55:.0f},{l*k:.0f}','#6E1814',12)+net(f'M{x},{y} l{l*k*.55:.0f},{l*k:.0f}','#C8483A',5)
+        if k>0 and i<6: m+=net(f'M{x},{y} l{l*k*.55:.0f},{l*k:.0f}','#A9745A',6,.75)   # chỉ vết trầy mờ, không máu (an toàn YouTube)
+    m+=''.join(net(f'M{x},{y} l{a_},{b_}','#5C4636',9,.55) for x,y,a_,b_ in((-120,-60,50,34),(40,60,70,26),(-60,120,46,40),(90,-90,40,50)))
+    m+=''.join(p(f'M{x},{y} l{26+8*math.sin(t*8+x):.0f},{44+6*math.cos(t*7+x):.0f} l-34,-8Z',ao,7) for x,y in((-190,-60),(196,30),(-150,150),(120,190)))   # vải rách phất
     da_=lambda x,y,h,w,c:p(f'M{x-w},{y} L{x-w*.6:.0f},{y-h*.6:.0f} L{x-w*.1:.0f},{y-h} L{x+w*.5:.0f},{y-h*.66:.0f} L{x+w},{y}Z',c,9)+net(f'M{x-w*.1:.0f},{y-h+6} l{-w*.12:.0f},{h*.45:.0f} l{w*.24:.0f},{h*.36:.0f}','#141B1F',6)
     sau=''.join(da_(x,560,h,w,c) for x,h,w,c in((-820,560,150,'#2C363B'),(-560,420,130,'#36424A'),(640,470,150,'#323D43'),(900,600,160,'#2A3439')))
     tr=''.join(da_(x,560,h,w,c) for x,h,w,c in((-400,260,120,'#4C585C'),(-170,190,110,'#3F4A4E'),(80,230,110,'#525E60'),(330,300,130,'#45514F')))

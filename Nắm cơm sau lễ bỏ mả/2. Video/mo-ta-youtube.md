@@ -17,7 +17,7 @@ Làng đã bỏ mả cho anh, từ nay không ai được đem cơm nữa. No th
 👉 Nhà bạn có điều gì kiêng làm sau đám giỗ, đám ma không? Kể ở phần bình luận.
 🔔 Đăng ký kênh để nghe tập tiếp theo.
 
-⚠️ Đây là truyện hư cấu, sáng tác để giải trí. Phong tục của người Jrai chỉ được mượn làm bối cảnh; những điều kiêng và chuyện ma trong truyện không phải là tín ngưỡng thật của một cộng đồng nào.
+⚠️ Đây là truyện hư cấu, sáng tác để giải trí. Video có hình ảnh rợn, không dành cho trẻ em và người yếu tim. Phong tục của người Jrai chỉ được mượn làm bối cảnh; những điều kiêng và chuyện ma trong truyện không phải là tín ngưỡng thật của một cộng đồng nào.
 
 ⏱ MỐC THỜI GIAN
 00:00 Còn cơm không?

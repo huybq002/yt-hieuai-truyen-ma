@@ -23,6 +23,7 @@ Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: 
 | Giọng từng vai, tạo giọng trên ancavn, credit | `references/giong-ancavn.md` |
 | Nhạc, tiếng động, âm lượng | `references/am-thanh.md` |
 | Soi lỗi trước khi giao | `references/tu-kiem.md` |
+| Rợn mà vẫn đúng nguyên tắc cộng đồng YouTube (đọc khi viết, vẽ, đăng) | `references/an-toan-youtube.md` |
 | Lỗi kỹ thuật đã gặp (đọc trước khi dựng cả tập) | `references/pitfalls.md` |
 
 Thiếu Python/Playwright: nói rõ thiếu gì và **hỏi trước** rồi mới chạy bộ cài: Mac `bash SK/setup.sh`, Windows `powershell -ExecutionPolicy Bypass -File SK\setup.ps1` (chỉ lấy từ npm, PyPI chính thức).
@@ -71,7 +72,7 @@ Sau `chep`, chạy `python scripts/soat_giong.py "<tập>"` (Python giọng đ�
 `tm.py loi` ghi sẵn lời từng vai. Tạo theo `giong-ancavn.md`, lưu `giong/<VAI>.mp3`, rồi `tm.py chep`. Lời khớp dưới 0,9 thì nghe/đọc lại chữ trước khi dựng.
 
 ### 5. Dựng từng đoạn
-**Hình phải cho thấy đúng chi tiết lời đang kể** (luật người dùng đặt, 25/12/2026: hình không theo lời thì người xem không sợ). Góc máy khai theo từng cụm chữ trong `canh_cau.py`, cách làm ở `references/dung-phim.md` mục “Hình theo từng cụm chữ”.
+**Hình phải cho thấy đúng chi tiết lời đang kể** (luật người dùng đặt, 25/12/2026: hình không theo lời thì người xem không sợ). Góc máy khai theo từng cụm chữ trong `canh_cau.py`, cách làm ở `references/dung-phim.md` mục “Hình theo từng cụm chữ”. Đồng thời phải đúng nguyên tắc cộng đồng YouTube (luật người dùng đặt): `references/an-toan-youtube.md`.
 Cả tập: `tm.py dung-het "<tập>"` (chạy nền; đoạn chưa sửa thì giữ). Trước đó chạy `tm.py thoai` rồi `tm.py am` cho mọi đoạn: lỗi âm thanh lộ ra trong vài phút, không phải sau một giờ dựng.
 `xem` → sửa → `dung` (chạy nền; khoảng 2–5 phút máy cho mỗi phút phim, cảnh soi nước chậm nhất). `dung` tự chạy tự soi. Mắt mình phải xem bảng ảnh: máy không biết nhân vật cầm hụt cái đèn hay cười lúc đang khóc. Sửa hết mục "Cần sửa" rồi mới sang đoạn sau.
 
