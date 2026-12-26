@@ -1,6 +1,6 @@
 # Mặt nạ không tháo - Ma mượn mặt, bản người Dao vùng cao
 
-Chữ bìa: **ĐỪNG ĐEO** · Bản người Dao vùng cao phía Bắc, cuối đông, chuyện mấy chục năm trước · Người kể: Phú, nay đã làm thầy · Tình cảm: thầy trò, mẹ con. Thời lượng ước: 22–24 phút (khoảng 3.700 chữ; đo lại theo giọng thật).
+Chữ bìa: **ĐỪNG ĐEO** · Bản người Dao vùng cao phía Bắc, cuối đông, chuyện mấy chục năm trước · Người kể: Phú, nay đã làm thầy · Tình cảm: thầy trò, mẹ con. Thời lượng ước: 24–26 phút (khoảng 4.100 chữ, giọng nhân vật đọc chậm; đo lại theo giọng thật).
 
 ## Nhân vật
 Phú (tôi, 20 tuổi) · thầy Lìn (thật ra là Phùng) · mẹ Phú · bà Mẩy (mẹ đẻ của thầy) · thầy cả Tẩn · trưởng bản · Lìn thật (kẻ ở trong mặt gỗ) · con Vện.
@@ -10,6 +10,10 @@ Phú (tôi, 20 tuổi) · thầy Lìn (thật ra là Phùng) · mẹ Phú · bà
 2. Ba đêm: một lấy mặt, hai lấy tiếng, ba lấy chỗ trong nhà.
 3. Úp nó lên người đang ngủ thì được mượn mặt người ấy. Người kia mất mặt.
 4. Người có tên âm thì nó không nuốt trọn. Tên gọi đến ai, mặt phải về với người ấy.
+
+5. (thêm cho rợn) Hồn không tên đi xin mượn mặt người sống; cái mặt mọc tóc, rồi mọc thân; ai đeo thì thấy những người không mặt.
+
+**Cái kết gài:** đứa trò mới của Phú khoắng nước cho đục, che mặt, dù cái mặt gỗ đã đốt.
 
 ## Thế khó
 Muốn có mặt ngay thì phải lấy mặt mẹ. Muốn trả mặt cho bạn cũ, thầy phải mất nốt cái mặt đang mang.
@@ -40,6 +44,8 @@ Muốn có mặt ngay thì phải lấy mặt mẹ. Muốn trả mặt cho bạn
 | Đèn, tên âm | 2 | 19, 28–32 |
 
 ## Kiểm chứng
+Truyện được phép hư cấu, chỉnh phong tục cho ma mị hơn (người dùng dặn 26/12/2026). Bảng dưới chỉ ghi phần nào dựa trên thật; lời rào đầu video vẫn nói rõ đây là truyện.
+
 | Chi tiết | Mức | Nguồn |
 |---|---|---|
 | Chưa cấp sắc thì vẫn bị coi là trẻ con, không được làm việc lớn, thắp hương dịp lễ; cấp sắc đặt tên âm để về với tổ tiên | ✔ hai báo, đã đọc | https://vnexpress.net/le-dat-ten-am-va-mung-com-moi-duoc-cong-nhan-la-di-san-4854595.html · https://vnexpress.net/le-cap-sac-cua-dong-bao-dao-tien-4183046.html |
