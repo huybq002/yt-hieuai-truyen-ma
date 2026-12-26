@@ -6,8 +6,8 @@
 | # | Tên | Loại ma · vùng · thời | Tình cảm | Cú lật | Motif đã dùng | Tình trạng |
 |---|---|---|---|---|---|---|
 | 2 | Đứa em cõng về | Ma huýt sáo · bản Mông, Tây Bắc, cuối đông | anh em, ân hận | em thật còn sống ngoài hốc đá, không dám đáp | huýt sáo ba tiếng, nốt hụt, cái mang hình người, con Mực | Đã dựng xong 1080p, có bộ đăng YouTube |
-| 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Xong kịch bản (~30 phút), chờ duyệt |
-| 4 | Hai cái vía | Gọi vía nhầm · người Thái, Sơn La, mùa măng | vợ chồng, ân hận | người kể buông tay vợ rồi nói dối; thứ được gọi về là thứ chưa ai từng gọi | hai cầu thang, đếm bậc, bấm tay hai cái, áo biết thở, năm dấu ngón tay, đặt tên cho ma, áo thứ năm | Xong kịch bản (~23–25 phút), chờ duyệt |
+| 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Đã dựng xong 1080p (29 phút), có bộ đăng YouTube |
+| 4 | Hai cái vía | Gọi vía nhầm · người Thái, Sơn La, mùa măng | vợ chồng, ân hận | người kể buông tay vợ rồi nói dối; thứ được gọi về là thứ chưa ai từng gọi | hai cầu thang, đếm bậc, bấm tay hai cái, áo biết thở, năm dấu ngón tay, đặt tên cho ma, áo thứ năm | Đã duyệt đoạn thử, đang dựng cả tập (~24 phút), có bộ đăng YouTube |
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
