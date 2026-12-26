@@ -90,3 +90,11 @@ TIENG[1]=[
  ('Hai người cùng',-.1,'gio_rit',.045,-.5),('Chỉ một người',-.1,'van_san',.05,.5),
  ('Và tôi chọn sai',.95,'tram',.13,0),
 ]
+
+import importlib
+for _m in('canh_2','canh_3','canh_4'):
+    try: _k=importlib.import_module(_m)
+    except ModuleNotFoundError as e:
+        if e.name!=_m: raise
+        continue
+    CAU.update(_k.CAU); TIENG.update(_k.TIENG)

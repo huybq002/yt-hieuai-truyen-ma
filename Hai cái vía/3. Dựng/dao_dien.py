@@ -51,21 +51,20 @@ def doc_doan(n):
 # ================= ÁNH SÁNG =================
 def _mt(i,v): return f'<filter id="{i}" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feColorMatrix values="{v} 0 0 0 1 0"/></filter>'
 LOC=(_mt('f_dem','.54 0 0 0 0  0 .62 0 0 0  0 0 .8 0 .02 ')+_mt('f_lua','.98 0 0 0 .02  0 .76 0 0 0  0 0 .58 0 0 ')+_mt('f_am','1 0 0 0 0  0 .9 0 0 0  0 0 .76 0 0 ')
-    +_mt('f_ngay','.88 .06 .02 0 0  .03 .85 .03 0 0  .02 .05 .78 0 0 ')+_mt('f_chieu','.94 0 0 0 .02  0 .7 0 0 0  0 0 .6 0 0 ')+_mt('f_som','.68 .06 .06 0 0  .04 .76 .06 0 0  .05 .1 .82 0 .02 ')
+    +_mt('f_ngay','.88 .06 .02 0 0  .03 .85 .03 0 0  .02 .05 .78 0 0 ')+_mt('f_chieu','.94 0 0 0 .02  0 .7 0 0 0  0 0 .6 0 0 ')+_mt('f_som','.8 .05 .02 0 0  .03 .78 .05 0 0  .03 .08 .76 0 .01 ')
     +_mt('f_lanh','.3 .42 .08 0 0  .26 .52 .1 0 .01  .28 .46 .26 0 .04 '))
 def anh_sang(bg):
-    if bg in('thang','thang_toi','vach','mo_dem','mo_gan','mo_trong','nga_ba','rung_dem','gam','cua','nha_toi','toi'): return 'dem'
-    if bg in('bepron','bep_ong','le_hoi'): return 'lua'
-    if bg=='bepam': return 'am'
-    if bg in('san_chieu','duong_chieu'): return 'chieu'
-    if bg in('choi','choi_trong','san_som','le_sang','rao','mo_cu','rang'): return 'som'
-    return 'ngay'
-AMB_BG=dict(bepron='nha_dem',bep_ong='trong_nha',bepam='trong_nha',nha_toi='nha_dem',cua='nha_dem',vach='nha_dem',nha_ngay='ngay_kho',suoi='ngay_nuoc',lang='ngay',san='ngay',duong_ngay='ngay_kho',
-    duong_chieu='ngay_kho',san_chieu='ngay_kho',goc_cay='ngay',mo_ngay='ngay_kho',mo_cu='gio_kho',choi='gio_kho',choi_trong='gio_kho',san_som='gio_kho',le_sang='gio_kho',rao='gio_kho',rang='ngay',
-    rung_dem='rung_dem',nga_ba='rung_dem',toi='im')
+    if bg in('nhabep','haiben_'): return 'lua'
+    if bg in('bep_am',): return 'am'
+    if bg in('san2_chieu',): return 'chieu'
+    if bg in('ban','ben_nuoc','rung_tre','hoc','suoi_lu','luy_tre','trang_','bac_ngay'): return 'som'
+    if bg in('san2','bai','nha_ngay'): return 'ngay'
+    return 'dem'
+AMB_BG=dict(nhabep='nha_dem',haiben='nha_dem',cua='nha_dem',san_tre='nha_dem',bep_am='trong_nha',nha_ngay='ngay_kho',ban='ngay',san2='ngay',bai='ngay',suoi_lu='ngay_nuoc',ben_nuoc='ngay_nuoc',rung_tre='rung_mua',hoc='rung_im',
+    luy_tre='ngay',trang_='rung_im',bac_ngay='ngay',rung_tre_dem='rung_dem',hoc_dem='rung_dem',hoc_trong='rung_im',dau_ban='dem_kho',toi='nha_dem',san2_rang='dem_kho',san2_chieu='ngay_kho')
 def AMB_CUA(bg): return AMB_BG.get(bg,'dem_kho')
 # lớp tiếng nền riêng của làng mùa khô (doan.py phải nhập AMB_THEM để am.py thấy)
-AMB_THEM={'dem_kho':dict(de=0,gio=1),'nha_dem':dict(lua=-6,de=-12),'ngay_kho':dict(chim=-3,gio=-2),'gio_kho':dict(gio=3,chim=-12)}
+AMB_THEM={'dem_kho':dict(de=0,gio=1),'nha_dem':dict(lua=-6,de=-12),'ngay_kho':dict(chim=-3,gio=-2),'gio_kho':dict(gio=3,chim=-12),'rung_mua':dict(chim=-8,gio=0),'rung_im':dict(gio=-9)}
 F=ron.DEFS+LOC
 
 # ================= KHUNG GÓC MÁY =================
@@ -100,11 +99,13 @@ def nguoi1(t,a,b,q,ls):
     m=f'<g filter="url(#f_{ls})" opacity="{opa}">{m}</g>'
     bong=el(x,y+4,78*s,14*s,'#000',0,'opacity=".34"') if nam is None else ''
     return bong+m
+def g_bui(c,x,y,s): return f'<g transform="translate({x},{y}) rotate({c.get("lech",0)}) scale({s})">'+p('M-40,16 C-52,-30 -26,-56 2,-56 C36,-56 52,-26 40,16Z',c['toc'],7)+ln('M-26,-6 Q0,-34 28,-6',c='#5A5058',w=4)+('' if c.get('khong_tram') else ln('M-50,-4 L52,-18',c='#D8DCDC',w=6))+'</g>'
 def nguoi_lung(t,n,x,y,s):
     """người ngồi quay lưng, chân ở (0,0)"""
     c=NV[n]; toc,ao,vien,quan=c['toc'],c['ao'],c['ao2'],c['quan']
     m=f'<g transform="translate({x},{y+1.6*tho(t)}) scale({s})">'+el(0,4,130,20,'#000',0,'opacity=".4"')+p('M-96,0 C-116,-26 -72,-48 0,-48 C72,-48 116,-26 96,0Z',quan,8)
     m+=p('M-44,-178 C-78,-148 -86,-80 -78,-30 Q0,-8 78,-30 C86,-80 78,-148 44,-178Z',ao,9)+ln('M-76,-46 Q0,-22 76,-46',c=vien,w=9)
+    if c.get('toc_kieu')=='tang_cau': m+=g_bui(c,0,-322,1.0)
     if c.get('toc_kieu') in('toc_dai','ma'): m+=p('M-74,-250 C-92,-170 -76,-90 -54,-60 Q0,-40 54,-60 C76,-90 92,-170 74,-250Z',toc,8)
     da='#D8A887'
     m+=p('M-24,-196 h48 v30 h-48Z',da,6)+el(-78,-228,13,19,da,6)+el(78,-228,13,19,da,6)
@@ -126,10 +127,11 @@ def T(bg,ds=(),c0=(1.02,960,540),c1=(1.11,960,540),sau=None,truoc=None,suong=Non
 def vai_ao(n,x,y,s):
     c=NV[n]
     return (f'<g transform="translate({x},{y}) scale({s/3.4:.3f})">'+p('M-640,330 C-470,190 -200,250 0,236 C220,220 520,200 690,330 C720,520 760,900 780,1500 L-740,1500 C-720,900 -690,520 -640,330Z',c['ao'],10)
-        +ln('M-250,270 Q0,420 250,265',c=c['ao2'],w=26)+ln('M-420,360 q70,140 40,260 M430,340 q-60,150 -30,270',c='#0B0A0E',w=9)+'</g>')
+        +ln('M-250,270 Q0,420 250,265',c=c['ao2'],w=26)+ln('M-420,360 q70,140 40,260 M430,340 q-60,150 -30,270',c='#0B0A0E',w=9)+(''.join(el(0,q,24,20,'#D8DCDC',7) for q in range(330,1300,120)) if c.get('com') else ln('M0,300 V1400',c=c['ao2'],w=12))+'</g>')
 def C(n,bieu='thuong',bg='bepron',vai=None,s=3.3,x=960,y=500,rot=0,c0=(1.02,960,540),c1=(1.11,960,540),liec=0,sau=None,truoc=None,loc=None,run=0,lech=0,doi=None,tren=None,kia=None,amb=None):
     """cận mặt một người (môi theo giọng vai). doi=(tỉ lệ thời gian, nét mới)"""
     ls=loc or anh_sang(bg)
+    if NV[n].get('toc_kieu')=='tang_cau': y+=46
     def than(t,a,b):
         bb=doi[1] if doi and (t-a)/(b-a)>doi[0] else bieu
         dx=run*math.sin(t*47); dy=run*math.cos(t*39)+3*tho(t)
@@ -208,7 +210,7 @@ def _theo_cau(M,ds,SC,NH,dau_):
         ra.append((t0,f,f.amb or AMB_CUA(f.bg),NH[k]))
     for (a,*_),(b,*_),(cum,_) in zip(ra,ra[1:]+[(M.tong,)],ds):
         if b-a<.7: raise SystemExit(f'Góc máy “{cum}” chỉ dài {b-a:.2f} giây, gộp lại')
-        if b-a>5.2: print(f'  góc máy “{cum}” dài {b-a:.1f} giây: nên chia thêm')
+        if b-a>5.2: import sys; print(f'  góc máy “{cum}” dài {b-a:.1f} giây: nên chia thêm',file=sys.stderr)
     return ra
 def _bump(f,k):
     def g(t,a,b):
@@ -224,6 +226,7 @@ def lam(so):
         try: from canh_cau import CAU
         except ImportError: CAU={}
         if so in CAU: return _theo_cau(M,CAU[so],SC,NH,_dau(M))
+        raise SystemExit(f'Đoạn {so} chưa có góc máy trong canh_cau')
         from canh_bang import BANG
         bang=BANG[so]; thieu=[c for c in dict.fromkeys(SC) if c not in bang]
         if thieu: raise SystemExit(f'Đoạn {so} thiếu góc máy cho cảnh {thieu}')
@@ -280,6 +283,7 @@ def lam(so):
     return LOI,canh_,tieng,ma
 def _tieng(s,t):
     """đổi mô tả [SFX] trong kịch bản thành tiếng"""
+    return []   # tập này khai tiếng theo cụm chữ trong TIENG
     s=s.lower(); r=[]
     def co(*k): return any(x in s for x in k)
     if 'gõ vào' in s or s.startswith('hai tiếng gõ') or 'ngón tay gõ' in s: r.append(('go',t+.1,.16 if 'khẽ' in s else .22,0))
