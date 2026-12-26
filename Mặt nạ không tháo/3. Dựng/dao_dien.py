@@ -54,14 +54,14 @@ LOC=(_mt('f_dem','.54 0 0 0 0  0 .62 0 0 0  0 0 .8 0 .02 ')+_mt('f_lua','.98 0 0
     +_mt('f_ngay','.88 .06 .02 0 0  .03 .85 .03 0 0  .02 .05 .78 0 0 ')+_mt('f_chieu','.94 0 0 0 .02  0 .7 0 0 0  0 0 .6 0 0 ')+_mt('f_som','.8 .05 .02 0 0  .03 .78 .05 0 0  .03 .08 .76 0 .01 ')
     +_mt('f_lanh','.3 .42 .08 0 0  .26 .52 .1 0 .01  .28 .46 .26 0 .04 '))
 def anh_sang(bg):
-    if bg in('nha_dao','vach','nha_dao_mo'): return 'lua'
-    if bg in('nen_chieu',): return 'am'
-    if bg in('san2_chieu',): return 'chieu'
-    if bg in('ban','ben_nuoc','rung_tre','hoc','suoi_lu','luy_tre','trang_','bac_ngay'): return 'som'
-    if bg in('san2','bai','nha_ngay'): return 'ngay'
+    if bg in('nha_dao','vach','nha_dao_mo','nha_thay','nha_thay_mo','le','le_mo','san_le'): return 'lua'
+    if bg in('nen_chieu','nha_thay_ngay'): return 'am'
+    if bg in('sau_chieu',): return 'chieu'
+    if bg in('ban_ngay','san_ngay','sau_ngay','rung_suong'): return 'som'
+    if bg in('duong_ngay',): return 'ngay'
     return 'dem'
-AMB_BG=dict(nha_dao='nha_dem',nha_dao_mo='nha_dem',vach='nha_dem',nen_chieu='nha_dem',nhabep='nha_dem',haiben='nha_dem',cua='nha_dem',san_tre='nha_dem',bep_am='trong_nha',nha_ngay='ngay_kho',ban='ngay',san2='ngay',bai='ngay',suoi_lu='ngay_nuoc',ben_nuoc='ngay_nuoc',rung_tre='rung_mua',hoc='rung_im',
-    luy_tre='ngay',trang_='rung_im',bac_ngay='ngay',rung_tre_dem='rung_dem',hoc_dem='rung_dem',hoc_trong='rung_im',dau_ban='dem_kho',toi='nha_dem',san2_rang='dem_kho',san2_chieu='ngay_kho')
+AMB_BG=dict(nha_dao='nha_dem',nha_dao_mo='nha_dem',vach='nha_dem',nen_chieu='nha_dem',nha_thay='nha_dem',nha_thay_mo='nha_dem',nha_thay_ngay='trong_nha',le='nha_dem',le_mo='nha_dem',toi='nha_dem',
+    ban_ngay='ngay',ban_dem='dem_kho',san_ngay='ngay_kho',san_dem='dem_kho',cua_dem='dem_kho',sau_chieu='ngay_kho',sau_dem='dem_kho',sau_ngay='ngay_kho',duong_ngay='ngay',rung_suong='rung_im',rung_dem='rung_dem',san_le='dem_kho')
 def AMB_CUA(bg): return AMB_BG.get(bg,'dem_kho')
 # lớp tiếng nền riêng của làng mùa khô (doan.py phải nhập AMB_THEM để am.py thấy)
 AMB_THEM={'dem_kho':dict(de=0,gio=1),'nha_dem':dict(lua=-6,de=-12),'ngay_kho':dict(chim=-3,gio=-2),'gio_kho':dict(gio=3,chim=-12),'rung_mua':dict(chim=-8,gio=0),'rung_im':dict(gio=-9)}

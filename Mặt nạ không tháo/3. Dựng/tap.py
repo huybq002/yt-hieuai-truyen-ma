@@ -53,3 +53,58 @@ _VAN=('<g opacity=".85">'+''.join(f'<path d="{d}" fill="none" stroke="#54321A" s
 _NAM=dict(ao='#232842',ao2='#7E2028',quan='#15161E',ao_kieu='canh',khan=None,not_ruoi=0)
 them_nv('me',goc='ma',ten='Mẹ',toc_kieu='khan_do',dao=1,da='#E6C4A8',ao='#1C1F38',ao2='#8E2430',quan='#14151E',ao_kieu='canh',khan=None,not_ruoi=0,mat_gia=0,may_mau='#4A3A36')
 them_nv('phu',goc='thanh',ten='Phú',toc_kieu='dan_ong',da='#B98F68',net_them=_VAN,may_mau='#2A1A10',**_NAM)
+# ================= NHÂN VẬT CẢ TẬP =================
+def _mat_gan(x,y,r=5): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#1C100C"/>'
+_RUOI_PHU=_mat_gan(22,56,5.5)            # nốt ruồi bên mép trái (bên phải người xem)
+_RUOI_THAY=_mat_gan(52,14,5.5)           # nốt ruồi dưới mắt trái
+_may_dut=lambda da: f'<path d="M34,-50 l14,24" stroke="{da}" stroke-width="11" fill="none"/><path d="M36,-44 l9,16" stroke="#8A4A3A" stroke-width="3.5" fill="none"/>'
+_cam_vuong='<path d="M-72,42 L-56,70 L-24,80 M72,42 L56,70 L24,80" stroke="#7A4A36" stroke-width="5" fill="none" stroke-linecap="round"/>'+''.join(f'<circle cx="{x}" cy="{y}" r="2" fill="#5A463C"/>' for x in range(-36,40,9) for y in(66,73))
+def _v_(a): return _VAN.replace('opacity=".85"',f'opacity="{a}"')
+_AO_NAM=dict(ao_kieu='canh',khan=None,not_ruoi=0,quan='#15161E')
+them_nv('phu_sach',goc='thanh',ten='Phú',toc_kieu='dan_ong',da='#EBC09A',ao='#232842',ao2='#7E2028',net_them=_RUOI_PHU,may_mau='#2A1A10',**_AO_NAM)
+them_nv('phu_van1',goc='phu_sach',da='#D3A57E',net_them=_v_(.34))
+them_nv('phu_ao',goc='phu',ao='#2B2630',ao2='#15131A')                                   # khoác áo thầy
+them_nv('phu_gia',goc='phu_sach',ten='Phú lúc già',toc='#C9C4BA',may_mau='#C9C4BA',mat_gia=1,da='#DDB08C',rau='ria',rau_mau='#C9C4BA')
+them_nv('thay',goc='cha',ten='Thầy',toc='#524C4A',da='#D9A77E',ao='#2B2733',ao2='#5E1E26',net_them=_RUOI_THAY,may_mau='#3A302C',rau=None,**_AO_NAM)
+them_nv('thay_go',goc='thay',da='#B08660',net_them=_VAN)
+them_nv('thay_nua',goc='thay',da='#C49A72',net_them=_v_(.45))
+them_nv('thay_that',goc='thay',ten='Thầy Phùng',da='#DCAE86',net_them=_may_dut('#DCAE86')+_cam_vuong,mat_gia=1,may_mau='#2E2420')
+them_nv('lin_tre',goc='thanh',ten='Lìn',toc_kieu='thanh',da='#EDC39E',ao='#3A3550',ao2='#8E2430',net_them=_RUOI_THAY,may_mau='#1E1614',**_AO_NAM)
+them_nv('phung_tre',goc='thanh',ten='Phùng',toc_kieu='dan_ong',da='#DDAE88',ao='#24383A',ao2='#8E5A24',net_them=_may_dut('#DDAE88'),may_mau='#140E0C',**_AO_NAM)
+them_nv('nguoigo',goc='thanh',ten='Người gỗ',toc_kieu='ma',toc='#0E0B0B',da='#8A5A34',ao='#231812',ao2='#4A2E1A',net_them=_VAN+_RUOI_PHU,may_mau='#2A160A',ao_kieu='rach',khan=None,not_ruoi=0,quan='#1A120C',chan_tran=1)
+them_nv('nguoigo_lin',goc='nguoigo',net_them=_VAN+_RUOI_THAY)
+them_nv('thaycu',goc='onggia',ten='Thầy cũ',ao='#3A3040',ao2='#1E1826',khan=None,doi=None)
+them_nv('thayca',goc='onggia',ten='Thầy cả Tẩn',ao='#17131C',ao2='#8E2430',quan='#121016',rau='dai',khan=None,doi=None,ao_kieu='canh')
+them_nv('lang',goc='cha',ten='Trưởng bản',ao='#1E2A38',ao2='#6A2A30',da='#C99672',rau='ria',rau_mau='#1E1614',**{k:v for k,v in _AO_NAM.items()})
+them_nv('me_tre',goc='ma',ten='Mẹ',toc_kieu='khan_do',dao=1,da='#F0CDB0',ao='#1C1F38',ao2='#8E2430',quan='#14151E',ao_kieu='canh',khan=None,not_ruoi=0)
+them_nv('melin',goc='batu',ten='Mẹ Lìn',toc='#B8B2A8',da='#D8A982',ao='#2A2438',ao2='#8E2430',ao_kieu='canh')
+them_nv('bamay',goc='batu',ten='Bà Mẩy',da='#C99E7E',ao='#1D2236',ao2='#7E2028',quan='#121218',ao_kieu='canh',cao=.84)
+them_nv('co',goc='congai',ten='Cô gái',toc_kieu='toc_dai',da='#F0CBAA',ao='#2A2E4E',ao2='#B0303A')
+them_nv('tre1',goc='mot',ten='Trẻ',ao='#3A4268',ao2='#8E2430',quan='#1C1E28',ao_kieu='canh',chan_tran=1)
+them_nv('tre2',goc='begai',ten='Trẻ',ao='#5A2A40',ao2='#C0903A',quan='#1C1E28')
+them_nv('phu_be',goc='mot',ten='Phú nhỏ',ao='#232842',ao2='#8E2430',quan='#15161E',ao_kieu='canh',chan_tran=1,tan_nhang=0)
+them_nv('tro',goc='mot',ten='Trò',toc='#141010',ao='#24383A',ao2='#8E5A24',quan='#15161E',ao_kieu='canh',tan_nhang=0,cao=.82)
+them_nv('nam1',goc='cha',toc='#1E1614',ao='#2C3A4A',ao2='#8E2430',da='#D29C74',**_AO_NAM)
+them_nv('nam2',goc='thanh',toc_kieu='dan_ong',ao='#3A2E28',ao2='#6A2A20',da='#C88E66',**_AO_NAM)
+them_nv('nu1',goc='me_tre',ao='#28304A',da='#E2B490')
+them_nv('nu2',goc='ma',toc_kieu='mo_qua',khan_mau='#1E1A28',ao='#3A2438',ao2='#8E5A24',quan='#141218',ao_kieu='canh',khan=None,not_ruoi=0,da='#D8A67E')
+them_nv('phu_khong_ruoi',goc='phu_sach',net_them='')
+them_nv('phu_van2',goc='phu_sach',da='#BC9068',net_them=_v_(.72))
+them_nv('me_dem',goc='ma',ten='Mẹ',toc='#77706C',da='#DDB896',ao='#1C1F38',ao2='#8E2430',quan='#14151E',ao_kieu='canh',khan=None,not_ruoi=0,may_mau='#4A3A36')
+them_nv('bamay_tre',goc='me_tre',ten='Mẹ Phùng',toc_kieu='mo_qua',khan_mau='#4A2A3A',dao=0,da='#E2B490')
+
+# vết đứt lông mày phải vẽ SAU nét mặt, kẻo bị nét lông mày che mất
+import ron as _ron
+_net_ron_goc=_ron.net_ron
+def _net_ron(n,*a,**k):
+    g=_net_ron_goc(n,*a,**k)
+    if n in('phung_tre','thay_that'):
+        da=_nv.C[n]['da']
+        g+=f'<path d="M30,-56 l24,40" stroke="{da}" stroke-width="12" fill="none"/><path d="M34,-49 l15,26" stroke="#8A3A2A" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    return g
+_ron.net_ron=_net_ron
+
+# người gỗ bước ra từ rương: thân và tay bằng gỗ, mặt là mặt người
+def _mat_nguoi_tren(da): return f'<path d="{_ron.MAT_MAT}" fill="{da}"/>'
+them_nv('nguoi_go_mat',goc='nguoigo',ten='Cái mặt',toc_kieu='dan_ong',net_them=_mat_nguoi_tren('#EBC09A')+_RUOI_PHU,may_mau='#2A1A10')
+them_nv('nguoi_go_lin_mat',goc='nguoigo',ten='Lìn',toc_kieu='thanh',net_them=_mat_nguoi_tren('#EDC39E')+_RUOI_THAY,may_mau='#1E1614')

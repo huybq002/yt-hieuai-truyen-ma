@@ -100,3 +100,13 @@ TIENG[1]=[
  ('Mẹ cúi nhặt',.1,'van_san',.04,0),
  ('Chuyện bắt đầu',.1,'tram',.11,0),
 ]
+
+# ---- các đoạn sau ----
+import importlib
+for _m in('canh_a','canh_b','canh_c','canh_d'):
+    try: _x=importlib.import_module(_m)
+    except ModuleNotFoundError as e:
+        if e.name!=_m: raise
+        continue
+    CAU.update(_x.CAU)
+    TIENG.update(getattr(_x,'TIENG',{}))
