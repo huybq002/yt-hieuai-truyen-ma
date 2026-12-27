@@ -20,19 +20,19 @@ Thầy tôi dặn một điều: đừng bao giờ đeo nó, đừng để nó t
 ⚠️ Đây là truyện hư cấu, sáng tác để giải trí. Video có hình ảnh rợn, không dành cho trẻ em và người yếu tim. Lễ cấp sắc của người Dao chỉ được mượn làm bối cảnh; cái mặt gỗ, luật của nó và các nghi thức trong truyện là chi tiết sáng tác, không phải tín ngưỡng thật của một cộng đồng nào.
 
 ⏱ MỐC THỜI GIAN
-00:00 Bữa cơm đêm thứ hai
-00:45 Bản trên lưng núi
-02:01 Theo thầy học chữ
-04:01 Cái mặt gỗ trên vách
-06:00 Năm nay chưa được
-06:43 Đêm giữ đèn một mình
-08:34 Mẹ không nhận ra con
-10:12 Đêm canh cái mặt
-12:39 Mẹ rước nó về nhà
-14:22 Thầy về
-16:58 Lấy lại cái mặt
-18:32 Cả bản đến xem lễ
-21:10 Lễ đặt tên
+00:00 Mẹ đút cơm cho ai?
+00:44 Bản trên lưng núi
+02:00 Theo thầy học chữ
+04:00 Cái mặt gỗ trên vách
+05:58 Năm nay chưa được
+06:42 Đêm giữ đèn một mình
+08:32 Mẹ không nhận ra con
+10:11 Đêm canh cái mặt
+12:37 Mẹ rước nó về nhà
+14:21 Thầy về
+16:57 Lấy lại cái mặt
+18:31 Cả bản đến xem lễ
+21:09 Lễ đặt tên
 
 #truyenma #truyenmakinhdi #truyenmataybac
 ```

@@ -1,7 +1,7 @@
 # Trạng thái: Mặt nạ không tháo
 
 - Giai đoạn: **Fix**. Thể loại: `truyen-ma-dan-gian`.
-- Việc tiếp theo: 27/12 người dùng chê mở đầu không có móc; đã làm lại đoạn 01 và gửi đoạn thử 28 giây, chờ duyệt. Duyệt thì `ghep`, `gui`, tính lại mốc thời gian.
+- Việc tiếp theo: người dùng đã duyệt mở đầu mới (27/12), đã ghép lại và gửi cả tập; chờ xem và góp ý. Nói xong thì sang Done.
 
 ## Bài học chờ ghi (gộp vào references khi người dùng nói đã xong)
 - 27/12: tay, khuỷu, bàn tay không được có nét ngang cắt qua. (đã ghi `hinh.md`, sửa `ron.py`)
