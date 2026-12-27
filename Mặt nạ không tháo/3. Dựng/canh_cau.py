@@ -105,10 +105,11 @@ TIENG[1]=[
 
 # ---- các đoạn sau ----
 import importlib
-for _m in('canh_a','canh_b','canh_c','canh_d','tieng_tap'):
+for _m in('canh_a','canh_b','canh_c','canh_d','tieng_tap','canh_hu'):
     try: _x=importlib.import_module(_m)
     except ModuleNotFoundError as e:
         if e.name!=_m: raise
         continue
     CAU.update(_x.CAU)
-    TIENG.update(getattr(_x,'TIENG',{}))
+    for _n,_ds in getattr(_x,'CHEN',{}).items(): _x.chen(CAU,_n,_ds)
+    for _n,_v in getattr(_x,'TIENG',{}).items(): TIENG[_n]=(TIENG.get(_n,[]) if _m=='canh_hu' else [])+_v

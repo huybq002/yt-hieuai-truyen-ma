@@ -20,6 +20,14 @@ Mẫu: `Nắm cơm sau lễ bỏ mả/3. Dựng/canh_cau.py` đoạn 16 (32 góc
 
 **Cận cảnh phải liền thân (người dùng bắt lỗi 25/12/2026: “có đoạn nhân vật chỉ có mỗi cái đầu”).** Không đặt `mat_nguoi` / `dau_ma` một mình lên nền. Mẫu ở tập “Nắm cơm sau lễ bỏ mả”, `hinh_ron.py`: `nguoi_can` (đầu + vai áo, xoay cả nhóm khi nằm), `than_ma` (cổ, xương đòn, ngực của ma); `hinh_tap.py`: `tay`, `tay_ma`, `chan` đã kéo dài ra ngoài khung. Ngoại lệ duy nhất: phóng to tràn khung (một con mắt, cái miệng).
 
+## Nhịp hù (bắt buộc, người dùng đặt 27/12/2026)
+Người xem bỏ đi nếu mấy phút đầu chỉ kể chuyện nền. Truyện dân gian, được thêm chi tiết hư cấu để dọa.
+- Phút đầu và **mỗi phần kể nền** phải có một nhịp hù: tiếng gõ, lời xin từ ngoài vách, đồ vật tự động đậy, mắt mở trong bóng tối, dấu tay ướt, bóng dưới nước làm khác người thật.
+- Đồ sẵn trong `engine/ma_so.py`: `giat` (ống kính chồm, rung, chớp đỏ sẫm), `tat_den`, `loi_dau_tay`, `khong_mat` / `dau_tron` (người không mặt), `cuoi_ran` (mặt người rạn thành mặt gỗ cười), `mat_trong_toi`.
+- Cú giật kèm tiếng nổ trầm đúng mốc; mỗi phút nhiều nhất một, hai cú, trước đó để yên lặng. Lạm dụng thì hết sợ.
+- Mặt “dọa” phải khác hẳn mặt thường (hốc đen, miệng rạn, cổ xoay); nhân vật ác mà vẫn cười hiền thì người xem không thấy gì.
+- Vẫn theo `an-toan-youtube.md`: không máu, không vết thương, ma không chạm vào trẻ con.
+
 ## Mốc từ giọng thật
 Trong `doan.py` không gõ số giây tay (giọng thật sẽ khác giọng nháp):
 `M.cau('Đó là')` lúc bắt đầu dòng phụ đề · `M.cau('Mót ơi',1)` lần thứ hai · `M.het('…')` lúc dứt câu · `M.chu('cất',sau)` lúc nói một chữ. Cất vào `moc(M)` rồi dùng `T['tên']` trong góc máy; hàm góc máy tạo bằng xưởng mà cần `T` thì bọc: `def g(t,a,b): return MaHien('gao',T['nguoc'],T['mo'])(t,a,b)`.

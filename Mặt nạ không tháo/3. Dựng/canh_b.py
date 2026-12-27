@@ -50,7 +50,7 @@ def d8():
         v=em((u-.3)/.9)
         return nhom(t,u)+H.nguoi_ngoi_mo(t,960-20*v,1020,1.9,o=.9)+el(960-90+70*v,1020-505,26,34,'#FFFFFF',0,f'opacity="{.55*v:.2f}" filter="url(#r_mo9)"')
     def mat_tron(t,u):
-        return H.nguoi_mo(t,960,2120,3.6,o=.94)+H.nguoi_mo(t,330,1560,2.2,o=.6,pha=2)+H.nguoi_mo(t,1600,1560,2.2,o=.6,pha=4)
+        return H.nguoi_mo(t,581,1464,2.0,o=.94)+H.nguoi_mo(t,1352,1464,2.0,o=.94,pha=2)
     def tay_xam(k):
         def ve(t,u):
             v=em(u/1.4)

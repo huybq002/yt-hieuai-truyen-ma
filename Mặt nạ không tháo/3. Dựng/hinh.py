@@ -5,6 +5,7 @@ from nhanvat import K,p,ln,el
 
 MAT_D='M0,-240 C124,-238 184,-152 178,-36 C172,62 128,196 0,246 C-128,196 -172,62 -178,-36 C-184,-152 -124,-238 0,-240Z'
 from ron import union_
+import ma_so,ron
 
 def _toc(t,sau,n=1.0):
     """tóc đen ướt mọc từ mép gỗ, bò xuống vách"""
@@ -300,13 +301,13 @@ def huong(t,x,y,s=1.0):
     g=el(0,40,96,28,'#000',0,'opacity=".35"')+p('M-84,-20 Q-70,54 0,58 Q70,54 84,-20Z','#5A5048',8)+el(0,-20,84,24,'#8A7E70',7)+''.join(ln(f'M{a},-24 L{a*1.5:.0f},-250',c='#8A5A2A',w=10)+el(a*1.5,-254,9,9,'#FF8A34',0)+el(a*1.5,-254,26,26,'#FF8A34',0,'opacity=".3" filter="url(#r_mo9)"') for a in(-30,0,30))
     return G(x,y,s,g)+khoi_huong(t,x,y-254*s,s*.8,.4)
 def nguoi_mo(t,x,y,s=1.0,o=.55,mau='#C9D4DC',pha=0.0):
-    """bóng hồn không mặt: áo dài mờ, đầu trơn; chân ở (x,y)"""
-    y+=6*math.sin(t*1.1+pha)
-    g=p('M-70,0 C-84,-120 -88,-240 -52,-290 Q0,-318 52,-290 C88,-240 84,-120 70,0 Q52,-24 34,0 Q16,-24 0,0 Q-18,-24 -36,0 Q-52,-24 -70,0Z',mau,5)+el(0,-372,62,76,mau,5)+el(-18,-386,30,40,'#fff',0,'opacity=".25"')
-    return f'<g opacity="{o}">{G(x,y,s,g)}</g>'
+    """người không mặt: gầy, tay dài, đầu trơn nghiêng giật; chân ở (x,y)"""
+    g=ma_so.khong_mat(t,0,0,.72*s,seed=int(pha*3)+5,go=False)
+    return f'<g transform="translate({x},{y+6*math.sin(t*1.1+pha):.1f})" opacity="{min(1,o*1.35):.2f}">{g}</g>'
 def nguoi_ngoi_mo(t,x,y,s=1.0,o=.5,pha=0.0,mau='#C9D4DC'):
-    g=p('M-110,0 C-120,-60 -96,-170 -44,-196 Q0,-216 44,-196 C96,-170 120,-60 110,0 Q0,24 -110,0Z',mau,5)+el(0,-262+4*math.sin(t*1.3+pha),56,68,mau,5)
-    return f'<g opacity="{o}">{G(x,y+3*math.sin(t+pha),s,g)}</g>'
+    R=int(pha*3)+5; nac=(0,0,12,12,-10,18,18)[math.floor((t*1.3+R)%7)]
+    g=ron.ma_doi(0,0,.7*s,ngoi=True,seed=R,dau_=f'<g transform="rotate({nac},0,90)">{ma_so.dau_tron(t,R,go=False)}</g>')
+    return f'<g transform="translate({x},{y+3*math.sin(t+pha):.1f})" opacity="{min(1,o*1.35):.2f}">{g}</g>'
 def chu_than(x,y,s=1.0,u=1.0,xoa=0.0):
     """chữ 'con đây' viết bằng than trên nền đất; u: viết dần, xoa: chổi quét"""
     n=int(u*7.99)

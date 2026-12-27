@@ -46,7 +46,12 @@
 [CẢNH 018 | 01:18] Đêm sương, trước mỗi cửa nhà có một bóng không mặt đứng im, chờ.
 [KỂ] Người già còn bảo, hồn không tên cứ đi quanh bản, đêm đêm xin mượn mặt người sống.
 [CẢNH 019 | 01:24] Đêm, một bóng mờ đứng trước cửa nhà có đèn, cửa vẫn đóng.
-[KỂ] Đấy là điều người già hay dọa trẻ con. Hồi ấy tôi cũng chỉ cười.
+[KỂ] Năm lên bảy, có đêm tôi tỉnh giấc vì ba tiếng gõ ngoài vách.
+[THOẠI | Người không mặt | giọng: thều thào] Cháu ơi. Cho bác mượn cái mặt một đêm.
+[SFX] ba tiếng gõ
+[KỂ] Tôi ghé mắt nhìn qua khe ván. Sát ngay bên kia khe là một khuôn mặt trơn nhẵn, đang nghiêng đầu nhìn vào.
+[KỂ] Mẹ bịt chặt miệng tôi rồi thổi tắt đèn. Sáng ra, trên vách ngoài còn in một hàng dấu tay ướt.
+[KỂ] Người lớn bảo tôi nằm mơ. Lâu dần tôi cũng tin là mình nằm mơ.
 [CẢNH 020 | 01:30] Tôi, chàng trai hai mươi tuổi, áo chàm, đứng nhìn bạn cùng tuổi được thầy đặt đèn.
 [KỂ] Tôi hai mươi tuổi. Bạn cùng lứa đã có tên âm cả. Tôi thì chưa.
 
@@ -56,6 +61,9 @@
 [KỂ] Tôi theo thầy Lìn học chữ, học cúng đã ba năm.
 [CẢNH 022 | 01:39] Thầy Lìn đánh trống nhỏ, tôi gõ chiêng theo, lệch nhịp, thầy lắc đầu.
 [KỂ] Tôi học đánh trống, đánh chiêng, học thuộc những bài cúng dài đến khản cổ.
+[CẢNH 022b] Đêm, cái trống treo trên vách tự rung một tiếng.
+[KỂ] Có đêm đang chép bài, cái trống treo trên vách tự kêu một tiếng.
+[KỂ] Thầy không ngẩng lên, chỉ bảo tôi đừng nhìn ra sau. Tôi vẫn nhìn. Trong góc tối có hai đốm mắt đang chớp.
 [CẢNH 023 | 01:45] Thầy dạy tôi mài mực, tay thầy chai sần đặt lên tay tôi.
 [KỂ] Chữ đầu tiên thầy dạy tôi là chữ tên. Thầy bảo người ta sống nhờ nó.
 [CẢNH 024 | 01:50] Thầy Lìn, gần năm mươi, tóc hoa râm, mắt hiền, dưới mắt trái có một nốt ruồi.
@@ -90,6 +98,9 @@
 [KỂ] Thầy chẳng rửa. Thầy chỉ nhìn xuống nước, lâu đến mức nguội cả bữa cơm.
 [CẢNH 036 | 02:58] Cận bàn tay thầy run nhẹ trên thành chậu gỗ.
 [KỂ] Tay thầy bíu vào thành chậu, như người đứng bên vực.
+[CẢNH 036b] Mặt nước: cái bóng mở mắt trong khi thầy nhắm mắt.
+[KỂ] Rồi tôi thấy thầy nhắm mắt. Mà cái bóng dưới chậu thì vẫn mở mắt.
+[KỂ] Nó đảo tròng mắt, tìm đúng bụi nứa tôi đang nấp.
 [CẢNH 037 | 03:02] Cận mặt nước, chỉ thấy gợn sóng và một mảng tối mờ hình người.
 [SFX] giọt nước rơi
 [KỂ] Rồi thầy khoắng tay cho nước đục đi, mới đứng dậy.
@@ -115,6 +126,8 @@
 [CẢNH 045 | 03:45] Đêm rét, từ miệng gỗ phả ra làn hơi trắng; phía sau nó chỉ là vách ván.
 [SFX] tiếng thở khẽ
 [KỂ] Đêm rét, miệng nó phả ra hơi trắng. Mà phía sau chỉ là vách.
+[CẢNH 045b] Quay đi quay lại, cái mặt đã xoay sang nhìn.
+[KỂ] Một lần tôi cúi nhặt củi. Ngẩng lên, cái mặt đã xoay sang đúng chỗ tôi đứng, mà sợi dây treo vẫn thẳng.
 [CẢNH 046 | 03:50] Ký ức: ông thầy già tóc bạc đưa cái mặt gỗ bọc vải cho thầy Lìn trẻ.
 [KỂ] Thầy bảo đó là đồ của thầy cũ để lại. Đốt thì tội, vứt thì sợ.
 [CẢNH 047 | 03:56] Cận cái đinh thứ hai bên cạnh, trơn, không treo gì.
@@ -227,6 +240,8 @@
 [KỂ] Sợi dây tự quấn hai vòng quanh đinh. Tôi không quấn vòng nào.
 [CẢNH 088 | 07:17] Con Vện đứng dưới mặt gỗ, không sủa nữa, đuôi ngoáy chậm.
 [KỂ] Con Vện không sủa. Nó ngửa cổ nhìn cái mặt, và ngoáy đuôi.
+[CẢNH 088b] Đường đêm, sau lưng có tiếng cười.
+[KỂ] Đi được nửa đường, tôi nghe sau lưng có ai cười khùng khục. Đó là tiếng cười của tôi.
 
 ## Đoạn 10 – Mẹ nhìn qua vai
 [NHẠC] drone trầm
@@ -303,6 +318,10 @@
 [KỂ] Tôi đưa tay lên đầu mình. Một nắm tóc tuột ra, nhẹ bẫng.
 [CẢNH 115 | 09:09] Tôi canh, mắt díp lại, ôm cây gậy cúng của thầy.
 [KỂ] Tôi thức canh, mắt díp lại, bụng thì đói, nhưng không dám ngủ.
+[CẢNH 115b] Dấu tay ướt bò trên sàn tới gối.
+[KỂ] Có tiếng nước nhỏ xuống sàn. Từng dấu tay ướt đang bò từ vách ra, dấu này nối dấu kia.
+[KỂ] Dấu cuối cùng in ngay cạnh gối tôi. Rồi sát bên tai, có người thở.
+[THOẠI | Cái mặt | giọng: nam, rất trẻ, thì thầm] Nằm yên. Tôi đang đo mặt anh.
 [CẢNH 116 | 09:14] Tiếng thì thầm trong vách, không rõ từ đâu; tôi áp tai.
 [SFX] tiếng thì thầm
 [KỂ] Gần sáng, trong vách có tiếng thì thầm, lặp đi lặp lại một câu.
@@ -375,6 +394,8 @@
 [SFX] lược chải tóc
 [KỂ] Ăn xong, mẹ lấy lược chải tóc cho nó. Mẹ vừa chải vừa dỗ, như hồi tôi còn bé.
 [THOẠI | Mẹ | giọng: dỗ ngủ, rất khẽ] Ngủ đi con. Mai mẹ đồ xôi cho con.
+[CẢNH 142b] Tóc quấn quanh cổ tay mẹ, miệng gỗ toác ra cười.
+[KỂ] Tóc nó từ từ quấn quanh cổ tay mẹ, từng vòng một. Mẹ cười, bảo lớn rồi còn nhõng nhẽo.
 [CẢNH 143 | 11:26] Tôi ngồi bên, lấy đũa trên mâm; tay gỗ cứng đờ, đũa rơi.
 [KỂ] Tôi định cầm đũa. Ngón tay cứng đờ, đôi đũa rơi xuống đất.
 [CẢNH 144 | 11:30] Mẹ nhặt đũa rửa rồi cất đi, không đặt trước mặt ai.
@@ -499,6 +520,8 @@
 [KỂ] Lễ cần cái mặt. Tôi lẻn về nhà mình lấy nó.
 [CẢNH 188 | 14:55] Tôi mở then bằng lưỡi tre, rón rén vào.
 [KỂ] Cái then ấy chính tay tôi gọt. Tôi mở không một tiếng động.
+[CẢNH 188b] Ngón tay gỗ thò khỏi vách, đo trên mặt mẹ.
+[KỂ] Vào tới nơi, tôi thấy những ngón tay gỗ thò dài từ trên vách xuống, đang đo trên mặt mẹ tôi. Đo trán, đo mũi, đo cằm.
 [CẢNH 189 | 15:00] Mặt trên vách ngáp, há miệng rất rộng.
 [KỂ] Nó đang chờ tôi. Nó ngáp một cái, rất giống người vừa ngủ dậy.
 [CẢNH 190 | 15:05] Mặt gỗ mở mắt, cười bằng nụ cười của tôi.
@@ -641,6 +664,8 @@
 [SFX] gỗ rắc rắc
 [NHẠC] rất căng
 [KỂ] Đúng lúc ấy, cái rương bật nắp. Một người bằng gỗ bước ra, mang mặt tôi.
+[CẢNH 242b] Đầu người gỗ quay ngược ra sau rồi xoay về.
+[KỂ] Đầu nó còn ngoảnh ngược ra sau lưng. Cổ kêu răng rắc, rồi cái đầu từ từ xoay về đúng chỗ.
 [CẢNH 243 | 19:10] Nó ngồi xuống ngay cạnh tôi, chỉnh ba ngọn đèn cho mình.
 [KỂ] Nó ngồi xuống cạnh tôi, sắp đúng kiểu người chờ nhận tên.
 [CẢNH 244 | 19:14] Hai người ngồi cạnh nhau, cùng ba ngọn đèn; một người gỗ, mặt Phú.
@@ -651,6 +676,8 @@
 [KỂ] Mẹ quỳ bên nó. Mẹ tin nó.
 [CẢNH 247 | 19:25] Nó nghiêng đầu vào vai mẹ, mắt liếc sang tôi.
 [KỂ] Nó ngả đầu vào vai mẹ, như tôi vẫn làm hồi nhỏ.
+[CẢNH 247b] Trên vai mẹ, nó toác miệng cười với tôi.
+[THOẠI | Cái mặt | giọng: nam, trẻ, thì thầm] Mặt anh đẹp lắm. Tôi giữ luôn nhé.
 
 ## Đoạn 29 – Ba tiếng đũa
 [NHẠC] im lặng
@@ -793,6 +820,9 @@
 [CẢNH 302 | 23:47] Nó vội khoắng tay cho nước đục, lấy khăn che kín mặt rồi mới quay ra.
 [SFX] nước khoắng
 [KỂ] Nó nhìn xuống chậu rất lâu. Rồi nó khoắng cho nước đục đi, lấy khăn che mặt.
+[CẢNH 302b] Nhìn xuống chậu sau lưng đứa trò: ba khuôn mặt.
+[KỂ] Tôi đợi nó đi khỏi, rồi cúi xuống chậu. Nước đục dần trong lại.
+[KỂ] Dưới nước có hai khuôn mặt cùng nhìn lên. Ngoài chậu thì chỉ có một mình tôi.
 [CẢNH 303 | 23:53] Màn tối; trong bếp lửa đã tàn, hai hốc đen hiện lên giữa đám tro.
 [SFX] một tiếng tách
 [KỂ] Mà cái mặt gỗ, chính tay thầy tôi đã đốt từ lâu rồi kia mà.

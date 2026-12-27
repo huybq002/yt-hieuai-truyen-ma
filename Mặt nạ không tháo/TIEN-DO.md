@@ -3,9 +3,10 @@
 - [x] Ý tưởng người dùng chọn 26/12/2026; dàn ý, bảng điềm, bảng kiểm chứng
 - [x] Kịch bản đủ 34 đoạn; 26/12 sửa rợn hơn theo lời dặn (~24–26 phút)
 - [x] Người dùng chọn giọng nhân vật (26/12)
-- [ ] Người dùng duyệt kịch bản
+- [x] Người dùng duyệt kịch bản; 27/12 thêm các nhịp hù mới (chờ xem thử)
 - [x] Tra mô tả trang phục, nhà người Dao (mô tả chữ; chưa đối chiếu ảnh trong nhà)
-- [ ] Tìm âm thanh nguồn mở theo kịch bản (đoạn mở đầu đã có; cả tập chưa)
+- [x] Tìm âm thanh nguồn mở theo kịch bản (nguồn ở `3. Dựng/am-thanh/NGUON.md`)
 - [x] Đoạn thử (đoạn 01, 45 giây, 1080p) đã gửi 26/12
-- [ ] Người dùng duyệt đoạn thử
+- [x] Người dùng duyệt đoạn thử
+- [ ] 27/12: tay mềm, thêm cảnh hù → gửi đoạn thử, chờ duyệt
 - [ ] Dựng 1080p cả tập, bộ đăng YouTube, ảnh bìa

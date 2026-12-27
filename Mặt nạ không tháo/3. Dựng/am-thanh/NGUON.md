@@ -36,5 +36,10 @@
 | vai.ogg | https://freesound.org/s/280205/ | flapping cloth.wav | memuse | 1.0–1.9 giây, lọc bớt tạp |
 | la_buoc.ogg | https://freesound.org/s/264470/ | Footsteps Undergrowth 01 | aglinder | 2.6–6.0 giây |
 | chat.ogg | https://freesound.org/s/419928/ | Chopping wood.wav | 14FPanskaSilovsky_Petr | 0.9–1.8 giây (cắt từ tập Nắm cơm sau lễ bỏ mả) |
+| giat.ogg | https://freesound.org/s/430977/ | Big impact.wav | AudioPapkin | 0–2,6 giây, lọc bớt chói |
+| cuoi_go.ogg | https://freesound.org/s/405613/ | Male Dark/Evil Chuckle | cacti225 | 0,1–3,4 giây, làm trầm |
+| tho_so.ogg | https://freesound.org/s/434548/ | Scared Breathing 2.flac | TheCurlyOne | 0,3–3,3 giây |
+| nut_co.ogg | https://freesound.org/s/164472/ | Crack of branch 3.wav | Adam_N | cả đoạn, làm trầm |
+| rit_go.ogg | https://freesound.org/s/394673/ | Scary old rusty gate squeaking | ihitokage | 4,7–7,7 giây, làm trầm |
 
 Dế, gió, lửa: bản sẵn của skill. tim.ogg: tự tổng hợp. Nhạc nền: tự tổng hợp.

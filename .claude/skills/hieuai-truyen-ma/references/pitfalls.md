@@ -9,3 +9,6 @@
 - **Chỉnh nhạc một đoạn**: `NHAC_DB` trong `doan.py`, rồi chỉ cần `am` + `ghep` (không phải dựng lại hình).
 - **Gửi file trong app** có giới hạn (gặp 500 MB rồi 400 MB): dùng `tm.py gui`.
 - **Phiên mới, máy mới**: video và nền không có trong git, giọng thì có. `dung-het` tự vẽ lại nền.
+
+## Thêm câu vào kịch bản đã có giọng
+`giong_vieneu.py` đọc lại **mọi câu** của vai, mỗi lần đọc một khác, nên câu đang ổn có thể hỏng. Trước khi sửa lời chạy `scripts/giu_giong.py <đoạn…>` (đặt `VIENEU_CHON`), sửa lời xong mới đọc.

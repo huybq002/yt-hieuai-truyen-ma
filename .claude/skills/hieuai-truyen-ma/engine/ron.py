@@ -80,7 +80,7 @@ def ban_tay(x,y,goc,s=1.0,mau='url(#r_da)'):
     t+=p('M-18,-6 L18,-6 L20,20 Q0,30 -20,20Z',mau,6)
     return f'<g transform="translate({x},{y}) rotate({goc-90}) scale({s})">{t}</g>'
 
-def ma_doi(x,y,s=1.0,tay='buong',seed=5,mieng=1.0,sang=1.0,flip=False,vien=True,cui=0.0,ngoi=False):
+def ma_doi(x,y,s=1.0,tay='buong',seed=5,mieng=1.0,sang=1.0,flip=False,vien=True,cui=0.0,ngoi=False,dau_=None):
     """ma đói đứng, chân ở (x,y), cao chừng 640 lúc s=1. tay: buong | voi (vươn ra phía trước) | vai (đặt lên vai người); cui 1 = cúi gằm, mặt chìm trong tóc (lần đầu cho thấy ma thì dùng)"""
     R=random.Random(seed+1)
     t=''
@@ -113,7 +113,7 @@ def ma_doi(x,y,s=1.0,tay='buong',seed=5,mieng=1.0,sang=1.0,flip=False,vien=True,
         r=random.Random(seed+9)
         che=f'<g opacity="{min(1,cui):.2f}">'+_mo('M-86,-70 Q0,-112 86,-70 Q96,40 46,116 Q0,150 -46,116 Q-96,40 -86,-70Z','#06080A',.92,9)
         che+=''.join(_net(f'M{x:.0f},{-104+r.uniform(-14,14):.0f} q{r.uniform(-18,18):.0f},{r.uniform(70,120):.0f} {r.uniform(-20,20):.0f},{r.uniform(130,240):.0f}','#0C0E10',r.uniform(3,9)) for x in range(-74,80,9))+'</g>'
-    t+=f'<g transform="translate({-4-6*cui:.0f},{-548+52*cui:.0f}) rotate({-13-9*cui:.1f})">{dau_ma(seed,mieng,sang)}{che}</g>'
+    t+=f'<g transform="translate({-4-6*cui:.0f},{-548+52*cui:.0f}) rotate({-13-9*cui:.1f})">{dau_ or dau_ma(seed,mieng,sang)}{che}</g>'
     if ngoi: t=t[:chan_]+f'<g transform="translate(0,160)">{t[chan_:]}</g>'
     t=f'<g filter="url(#r_ban)">{t}</g>'
     if vien: t=f'<g filter="url(#r_vien)">{t}</g>'

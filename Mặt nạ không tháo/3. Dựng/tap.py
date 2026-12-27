@@ -94,13 +94,15 @@ them_nv('me_dem',goc='ma',ten='Mẹ',toc='#77706C',da='#DDB896',ao='#1C1F38',ao2
 them_nv('bamay_tre',goc='me_tre',ten='Mẹ Phùng',toc_kieu='mo_qua',khan_mau='#4A2A3A',dao=0,da='#E2B490')
 
 # vết đứt lông mày phải vẽ SAU nét mặt, kẻo bị nét lông mày che mất
-import ron as _ron
+import ron as _ron,ma_so as _ma_so
 _net_ron_goc=_ron.net_ron
 def _net_ron(n,*a,**k):
     g=_net_ron_goc(n,*a,**k)
     if n in('phung_tre','thay_that'):
         da=_nv.C[n]['da']
         g+=f'<path d="M30,-56 l24,40" stroke="{da}" stroke-width="12" fill="none"/><path d="M34,-49 l15,26" stroke="#8A3A2A" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    if n in('nguoigo_cuoi','nguoigo_ran'):   # người gỗ lộ mặt thật: hốc mắt đen, miệng rạn tới mang tai
+        g+=_ma_so.cuoi_ran(0,0,1,.5 if n=='nguoigo_cuoi' else 1.0)
     return g
 _ron.net_ron=_net_ron
 
@@ -108,3 +110,5 @@ _ron.net_ron=_net_ron
 def _mat_nguoi_tren(da): return f'<path d="{_ron.MAT_MAT}" fill="{da}"/>'
 them_nv('nguoi_go_mat',goc='nguoigo',ten='Cái mặt',toc_kieu='dan_ong',net_them=_mat_nguoi_tren('#EBC09A')+_RUOI_PHU,may_mau='#2A1A10')
 them_nv('nguoi_go_lin_mat',goc='nguoigo',ten='Lìn',toc_kieu='thanh',net_them=_mat_nguoi_tren('#EDC39E')+_RUOI_THAY,may_mau='#1E1614')
+them_nv('nguoigo_cuoi',goc='nguoi_go_mat')
+them_nv('nguoigo_ran',goc='nguoi_go_mat')

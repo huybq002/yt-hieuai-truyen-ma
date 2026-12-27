@@ -19,6 +19,10 @@ Các xưởng góc máy cũ (`MaHien`, `MaCan`, `dat_nguoi`, `Can`) và bảng n
 - Góc đêm dễ bị tự soi báo quá tối: thêm vệt trăng (`r_mo30`, `screen`) và quầng nhạt sau đầu ma.
 - Giọng đọc sai dấu: khai `DOC={chữ: cách viết}` trong `tap.py`. Tạo giọng xong, xoá `giong/*.chu.json` rồi `tm.py chep` để có giờ chữ thật.
 
+## Tay (người dùng bắt lỗi 27/12/2026)
+Cánh tay, khuỷu, bàn tay vẽ **liền một khối mềm**: không nét ngang cắt qua khuỷu, cổ tay, đốt ngón; không dải màu vắt ngang tay. Dùng `ron.tay_mem` / `ron.union_`. Đạo cụ cầm tay không được vẽ thêm ống áo riêng đè lên người (thành ba tay). Sau khi dựng phải phóng to cảnh có tay để xem.
+Ma, hồn không mặt dùng `ma_so.khong_mat` (gầy, tay dài, đầu trơn rạn), đừng vẽ bóng tròn trơn: trông như con ky bowling.
+
 ## Luật vẽ (kiểu cũ, chỉ để sửa các tập đã làm)
 - Hình phẳng một lớp màu, **viền gần đen K `#17100F`**. Người: viền 8; nhà cửa, đồ vật: 4–6; càng xa càng mảnh (`manh(svg,.62–.8)`).
 - Đầu to gần nửa người, má phính, mắt chấm, mũi một nét, thân hình chuông, tay ngắn. Nhận ra nhau bằng **tóc + màu áo**: hai người cùng khung không được trùng màu.
