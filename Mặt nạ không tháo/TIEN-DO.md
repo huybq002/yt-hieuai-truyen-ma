@@ -11,4 +11,4 @@
 - [x] 27/12: tay mềm, thêm cảnh hù → người dùng duyệt đoạn thử 27/12
 - [x] Dựng 1080p cả tập (27 phút), bộ đăng YouTube, ảnh bìa A/B (27/12), đã gửi
 - [x] 27/12: làm lại mở đầu có móc, người dùng duyệt đoạn thử, ghép lại cả tập
-- [ ] Người dùng xem cả tập, góp ý
+- [x] Người dùng xem cả tập, chốt 27/12
