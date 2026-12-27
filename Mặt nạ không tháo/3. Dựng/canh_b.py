@@ -346,7 +346,7 @@ def d16():
      ('Mẹ nhặt đũa',CANH('nha_dao',lambda t,a,b:P('me_dem',900,1000,1.65,dang='quy',bieu='buon',nghieng=22*em((t-a)/.5),tp=(-20,-10),liec=6),sau=lambda t,a,b:mau('lua',ln('M1060,985 L1300,960 M1070,1010 L1310,990',c='#B8894E',w=12)),c0=c_(1.3,1000,760),c1=c_(1.45,1040,780))),
      ('cất luôn lên',VE('nha_dao_mo',gac,loc='lua',c0=c_(1.0),c1=c_(1.14,960,380))),
      ('Tôi nhặt cục',VE('toi',viet(lambda u:min(.99,.05+u*.42)),loc='lua',c0=c_(1.0),c1=c_(1.08,960,560))),
-     ('Tay cứng',VE('toi',viet(lambda u:min(.99,.72+u*.14)),loc='lua',c0=c_(1.7,1250,640),c1=c_(1.9,1350,640),rung=.3)),
+     ('Tay cứng',VE('toi',viet(lambda u:min(.99,.72+u*.14)),loc='lua',c0=c_(1.15,1000,640),c1=c_(1.28,1060,640),rung=.3)),
      ('Nó viết đấy',VE('vach',lambda t,u: H.mat_o(t,960,520,1.45,toc=.55,da=1.0,mo=min(1,1.7*am('MAT',t)),mat=.9,liec=-.8),loc='lua',c0=c_(1.05),c1=c_(1.2,960,560))),
      ('Nó muốn lừa',ngoai_chu(False)),
      ('Mẹ cầm chổi',CANH('nha_dao',lambda t,a,b:P('me_dem',760+260*em((t-a)/1.4),1000,1.65,bieu='buon',nghieng=14,tp=(-30,-20),tt=(-50,-30)),sau=lambda t,a,b:mau('lua',H.chu_than(1000,980,.5,xoa=em((t-a)/1.6))+H.choi(900+260*em((t-a)/1.4),900,.75,-30)),c0=c_(1.2,960,740),c1=c_(1.3,1050,760))),
@@ -370,11 +370,20 @@ def d17():
         if k>.45:
             g+=ln(f'M{960-60},{cy-ry*.5:.0f} l46,70 -30,60 58,80 -34,70 26,90',c='#0A0502',w=8+22*(k-.45))+''.join(p(f'M{960+a},{cy+b} l{26},{-70*k:.0f} {18},{74*k:.0f}Z','#C89864',4) for a,b in((-90,-40),(30,60),(-20,140)))
         return g+H.go_vang(t,960,cy,u%.9,2,.3)
-    def ngon(t,u,c=0.0):
+    def ngon(t,u,c=0.0):   # mẹ nằm ngủ sát vách; bàn tay gỗ thò qua khe, đặt lên tóc, rồi gõ ba cái
         v=em(u/1.2)
-        dau=el(960,900,330,270,'#6E6660',9)+''.join(ln(f'M960,{650} q{a*1.4},{40} {a*1.7},{330}',c='#B8B0A6' if a%80 else '#8A827A',w=10) for a in range(-200,210,26))
-        khe_=p('M-20,-20 H1940 V300 H-20Z','#20140C',10)+''.join(ln(f'M{a},-20 V300',c='#3A2814',w=26) for a in range(40,1940,92))
-        return khe_+dau+H.tay(960,150+330*v,1.35,180,da='#8A5A34',ao='#2A1C10',vien='#43260F',nam=c*em((u-.5)/1.2),go=1.0)
+        khe_=p('M-20,-20 H1940 V250 H-20Z','#2A1A0E',10)+''.join(ln(f'M{a},-20 V250',c='#47301A',w=22) for a in range(40,1940,92))+p('M620,-20 H780 L768,250 H634Z','#050302',9)
+        go=c*em((u-.5)/1.2)
+        return khe_+nguoi_nam(t,'me_dem',900,860,2.6,bieu='nham',dap=1)+H.tay(700,150+300*v-46*go*abs(math.sin((u-.5)*7)),1.45,168,da='#8A5A34',ao='#2A1C10',vien='#43260F',nam=.3*go,go=1.0)
+    def goi_(t,u):   # ngồi bó gối dưới trời rét: thân áo, hai đầu gối, bàn tay gỗ gõ lên gối phải ba cái
+        nang=1-abs(math.sin(u*math.pi*2.4)) if u<1.25 else 0
+        g=p('M-20,860 C500,800 1420,800 1940,860 V1100 H-20Z','#0E1220',0)
+        g+=p('M680,-30 H1240 C1290,160 1330,330 1350,470 C1130,540 790,540 570,470 C590,330 630,160 680,-30Z','#232842',12)+ln('M960,-30 L968,500',c='#10142A',w=8)+''.join(ln(f'M944,{y} h44',c='#7E2028',w=12) for y in(70,170,270,370))+p('M590,420 Q960,500 1332,420 L1346,478 Q960,560 574,478Z','#7E2028',9)
+        chan='M870,520 C740,470 540,480 450,580 C370,680 410,820 470,900 L430,990 C520,1030 640,1020 690,980 L700,900 C800,850 900,740 910,640 C912,580 900,540 870,520Z'
+        for k_ in(chan,):
+            g+=p(k_,'#242A46',12)+f'<g transform="translate(1920,0) scale(-1,1)">{p(k_,"#2A3152",12)}</g>'
+        g+=ln('M470,640 Q600,560 790,560 M520,760 Q640,720 760,640 M1450,640 Q1320,560 1130,560 M1400,760 Q1280,720 1160,640',c='#39406A',w=9,e='opacity=".7"')
+        return g+H.tay(1240,250-80*nang,1.3,162,da='#8A5A34',ao='#232842',vien='#7E2028',nam=.35,go=1.0)+H.go_vang(t,1150,610,u-.2,3,.42)+H.hoa_roi(t,30,5)
     CAU[17]=[
      ('Ra khỏi nhà',CANH('nha_dao',P('me_dem',720,1000,1.9,bieu='so',vai='ME',tp=(-80,-10),tt=(-50,-60),liec=10,run=2),P('phu',1390,1000,1.6,bieu='buon',liec=-10),sau=choi_tay,c0=c_(1.05,960,640),c1=c_(1.15,900,620))),
      ('Nhà tôi không',CANH('nha_dao',P('phu',960,1060,2.1,dang='quy',bieu='khoc',tt=(-18,-40),tp=(18,40),liec=-4),c0=c_(1.0,960,620),c1=c_(1.2,960,640))),
@@ -387,10 +396,10 @@ def d17():
      ('Nó cười không',VE('vach',cuoi_,loc='lua',c0=c_(1.0),c1=c_(1.08,960,560))),
      ('đến tận mang',VE('vach',lambda t,u: cuoi_(t,u+2),loc='lua',c0=c_(1.6,960,660),c1=c_(1.9,960,670))),
      ('Nửa đêm',VE('vach',phong,loc='dem',c0=c_(1.0),c1=c_(1.14,960,660))),
-     ('Năm ngón tay',VE('toi',ngon,loc='dem',c0=c_(1.0),c1=c_(1.1,960,600))),
-     ('Nó đang mọc',VE('toi',lambda t,u: ngon(t,u+1.4,c=.55),loc='dem',c0=c_(1.6,960,640),c1=c_(1.9,960,660))),
+     ('Năm ngón tay',VE('nha_dao_mo',ngon,loc='dem',c0=c_(1.0),c1=c_(1.12,760,600))),
+     ('Nó đang mọc',VE('nha_dao_mo',lambda t,u: ngon(t,u+1.4,c=.55),loc='dem',c0=c_(1.6,720,620),c1=c_(1.9,710,640))),
      ('Đêm ấy rét',CANH('san_dem',P('phu',1560,1010,1.4,dang='quy',bieu='buon',tt=(-20,-44),tp=(20,44),nghieng=10),sau=lambda t,a,b:H.hoa_roi(t,40,3,1250,1900),c0=c_(1.6,1470,760),c1=c_(1.8,1480,770))),
      ('không biết mình',CM('phu','buon',bg='san_dem',loc='dem',sau=lambda t,a,b:H.hoa_roi(t,30,7),c0=(1.0,960,540),c1=(1.14,960,540))),
-     ('tôi gõ ngón tay',VE('toi',lambda t,u: p('M300,1100 C380,760 620,640 900,660 C1200,690 1420,840 1560,1100Z','#232842',12)+H.tay(900,520+90*(1-(abs(math.sin(u*math.pi*2.4)) if u<1.25 else 0)),1.25,168,da='#8A5A34',ao='#232842',vien='#7E2028',nam=.5,go=1.0)+H.go_vang(t,900,700,u-.2,3,.42)+H.hoa_roi(t,30,5),loc='dem',c0=c_(1.0),c1=c_(1.14,930,640))),
+     ('tôi gõ ngón tay',VE('toi',goi_,loc='dem',c0=c_(1.0),c1=c_(1.14,1100,620))),
     ]
 for f in(d8,d9,d10,d11,d12,d13,d14,d15,d16,d17): f()

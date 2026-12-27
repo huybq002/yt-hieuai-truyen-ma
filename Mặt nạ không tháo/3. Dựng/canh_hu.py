@@ -127,20 +127,34 @@ CHEN[16]=[('Mai mẹ đồ',[
 ])]
 
 # ================= ĐOẠN 22 · ngón tay gỗ đo mặt mẹ =================
-def _ngon_go(t,x,y,i):
-    """một ngón gỗ dài bốn đốt thò từ trên xuống, đầu ngón tại (x,y)"""
-    bx=x-150+i*60; d=f'M{bx},-60 Q{bx-90},{y*.45:.0f} {x-30},{y-170} Q{x+6},{y-90} {x},{y}'
-    s=f'<path d="{d}" fill="none" stroke="{K}" stroke-width="42" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#9A6232" stroke-width="28" stroke-linecap="round"/><path d="{d}" fill="none" stroke="#B88A5A" stroke-width="6" stroke-linecap="round" opacity=".6"/>'
-    return s+el(x-30,y-170,22,18,'#6A4226',6)+el(x-2,y-72,19,16,'#6A4226',6)+p(f'M{x-13},{y-6} Q{x},{y+34} {x+13},{y-6}Z','#3A2414',5)
+def _tay_go(t,tips):
+    """một bàn tay gỗ liền khối thò từ trên xuống: cổ tay, lòng tay, ngón dài nhiều đốt, đầu ngón tại tips"""
+    n=len(tips); px=sum(x for x,_ in tips)/n-20; py=min(y for _,y in tips)-300
+    khoi=[f'M{px-62},-320 L{px+58},-320 C{px+46},{py-180} {px+52},{py-90} {px+108},{py-6} C{px+128},{py+40} {px+112},{py+70} {px+70},{py+74} L{px-86},{py+74} C{px-130},{py+66} {px-138},{py+26} {px-112},{py-10} C{px-56},{py-90} {px-52},{py-180} {px-62},-320Z']
+    van=''; mong=''
+    for i,(x,y) in enumerate(tips):
+        kx,ky=px+(i-(n-1)/2)*62,py+48; o=i-(n-1)/2
+        j=(kx+(x-kx)*.42+o*26,ky+(y-ky)*.4); m=(kx+(x-kx)*.75+o*15,ky+(y-ky)*.74); ds=[(kx,ky,31),(j[0],j[1],20),(m[0],m[1],15),(x,y,6)]
+        for (ax,ay,aw),(bx,by,bw) in zip(ds,ds[1:]):
+            d=math.hypot(bx-ax,by-ay) or 1; nx,ny=-(by-ay)/d,(bx-ax)/d; gx,gy=(ax+bx)/2,(ay+by)/2; gw=min(aw,bw)*.9
+            khoi.append(f'M{ax+nx*aw:.0f},{ay+ny*aw:.0f} Q{gx+nx*gw:.0f},{gy+ny*gw:.0f} {bx+nx*bw:.0f},{by+ny*bw:.0f} Q{bx+(bx-ax)/d*bw*1.3:.0f},{by+(by-ay)/d*bw*1.3:.0f} {bx-nx*bw:.0f},{by-ny*bw:.0f} Q{gx-nx*gw:.0f},{gy-ny*gw:.0f} {ax-nx*aw:.0f},{ay-ny*aw:.0f}Z')
+        for (ax,ay,aw) in ds[1:3]:
+            r=aw*1.12; khoi.append(f'M{ax-r:.0f},{ay:.0f} a{r:.0f},{r:.0f} 0 1,0 {2*r:.0f},0 a{r:.0f},{r:.0f} 0 1,0 {-2*r:.0f},0Z')
+            van+=ln(f'M{ax-aw*.7:.0f},{ay-4:.0f} q{aw*.7:.0f},9 {aw*1.4:.0f},0 M{ax-aw*.5:.0f},{ay+7:.0f} q{aw*.5:.0f},6 {aw:.0f},0',c='#43260F',w=3.5,e='opacity=".8"')
+        van+=ln(f'M{kx:.0f},{ky-40:.0f} Q{j[0]-6:.0f},{j[1]-20:.0f} {j[0]:.0f},{j[1]+24:.0f} Q{m[0]-4:.0f},{m[1]-10:.0f} {x:.0f},{y-18:.0f}',c='#43260F',w=3,e='opacity=".6"')
+        van+=ln(f'M{kx+9:.0f},{ky-6:.0f} L{j[0]+7:.0f},{j[1]-30:.0f}',c='#C8986A',w=5,e='opacity=".45"')
+        mong+=p(f'M{x-8:.0f},{y-12:.0f} Q{x+o*3:.0f},{y+30:.0f} {x+8:.0f},{y-12:.0f} Q{x:.0f},{y-22:.0f} {x-8:.0f},{y-12:.0f}Z','#2A1608',4)
+    van+=ln(f'M{px-20},-300 C{px-34},{py-200} {px+6},{py-120} {px-30},{py+20} M{px+26},-300 C{px+8},{py-190} {px+40},{py-60} {px+20},{py+40}',c='#43260F',w=4,e='opacity=".7"')
+    return H.union_(khoi,'#8A5A34',11)+van+mong
 def _me_ngu(t,u,ve_tay):
     return nguoi_nam(t,'me_dem',860,720,2.6,bieu='nham',dap=1)+ve_tay(t,u)
 def _do_toan(t,u):
-    return ''.join(_ngon_go(t,800+i*120+8*math.sin(t*2+i),300+385*em((u-.2*i)/1.6),i) for i in range(4))
+    return _tay_go(t,[(795+i*122+8*math.sin(t*2+i),300+385*em((u-.2*i)/1.6)-(24 if i in(0,3) else 0)) for i in range(4)])
 def _do_tung(t,u):
     moc=((835,690),(885,772),(905,848))
     i=min(2,int(u/1.05)); v=em((u-1.05*i)/.4); a=moc[max(0,i-1)]; b=moc[i]
     x=a[0]+(b[0]-a[0])*v; y=a[1]+(b[1]-a[1])*v
-    return _ngon_go(t,x,y,0)+_ngon_go(t,x+150,y-20+6*math.sin(t*9),2)
+    return _tay_go(t,[(x,y),(x+62,y-104),(x+118,y-98),(x+168,y-24+6*math.sin(t*9))])
 CHEN[22]=[('Cái then ấy',[
  ('Vào tới nơi',VE('nha_dao_mo',lambda t,u:_me_ngu(t,u,_do_toan),loc='am',c0=c_(1.0),c1=c_(1.14,900,600))),
  ('đang đo trên',S.giat(VE('nha_dao_mo',lambda t,u:_me_ngu(t,u,lambda t_,u_:_do_toan(t_,u_+4)),loc='am',c0=c_(1.45,900,560),c1=c_(1.65,900,600)),tre=.05,k=.08)),

@@ -469,3 +469,17 @@ def mat_mon(x,y,s=1.0):
     g+=el(0,20,26,50,'#C89A6E',0,'opacity=".7" filter="url(#r_mo9)"')+ln('M-44,116 Q0,126 44,116',c='#8A5E3A',w=7,e='opacity=".55"')
     g+=ln('M26,-92 Q46,-108 62,-100 M86,-92 Q104,-90 116,-80',c='#5A3418',w=13)+ln('M70,-122 l12,54',c='#E8C8A0',w=8)+ln('M75,-122 l12,54',c='#3A2210',w=4)
     return G(x,y,s,g)
+
+def mat_tran(x,y,rx,ry,da='#DDAE88'):
+    """mặt trơn: da liền kín, còn gờ hốc mắt, sống mũi, vết miệng dính lại bên dưới (không làm mờ, tránh giống che mặt)"""
+    k=da[1:]; d=f'M{x},{y-ry} C{x+rx*1.2:.0f},{y-ry} {x+rx*1.28:.0f},{y+ry*.9:.0f} {x},{y+ry} C{x-rx*1.28:.0f},{y+ry*.9:.0f} {x-rx*1.2:.0f},{y-ry} {x},{y-ry}Z'
+    g=f'<radialGradient id="g_tr{k}" cx="40%" cy="32%" r="72%"><stop offset="0" stop-color="#FFF0DC" stop-opacity=".45"/><stop offset=".45" stop-color="#FFF0DC" stop-opacity="0"/><stop offset="1" stop-color="#1A0A06" stop-opacity=".62"/></radialGradient>'
+    g+=p(d,da,max(4,rx*.045))+f'<path d="{d}" fill="url(#g_tr{k})"/>'
+    for s in(-1,1):
+        g+=el(x+s*rx*.38,y-ry*.08,rx*.25,ry*.14,'#3A140C',0,'opacity=".34" filter="url(#r_mo9)"')
+        g+=ln(f'M{x+s*rx*.62:.0f},{y-ry*.2:.0f} Q{x+s*rx*.38:.0f},{y-ry*.34:.0f} {x+s*rx*.14:.0f},{y-ry*.2:.0f}',c='#4A2012',w=max(3,rx*.04),e='opacity=".45"')
+        g+=ln(f'M{x+s*rx*.56:.0f},{y-ry*.05:.0f} Q{x+s*rx*.38:.0f},{y+ry*.02:.0f} {x+s*rx*.2:.0f},{y-ry*.05:.0f}',c='#4A2012',w=max(2,rx*.022),e='opacity=".35"')
+    g+=ln(f'M{x-rx*.02:.0f},{y-ry*.1:.0f} Q{x-rx*.08:.0f},{y+ry*.2:.0f} {x-rx*.1:.0f},{y+ry*.24:.0f} q{rx*.1:.0f},{ry*.07:.0f} {rx*.2:.0f},0',c='#4A2012',w=max(3,rx*.035),e='opacity=".4"')
+    g+=ln(f'M{x-rx*.3:.0f},{y+ry*.5:.0f} Q{x:.0f},{y+ry*.46:.0f} {x+rx*.3:.0f},{y+ry*.5:.0f}',c='#4A2012',w=max(3,rx*.035),e='opacity=".5"')
+    g+=''.join(ln(f'M{x+rx*a:.0f},{y+ry*.44:.0f} l{rx*.01:.0f},{ry*.11:.0f}',c='#4A2012',w=max(2,rx*.02),e='opacity=".45"') for a in(-.18,-.05,.09,.2))
+    return g

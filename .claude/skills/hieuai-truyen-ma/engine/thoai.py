@@ -79,7 +79,7 @@ for k,x in kh.items():
     elif k=='ap': S_+=hp(x,120)*.85+vang(x,1.6,.03)*.34+np.stack([np.roll(x,int(.021*SR)),np.roll(x,int(.034*SR))])*.22
     else: sys.exit('kg không có: '+k)
 # CHỐNG RÈ: ghìm đỉnh giọng từ từ (±20 ms) ở đây, để bước chỉnh âm lượng cuối không phải ép đỉnh (ép gấp = tiếng rè)
-TRAN=10**(-20/20)*3.4; w=int(.02*SR)
+TRAN=10**((-20+lay('TRAN_DB',0))/20)*3.4; w=int(.02*SR)
 g_=np.minimum(1,TRAN/(np.abs(S_).max(0)+1e-9)); g_=uniform_filter1d(minimum_filter1d(g_,w),w); S_=S_*g_
 np.save(RA+'/thoai.npy',S_.astype(np.float32))
 for i,s in enumerate(subs): nx=subs[i+1]['bd'] if i+1<len(subs) else TONG; s['hien']=round(s['bd']-.04,3); s['an']=round(min(max(s['kt']+.45,s['hien']+1.1),nx-.04),3)

@@ -22,7 +22,7 @@ def bong_tron(t,x=960,y=640,s=1.0):   # bóng không mặt in trên vách
     return f'<g transform="translate({x+8*math.sin(t)},{y}) scale({s})" opacity=".85" filter="url(#r_mo9)">{el(0,-150,170,200,"#060302",0)}{p("M-380,500 C-360,60 -180,20 0,20 C180,20 360,60 380,500Z","#060302",0)}</g>'
 def dau_y(y,s,quy=False): return y-(258 if quy else 310)*s      # tâm đầu người đứng/quỳ
 def mat_bet(x,y,rx=205,ry=200,mau_='#DDAE88'):   # mặt trơn, không mắt mũi
-    return el(x,y,rx,ry,mau_,0,'filter="url(#r_mo9)"')+el(x,y,rx*.82,ry*.82,mau_,0)+el(x-60,y-60,90,70,'#F4D0B0',0,'opacity=".35" filter="url(#r_mo30)"')+el(x+90,y+40,80,120,'#7A4A34',0,'opacity=".3" filter="url(#r_mo30)"')
+    return H.mat_tran(x,y,rx,ry,mau_)
 def dam_dong(bg='san_le',quay=False,them=None,**kw):
     ds=[P(n,x,y,s,bieu='sung' if quay else 'so',liec=(9 if x<960 else -9) if quay else 0) for n,x,y,s in (('nam1',200,1010,1.35),('nu1',470,970,1.25),('tre1',690,1030,1.0),('lang',930,960,1.3),('nu2',1180,975,1.25),('tre2',1420,1030,1.0),('nam2',1700,1010,1.35))]
     if them: ds=ds+them
