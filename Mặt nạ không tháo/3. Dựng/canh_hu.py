@@ -16,7 +16,7 @@ def ke_van(x0,x1):
     """nhìn qua khe ván: hai mảng ván đen hai bên, khe ở giữa"""
     s=''
     for a,b in((-20,x0),(x1,1940)):
-        s+=p(f'M{a},-20 H{b} L{b-14},300 L{b+8},640 L{b-6},1100 H{a}Z','#120A06',8)
+        s+=p(f'M{a},-20 H{b} L{b-14},300 L{b+8},640 L{b-6},1100 H{a}Z','#24150C',8)
         s+=''.join(ln(f'M{a+(b-a)*k:.0f},-20 q{30 if k<.5 else -30},560 6,1120',c='#2A180C',w=9) for k in(.2,.45,.7,.9))
     return s
 def nhin_khe(x0,x1,xa=1.0,nghieng_=(0,0)):
@@ -31,10 +31,10 @@ def nhin_khe(x0,x1,xa=1.0,nghieng_=(0,0)):
 bo(2,'Đấy là điều','Hồi ấy tôi')
 _be=lambda bieu,dap=1.0,x=820: CANH('nha_dao',sau=lambda t,a,b:mau('dem',nguoi_nam(t,'phu_be',x,800,1.5,bieu=bieu,dap=dap)+den_(.34)),c0=c_(1.15,900,760),c1=c_(1.34,880,780))
 _go_vach=CANH('sau_dem',sau=lambda t,a,b:S.khong_mat(t,1210+4*math.sin(t*2),1190,1.3,'voi',seed=3,go=False),c0=c_(1.0,960,540),c1=c_(1.22,1080,460))
-def _bit_mieng():
-    goc_=CANH('nha_dao',P('me_tre',760,1010,1.75,dang='quy',bieu='so',liec=11,tp=(-96,-10),nghieng=10),P('phu_be',1080,1010,1.5,dang='quy',bieu='so',liec=11),
-        sau=lambda t,a,b:mau('dem',H.tay(1052,dau_y(1010,1.5,True)+88,.62,-96,da='#E2B490',ao='#1C1F38',nam=.5)+den_(.2)),c0=c_(1.3,940,660),c1=c_(1.45,950,650))
-    return S.tat_den(goc_,khoang=((1.5,3.0),))
+def _bit_mieng():   # tay mẹ mọc từ vai mẹ, vươn sang bịt miệng con
+    goc_=CANH('nha_dao',P('phu_be',1045,1010,1.5,dang='quy',bieu='so',liec=-11),P('me_tre',800,1010,1.75,dang='quy',bieu='so',liec=11,nghieng=10,voi_phai=(1064,736)),
+        sau=lambda t,a,b:mau('dem',den_(.14)),c0=c_(1.45,930,700),c1=c_(1.65,950,690))
+    return S.tat_den(goc_,khoang=((2.2,2.0),))
 def _sang_ra(t,u):
     return p('M-20,-20 H1940 V1100 H-20Z','#7A5A38',0)+''.join(ln(f'M-20,{y} H1940',c='#3A2414',w=10) for y in range(90,1100,170))+S.loi_dau_tay(u,[(330,720,1.5,-12),(620,600,1.45,10),(930,660,1.6,-6),(1240,520,1.5,14),(1560,560,1.65,-8)],moi=.42,tre=.15,chay=True)
 CHEN[2]=[('đêm đêm xin',[

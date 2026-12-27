@@ -216,7 +216,7 @@ def d13():
      ('Nửa đêm',VE('vach',lambda t,u: toc_moc(t,u,0,.55),loc='lanh',c0=c_(1.0),c1=c_(1.08,960,560))),
      ('Từng sợi đen',VE('vach',lambda t,u: toc_moc(t,u,.55,1.0),loc='lanh',c0=c_(1.6,900,760),c1=c_(1.8,900,820))),
      ('Tôi đưa tay lên',CM('phu_sach','so',bg='nha_thay_mo',sau=lambda t,a,b:mau('dem',H.tay(1300-80*em((t-a)/.9),640-240*em((t-a)/.9),1.0,-42,nam=.45)),c0=(1.0,960,540),c1=(1.1,980,500))),
-     ('Một nắm tóc',VE('toi',nam_toc,loc='dem',c0=c_(1.0),c1=c_(1.16,960,520))),
+     ('Một nắm tóc',VE('toi',lambda t,u: quang_(t,520,860,760,560,.55)+nam_toc(t,u),loc='dem',c0=c_(1.0),c1=c_(1.16,960,520))),
      ('Tôi thức canh',thuc(lambda u:u>1.5)),
      ('bụng thì đói',VE('nen_chieu',lambda t,u: H.bat_com(t,960,640,2.2,com=0,dua_=True),loc='dem',c0=c_(1.0),c1=c_(1.15,960,620))),
      ('nhưng không dám',CM('phu_sach','so',bg='nha_thay_mo',loc='dem',run=3,c0=(1.5,960,500),c1=(1.65,960,500))),
