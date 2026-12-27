@@ -100,7 +100,8 @@ def _canh_goi(t,u):
     return _san()+el(1330,760,520,230,'#8A7A62',9)+el(1330,740,430,170,'#A89878',5)+S.loi_dau_tay(9,_BUOC[3:6])+S.dau_tay(720,780,2.1,112,.9*em((u-.5)/.15))
 def _sat_tai(t,u,gan):
     k=em(u/1.6)*gan
-    return f'<g transform="translate({1720-560*k:.0f},{640-40*k:.0f}) rotate({-30*k:.1f}) scale(2.15)">{S.dau_tron(t,7,go=True)}</g>'
+    than=S.khong_mat(t,0,0,1.0,seed=7,go=True)   # cả cổ, vai, thân chồm vào từ mép phải
+    return f'<g transform="translate({1720-560*k:.0f},{640-40*k:.0f}) rotate({-34*k:.1f}) scale(2.15) translate(4,548)">{than}</g>'
 CHEN[13]=[('nhưng không dám',[
  ('Có tiếng nước',VE('nha_dao_mo',_giot_san,loc='am',c0=c_(1.0),c1=c_(1.12,700,500))),
  ('Từng dấu tay',VE('nha_dao_mo',_bo_toi,loc='am',c0=c_(1.2,520,380),c1=c_(1.2,1100,620))),
@@ -153,8 +154,13 @@ def _nguoi_quay():
     def than(t,a,b):
         u=t-a; k=_quay_dau(t,u); y=1400
         mat='nguoigo_ran' if .45<k else 'nguoigo'
-        sx=abs(math.cos(math.pi*k))*.9+.1
-        dau=f'<g transform="translate(960,330) rotate({180*(k if k>.5 else 0)-(0 if k<=.5 else 180):.0f}) scale({2.3*sx:.3f},2.4)">{ron.mat_nguoi(mat,bieu="nham" if k<.5 else "thuong",chop=0,liec=0)}</g>'
+        mat_=ron.mat_nguoi(mat,bieu="nham" if k<.5 else "thuong",chop=0,liec=0)
+        if k>0:   # mặt trượt khỏi khối đầu, để lộ gáy tóc: nhìn ra đầu đang xoay, không bị dẹt
+            gay='M-86,-6 C-100,-78 -52,-108 0,-108 C52,-108 100,-78 86,-6 C92,52 62,88 0,90 C-62,88 -92,52 -86,-6Z'
+            mat_=(f'<clipPath id="cl_quay"><path d="{gay}"/></clipPath>'+el(-84,4,14,21,'#8A5A34',6)+el(84,4,14,21,'#8A5A34',6)+p(gay,'#0E0B0B',8)
+                +ln('M0,-102 Q-10,-30 4,36 M-42,-88 Q-64,-30 -54,40 M44,-86 Q66,-28 56,44',c='#3A2A28',w=5)
+                +f'<g clip-path="url(#cl_quay)"><g transform="translate({-210*k:.0f},0)">{mat_}</g></g>'+p(gay,'none',8))
+        dau=f'<g transform="translate(960,330) rotate({8*k:.1f}) scale(2.3,2.4)">{mat_}</g>'
         return vai_ao('nguoigo',960,440,2.6)+f'<g filter="url(#f_lua)">{dau}</g>'
     return goc('le_mo',than,(1.0,960,540),(1.2,960,460))
 _CU[28]=[(c,(CM('nguoigo_cuoi','nham',bg='le_mo',liec=-9,c0=(1.0,960,540),c1=(1.4,960,520)) if c=='mang mặt tôi' else f)) for c,f in _CU[28]]
