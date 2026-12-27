@@ -820,7 +820,7 @@
 [CẢNH 302 | 23:47] Nó vội khoắng tay cho nước đục, lấy khăn che kín mặt rồi mới quay ra.
 [SFX] nước khoắng
 [KỂ] Nó nhìn xuống chậu rất lâu. Rồi nó khoắng cho nước đục đi, lấy khăn che mặt.
-[CẢNH 302b] Nhìn xuống chậu sau lưng đứa trò: ba khuôn mặt.
+[CẢNH 302b] Nhìn xuống chậu sau lưng đứa trò: hai khuôn mặt.
 [KỂ] Tôi đợi nó đi khỏi, rồi cúi xuống chậu. Nước đục dần trong lại.
 [KỂ] Dưới nước có hai khuôn mặt cùng nhìn lên. Ngoài chậu thì chỉ có một mình tôi.
 [CẢNH 303 | 23:53] Màn tối; trong bếp lửa đã tàn, hai hốc đen hiện lên giữa đám tro.
