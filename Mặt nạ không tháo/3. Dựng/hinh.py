@@ -4,6 +4,8 @@ from dien import nhieu,kep
 from nhanvat import K,p,ln,el
 
 MAT_D='M0,-240 C124,-238 184,-152 178,-36 C172,62 128,196 0,246 C-128,196 -172,62 -178,-36 C-184,-152 -124,-238 0,-240Z'
+from ron import union_
+
 def _toc(t,sau,n=1.0):
     """tóc đen ướt mọc từ mép gỗ, bò xuống vách"""
     R=random.Random(5 if sau else 9); s=''
@@ -99,12 +101,20 @@ def thia_tay(t,x,y,s=1.0,r=0,com=True,khoi=True,da='#E6C4A8',thia=True):
     if thia: g+=p('M-64,-4 C-60,34 34,42 62,0 C30,-12 -40,-14 -64,-4Z','#C9C3B4',8)
     if com and thia:
         R=random.Random(2); g+=p('M-52,-6 C-44,-56 30,-62 52,-4 Q0,10 -52,-6Z','#E8E3CE',5)+''.join(hat(R.uniform(-34,36),R.uniform(-34,-4),.75,R.randint(-60,60)) for _ in range(16))
-    # tay: ống tay áo chàm viền đỏ, ngón cái đè lên cán
-    g+=p('M-300,74 C-420,120 -640,260 -900,470 L-780,640 C-560,400 -380,240 -240,168Z','#1C1F38',10)+p('M-312,68 C-286,104 -268,140 -244,176 L-206,154 C-226,120 -246,82 -272,48Z','#8E2430',8)
-    g+=p('M-276,66 C-236,40 -186,48 -158,66 C-138,80 -140,100 -162,104 C-150,122 -168,140 -192,132 C-190,152 -218,160 -232,148 C-254,164 -282,140 -288,116Z',da,8)+p('M-216,68 C-190,44 -150,48 -126,62 C-116,74 -130,86 -146,80 C-168,74 -190,82 -204,92Z',da,7)+ln('M-190,100 q18,6 30,2 M-200,126 q16,8 30,4',c='#8A5A48',w=5)
+    # tay: ống áo chàm liền một đường cong mềm, bàn tay một khối cầm cán thìa (không nét ngang)
+    g+=p('M-244,92 C-330,104 -520,204 -900,452 L-800,664 C-520,440 -340,300 -214,196 C-200,160 -214,108 -244,92Z','#1C1F38',10)
+    g+=union_(['M-256,98 C-238,58 -190,42 -148,54 C-118,62 -102,82 -108,100 C-116,122 -142,120 -154,126 C-150,150 -160,168 -186,178 C-214,188 -244,178 -258,156 C-268,138 -266,116 -256,98Z',
+               'M-176,58 C-150,34 -112,28 -88,40 C-72,50 -78,68 -96,68 C-118,66 -134,72 -152,84Z'],da,9)
+    g+=ln('M-152,88 C-136,94 -122,94 -110,90',c='#8A5A48',w=5)+ln('M-162,124 C-150,122 -140,118 -132,116',c='#8A5A48',w=4.5)+ln('M-172,152 C-164,152 -158,148 -154,144',c='#8A5A48',w=4)
     m=f'<g transform="translate({x:.0f},{y:.0f}) rotate({r}) scale({s})">{g}</g>'
     if khoi and com and thia: m+=khoi_com(t,x+6*s,y-60*s,s,.55)
     return m
+def thia_nho(t,tx,ty,x,y):
+    """thìa cơm cỡ nhỏ cho cảnh toàn: cán từ tay (tx,ty) tới lòng thìa (x,y)"""
+    g=ln(f'M{tx-10},{ty+6} L{x-14},{y+4}',c='#141012',w=14)+ln(f'M{tx-10},{ty+6} L{x-14},{y+4}',c='#C9C3B4',w=7)
+    g+=p(f'M{x-28},{y} C{x-26},{y+17} {x+16},{y+20} {x+27},{y-1} C{x+12},{y-6} {x-16},{y-7} {x-28},{y}Z','#C9C3B4',5)
+    g+=p(f'M{x-22},{y-1} C{x-20},{y-23} {x+14},{y-26} {x+23},{y-2} Q{x},{y+5} {x-22},{y-1}Z','#E8E3CE',3.5)
+    return g+khoi_com(t,x,y-24,.4,.45)
 def nhat(t,x,y,s=1.0,kep_com=False):
     """bàn tay mẹ từ trên bên phải xuống nhặt; đầu ngón ở (x,y)"""
     return f'<g transform="translate({x:.0f},{y:.0f}) scale({-s},{s}) rotate(68) translate(130,-92)">{thia_tay(t,0,0,1.0,thia=False)}</g>'+(cuc_com(x,y+8*s,s*.9,seed=4) if kep_com else '')
@@ -127,17 +137,25 @@ def mam(t):
 # ================= ĐỒ VẬT CẢ TẬP (vẽ quanh gốc 0,0 nếu không ghi khác) =================
 def G(x,y,s,m,r=0): return f'<g transform="translate({x:.1f},{y:.1f}) rotate({r:.2f}) scale({s})">{m}</g>'
 def tay(x,y,s=1.0,r=0,da='#E6C4A8',ao='#1C1F38',vien='#8E2430',nam=0.0,flip=False,go=0.0):
-    """bàn tay nhìn từ mu, cổ tay ở (0,0), ngón hướng lên, tay áo kéo ra ngoài khung; nam 0..1 co ngón; go: vân gỗ"""
+    """bàn tay nhìn từ mu, cổ tay ở (0,0), ngón hướng lên, tay áo kéo ra ngoài khung; nam 0..1 co ngón; go: vân gỗ.
+    Ống áo, cổ tay, lòng bàn tay, ngón: một khối mềm, không có đường ghép ngang"""
     l=1-.62*nam
     if go>=1: da='#8A5A34'
-    t=p('M-62,6 L-92,300 L-130,1600 L134,1600 L96,300 L62,6Z',ao,9)+p('M-72,26 Q0,48 72,26 L76,72 Q0,94 -76,72Z',vien,8)
-    for a,h,g_ in((-46,128,-7),(-14,150,-2),(18,146,3),(50,112,9)):
-        ng=p(f'M-16,20 L-14,{-h*l:.0f} Q0,{-h*l-24:.0f} 14,{-h*l:.0f} L16,20Z',da,7)+ln(f'M-9,{-h*l*.52:.0f} q9,5 18,0',c='#8A5A46',w=3)+el(0,-h*l-3,8,10,'#5A3A22' if go else '#F0D8C4',2)
-        if go: ng+=ln(f'M-5,10 C-9,{-h*l*.3:.0f} 6,{-h*l*.6:.0f} -2,{-h*l+8:.0f}',c='#43260F',w=3)
-        t+=G(a,-112,1,ng,g_)
-    t+=p('M-62,10 C-74,-40 -70,-100 -56,-126 Q0,-142 62,-122 C74,-86 72,-30 62,10Z',da,8)
-    if go: t+=''.join(f'<ellipse cx="4" cy="-58" rx="{r_}" ry="{r_*.8:.0f}" fill="none" stroke="#43260F" stroke-width="3" opacity="{go:.2f}"/>' for r_ in(40,28,16,6))+ln('M-44,-6 Q-20,-60 -40,-112 M40,-4 Q50,-60 34,-118',c='#43260F',w=3,e=f'opacity="{go:.2f}"')
-    t+=G(-60,-26,1,p('M-18,30 L-16,-72 Q0,-98 16,-72 L18,30Z',da,7),-44+40*nam)
+    t=p('M-56,-6 C-66,40 -88,160 -100,320 L-134,1600 L138,1600 L104,320 C92,160 68,40 56,-6 C24,-22 -24,-22 -56,-6Z',ao,9)
+    khoi=['M-52,14 C-66,-18 -70,-76 -60,-112 C-40,-140 40,-138 60,-110 C74,-76 68,-20 52,14 C24,30 -24,30 -52,14Z']
+    net=''; mong=''
+    for gx,a,h,g_,rd in((-42,-9,112,-7,15.5),(-14,-3,138,-2,16.5),(16,3,134,3,16),(45,10,100,9,14.5)):
+        hh=max(14,h*l); q=math.radians(g_); c,sn=math.cos(q),math.sin(q)
+        T=lambda u,v:f'{gx+u*c-v*sn:.1f},{-112+u*sn+v*c:.1f}'
+        khoi.append(f'M{T(-rd-1,26)} C{T(-rd,-hh*.45)} {T(-rd*.82,-hh*.8)} {T(-rd*.72,-hh)} C{T(-rd*.6,-hh-rd*1.25)} {T(rd*.6,-hh-rd*1.25)} {T(rd*.72,-hh)} C{T(rd*.82,-hh*.8)} {T(rd,-hh*.45)} {T(rd+1,26)}Z')
+        mong+=f'<ellipse cx="{gx+(hh+2)*sn:.1f}" cy="{-112-(hh+2)*c:.1f}" rx="6.5" ry="9" transform="rotate({g_} {gx+(hh+2)*sn:.1f} {-112-(hh+2)*c:.1f})" fill="{"#5A3A22" if go else "#F2DCC8"}" opacity=".8"/>'
+    qa=math.radians(-44+40*nam); ca,sa=math.cos(qa),math.sin(qa)
+    T=lambda u,v:f'{-52+u*ca-v*sa:.1f},{-34+u*sa+v*ca:.1f}'
+    khoi.append(f'M{T(-24,34)} C{T(-22,-20)} {T(-17,-50)} {T(-13,-68)} C{T(-9,-92)} {T(13,-92)} {T(15,-68)} C{T(19,-40)} {T(24,0)} {T(20,34)}Z')
+    t+=union_(khoi,da,9)+mong
+    for gx in(-28,1,31): t+=ln(f'M{gx},{-124-10*l:.0f} q{gx*.04:.0f},-{26*l:.0f} {gx*.1:.0f},-{52*l:.0f}',c=K,w=5)   # kẽ giữa các ngón, chạy dọc
+    t+=ln('M-30,-108 C-22,-80 -18,-52 -16,-24 M8,-110 C9,-84 10,-58 9,-34 M38,-104 C32,-80 26,-58 24,-40',c='#8A5A46',w=3,e='opacity=".35"')   # gân mu tay
+    if go: t+=ln('M-44,-6 C-24,-50 -44,-84 -32,-122 M6,6 C-6,-42 18,-80 2,-134 M40,-4 C52,-52 30,-80 40,-124 M-20,40 C-34,140 -26,240 -48,360 M30,60 C46,150 34,260 56,380',c='#43260F',w=3.5,e=f'opacity="{go:.2f}"')
     return G(x,y,s,f'<g transform="scale(-1,1)">{t}</g>' if flip else t,r)
 def cho(t,x,y,s=1.0,the='dung',sua=0.0,flip=False,vay=0.0,tai=0.0):
     """con Vện (chó vàng vện), chân ở (x,y), đầu quay phải. the: dung | ngoi | nam | rut (cụp đuôi)"""

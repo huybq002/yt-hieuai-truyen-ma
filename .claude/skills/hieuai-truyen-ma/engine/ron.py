@@ -240,15 +240,53 @@ def mat_nguoi(n,so=True,quang=True,mo_mieng=None,liec=0.0,bieu=None,lech=0.0,**f
     if quang: b+=''.join(_mo(f'M{x-22},{14} Q{x},{34} {x+22},{14} Q{x},{24} {x-22},{14}Z','#4A2F3C',.62,3) for x in(-39,39))
     b+=f'<clipPath id="r_cm"><path d="{MAT_MAT}"/></clipPath><g clip-path="url(#r_cm)"><rect x="-120" y="-120" width="240" height="220" fill="url(#r_bong)"/>'+_mo('M-110,-70 L110,-70 L110,-36 Q0,-58 -110,-36Z','#0A1020',.5,9)+'</g>'
     return d.replace('<g id="toc-truoc"',b+'<g id="toc-truoc"')
+# ---------- TAY MỀM ----------
+def tay_mem(S,E,W_,da,ao,dau_=19.0,co=13.0):
+    """một cánh tay liền khối: ống áo cong mềm vai → khuỷu → cổ tay rồi bàn tay, không có đường cắt ngang"""
+    (sx,sy),(ex,ey),(wx,wy)=S,E,W_
+    mx,my=(sx+wx)/2,(sy+wy)/2; cx,cy=ex+.6*(ex-mx),ey+.6*(ey-my)
+    N=18; L=[]; R=[]; huong=(0,1)
+    for i in range(N+1):
+        t=i/N
+        px=(1-t)**2*sx+2*(1-t)*t*cx+t*t*wx; py=(1-t)**2*sy+2*(1-t)*t*cy+t*t*wy
+        dx=2*(1-t)*(cx-sx)+2*t*(wx-cx); dy=2*(1-t)*(cy-sy)+2*t*(wy-cy); d=math.hypot(dx,dy) or 1
+        nx,ny=-dy/d,dx/d; w=dau_+(co-dau_)*t+3.2*max(0,t-.72)/.28   # cửa tay loe nhẹ
+        L.append((px+nx*w,py+ny*w)); R.append((px-nx*w,py-ny*w)); huong=(dx/d,dy/d)
+    hx,hy=huong; a=math.degrees(math.atan2(hy,hx))-90
+    ban=(f'<g transform="translate({wx:.1f},{wy:.1f}) rotate({a:.1f}) scale({co/13:.2f})">'
+         +union_(['M-9,-6 C-14,4 -15,18 -8,27 C-3,33 8,33 12,25 C16,17 14,4 9,-6Z','M-8,2 C-18,6 -21,18 -16,22 C-12,25 -8,18 -6,12Z'],da,7)
+         +_net('M-2,18 q0,7 1,10 M5,18 q1,6 0,9','#7A4A38',2.2,.6)+'</g>')
+    pt=lambda q:f'{q[0]:.1f},{q[1]:.1f}'
+    ong=(f'M{pt(L[0])} '+' '.join('L'+pt(q) for q in L[1:])+f' Q{wx+hx*7:.1f},{wy+hy*7:.1f} {pt(R[-1])} '
+         +' '.join('L'+pt(q) for q in R[-2::-1])+f' Q{sx-(cx-sx)*.18:.1f},{sy-(cy-sy)*.18:.1f} {pt(L[0])}Z')
+    return ban+p(ong,ao,8)
+def union_(ds,f,w=7):
+    """nhiều mảnh thành một khối: viền chung bên ngoài, bên trong không có đường ghép"""
+    return ''.join(f'<path d="{d}" fill="{K}" stroke="{K}" stroke-width="{w}" stroke-linejoin="round"/>' for d in ds)+''.join(f'<path d="{d}" fill="{f}"/>' for d in ds)
+def _diem(x,y,goc,l):
+    g=math.radians(goc); return x-l*math.sin(g),y+l*math.cos(g)
 def nguoi(n,x,y,s=1.0,tt=(16,-10),tp=(-16,10),nghieng=0,flip=False,dang='dung',**f):
-    """người dáng dài (đầu nhỏ lại, chân tay dài ra), chân ở (x,y), cao chừng 440 lúc s=1. dang: dung | quy"""
+    """người dáng dài (đầu nhỏ lại, chân tay dài ra), chân ở (x,y), cao chừng 440 lúc s=1. dang: dung | quy
+    voi_trai / voi_phai=(X,Y): tay đó vươn tới đúng điểm ấy (toạ độ khung)"""
+    voi={'trai':f.pop('voi_trai',None),'phai':f.pop('voi_phai',None)}
     c=C[n]; k=c['cao']
-    P=tay(c,'phai',*tp,n); A=tay(c,'trai',*tt,n)
     day=214 if dang=='dung' else 196; gian=1.42 if dang=='dung' else 1.22
-    than_=g('chan',chan(n,c,dang))+g('than',than(n,c))+A+P+khan(c.get('khan'))
-    than_=f'<g transform="translate(0,{day}) scale(.94,{gian}) translate(0,-{day})">{than_}</g>'
+    keo=lambda m:f'<g transform="translate(0,{day}) scale(.94,{gian}) translate(0,-{day})">{m}</g>'
+    cao=lambda q:(.94*q[0],day+(q[1]-day)*gian)
+    tay_=''
+    for ben,(a1,a2) in (('trai',tt),('phai',tp)):
+        sgn=-1 if ben=='trai' else 1
+        S0=(sgn*46,26); E0=_diem(*S0,a1,48); W0=_diem(*E0,a1+a2,44)
+        S,E,W_=cao(S0),cao(E0),cao(W0)
+        if voi[ben]:
+            X,Y=voi[ben]; u=(X-x)/(s*k*(-1 if flip else 1)); v=day+(Y-y)/(s*k)
+            d=math.hypot(u-S[0],v-S[1]) or 1
+            W_=(u-(u-S[0])/d*22,v-(v-S[1])/d*22)   # cổ tay lùi lại để bàn tay chạm đúng điểm
+            E=((S[0]+W_[0])/2+sgn*14,(S[1]+W_[1])/2+34*max(.25,1-d/170))   # khuỷu chùng xuống
+        tay_+=tay_mem(S,E,W_,c['da'],c['ao'])
+    t=(keo(g('chan',chan(n,c,dang))+g('than',than(n,c)))+tay_+keo(khan(c.get('khan'))))
     dinh=day-(day+12)*gian   # mép cổ áo sau khi kéo dài
-    t=than_+f'<g transform="translate(0,{dinh-34:.0f}) rotate({nghieng}) scale(.64)">{mat_nguoi(n,**f)}</g>'
+    t+=f'<g transform="translate(0,{dinh-34:.0f}) rotate({nghieng}) scale(.64)">{mat_nguoi(n,**f)}</g>'
     return f'<g transform="translate({x},{y}) scale({-s*k if flip else s*k},{s*k}) translate(0,-{day})">{t}</g>'
 
 # ---------- NỀN ----------

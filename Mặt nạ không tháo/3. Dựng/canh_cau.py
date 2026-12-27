@@ -17,8 +17,10 @@ def gian(con=True,me_liec=7,con_liec=7,mat_=0.0,lc=0.0,bieu_me='cuoi'):
             c_=mau('lua',ron.nguoi('phu',720,1000,1.5,dang='quy',tt=(-22,-52),tp=(22,52),nghieng=4+1.2*math.sin(t*1.1),bieu='buon',liec=con_liec,chop=chop(t,23)))
             s+=el(720,1003,130,22,'#000',0,'opacity=".4"')+c_
         s+=el(1130,983,140,22,'#000',0,'opacity=".4"')
-        s+=mau('lua',ron.nguoi('me',1130,980,1.55,dang='quy',tt=(24,-64),tp=(-74,-30-6*dua_),nghieng=6,bieu=bieu_me,liec=me_liec,chop=chop(t,11)))
-        s+=mau('lua',H.thia_tay(t,MX-52+10*dua_,MY+92+4*dua_,.42,-14,khoi=True))
+        thx,thy=MX-30+10*dua_, MY+66+5*dua_          # lòng thìa dưới miệng gỗ
+        tx,ty=thx-58,thy+112                         # chỗ tay mẹ cầm cán (thấp hơn đầu để thấy cả cánh tay)
+        s+=mau('lua',ron.nguoi('me',1130,980,1.55,dang='quy',tt=(24,-64),nghieng=6,bieu=bieu_me,liec=me_liec,chop=chop(t,11),voi_phai=(tx,ty),voi_trai=(1118,842)))
+        s+=mau('lua',H.thia_nho(t,tx,ty,thx,thy)+H.bat_com(t,1112,826,.42,khoi=True,dua_=False))
         return s+suong_(t,1040,.08)
     return f
 # ---------- cận cái mặt ----------
