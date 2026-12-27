@@ -2,16 +2,18 @@
 
 ## Đoạn 1 – Bát cơm trên vách
 [NHẠC] im lặng
-[CẢNH 001 | 00:00] Đêm, nhà đất, bếp lửa thấp. Người mẹ ngồi quay nghiêng, tay cầm bát cơm và cái thìa.
-[KỂ] Đêm thứ hai, mẹ tôi đút cơm cho con trai.
-[CẢNH 002 | 00:03] Cận mâm cơm mây: bát canh rau, đĩa muối ớt, hai đôi đũa, một đôi chưa ai động.
+[CẢNH 001 | 00:00] Tối đen. Cái mặt gỗ sát ống kính mở bừng hai mắt, há miệng đầy răng.
+[THOẠI | Cái mặt | giọng: nam, trẻ, ngọt] Mẹ ơi, con đói.
+[CẢNH 002 | 00:03] Người mẹ đút thìa cơm vào cái miệng đầy răng.
+[THOẠI | Mẹ | giọng: nữ, trung niên, dịu dàng] Ăn đi con.
+[CẢNH 003 | 00:05] Cả hai mẹ con đẻ và cái mặt trong một khung: người con thật ngồi ngay bên, mặt đầy vân gỗ.
+[KỂ] Người đang đút cơm là mẹ tôi.
+[KỂ] Nhưng đứa vừa gọi mẹ, không phải tôi.
+[NHẠC] drone trầm
+[CẢNH 004 | 00:11] Cận mâm cơm mây: hai đôi đũa, một đôi chưa ai động.
+[SFX] tiếng gỗ đập mạnh
 [KỂ] Mâm cơm có hai đôi đũa. Đôi của tôi vẫn nằm nguyên.
-[CẢNH 003 | 00:08] Cận cái thìa cơm trắng bốc hơi, đưa chậm lên cao.
-[KỂ] Mẹ xúc một thìa, thổi cho nguội.
-[CẢNH 004 | 00:10] Trên vách gỗ treo một cái mặt gỗ; thìa cơm dừng trước miệng nó; hạt cơm dính trên môi gỗ.
-[SFX] tiếng gỗ kẽo kẹt khe khẽ
-[KỂ] Rồi mẹ đưa thìa cơm lên cái mặt gỗ treo trên vách.
-[THOẠI | Mẹ | giọng: nữ, trung niên, dịu dàng] Ăn đi con. Sao hôm nay con ăn ít thế.
+[THOẠI | Mẹ | giọng: nữ, trung niên, dịu dàng] Sao hôm nay con ăn ít thế.
 [CẢNH 005 | 00:18] Toàn cảnh: người con trai ngồi ngay bên cạnh mẹ, ôm gối, mặt đầy vân gỗ, nhìn mẹ.
 [KỂ] Tôi ngồi ngay bên cạnh. Đói cồn cào. Mẹ không nhìn tôi một lần.
 [CẢNH 006 | 00:23] Cận cái mặt gỗ: đôi mắt gỗ khẽ liếc sang người con đang ngồi.

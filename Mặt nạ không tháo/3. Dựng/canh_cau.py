@@ -1,7 +1,7 @@
 """Góc máy theo TỪNG CỤM CHỮ của lời kể: CAU[đoạn] = [(cụm chữ, góc máy), …]. Hình phải cho thấy đúng điều cụm chữ đang nói."""
 from dao_dien import *
 from dao_dien import _ve
-import hinh as H,ron
+import hinh as H,ron,math
 CAU={}; TIENG={}
 def mau(ls,m): return f'<g filter="url(#f_{ls})">{m}</g>'
 def quang_(t,x,y,rx,ry,o=.3,c='#E8742A'): return f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="{c}" opacity="{o*(.85+.3*nhieu(t,4,7)):.3f}" filter="url(#r_mo30)" style="mix-blend-mode:screen"/>'
@@ -67,14 +67,33 @@ def _ket(t,a,b):         # màn tối: đốm than, hai hốc mắt gỗ, tên t
     return s+f'<text x="960" y="800" text-anchor="middle" font-family="Be Vietnam Pro, DejaVu Sans" font-size="104" font-weight="800" letter-spacing="7" fill="#E8DCC0" stroke="#1A0C08" stroke-width="12" paint-order="stroke" opacity="{k:.2f}">MẶT NẠ KHÔNG THÁO</text>'
 
 def M_(ve,c0,c1,**k): return VR('vach',ve,c0=c0,c1=c1,**k)
+# ---------- móc mở đầu: cái mặt mở mắt gọi mẹ, thìa cơm, rồi lộ ra đứa con thật ----------
+from ma_so import giat
+_mo_mat=mat_can(960,560,1.75,mat_=lambda u:em((u-.16)/.12),mo=lambda u:.85*em((u-.3)/.3),cuoi=lambda u:em((u-.2)/.3),day=False)
+def _toi_roi_sang(t,u):   # khung đầu còn thấy mặt nhắm mắt trong tối, rồi bừng lên
+    return _mo_mat(t,u)+quang_(t,960,620,560,520,.34,'#FF7A28')+f'<rect x="-200" y="-200" width="2320" height="1480" fill="#020103" opacity="{.3*(1-em((u-.14)/.1)):.3f}"/>'
+_dut_cuoi=mat_can(1030,520,1.75,thia=_thia_dut,mat_=1,liec=0,cuoi=1,mo=lambda u:.95-.55*em((u-.95)/.25),com=7)
+_lao=mat_can(960,560,1.75,mat_=1,liec=0,cuoi=1,mo=1.0,day=False)
+_con_that=C('phu',bieu='khoc',bg='nha_dao_mo',s=3.3,x=960,y=540,liec=8,c0=(1.0,960,540),c1=(1.14,960,520))
+def _khong_phai(t,a,b):   # mặt con thật; cuối nhịp: cái mặt chồm thẳng vào ống kính rồi tắt đèn
+    lao=b-1.15
+    if t<lao: return _con_that(t,a,lao)
+    u=t-lao
+    bg,cam,d,than,o=_lao_goc(t,lao,b)
+    z=1.0+1.1*em(u/.28); r=34*math.exp(-u*4)
+    o=dict(o); o['tren']=o.get('tren','')+f'<rect width="1920" height="1080" fill="#6E0A06" opacity="{.6*math.exp(-u*9):.3f}"/>'+(f'<rect width="1920" height="1080" fill="#020103" opacity="{em((u-.8)/.12):.3f}"/>')
+    return bg,giu(z,960+r*math.sin(t*83),560+r*math.cos(t*67)),d,than,o
+_lao_goc=M_(_lao,(1.0,960,540),(1.0,960,540))
+_khong_phai.bg=_con_that.bg; _khong_phai.amb=_con_that.amb
 CAU[1]=[
- ('Đêm thứ hai',goc('nha_dao',gian(con=False),(1.34,1250,590),(1.5,1310,550),amb='nha_dem')),
+ ('Mẹ ơi',giat(M_(_toi_roi_sang,(1.0,960,540),(1.16,960,580),amb='nha_dem'),tre=.16,k=.14)),
+ ('Ăn đi con',M_(_dut_cuoi,(1.08,990,600),(1.24,1000,640))),
+ ('Người đang đút cơm',goc('nha_dao',gian(con=True,bieu_me='cuoi'),(1.34,1090,680),(1.16,1050,650),amb='nha_dem')),
+ ('Nhưng đứa vừa gọi mẹ',giat(M_(mat_can(960,560,2.0,mat_=1,liec=lambda u:-em((u-.3)/.3),cuoi=1,mo=.35,day=False),(1.0,960,540),(1.2,960,580),rungm=.35),tre=.02,k=.1)),
+ ('không phải tôi',_khong_phai),
  ('Mâm cơm có',VR('nen_chieu',_mam,loc='am',c0=(1.0,960,540),c1=(1.14,960,560),x=960,y=540,amb='nha_dem')),
  ('Đôi của tôi',VR('nen_chieu',_mam,loc='am',c0=(1.75,1225,680),c1=(2.05,1260,690),x=960,y=540,amb='nha_dem')),
- ('Mẹ xúc một thìa',M_(_thia_nang,(1.0,960,540),(1.12,1000,520))),
- ('Rồi mẹ đưa',M_(mat_can(1120,500,1.4,thia=_thia_vao),(1.0,960,540),(1.14,1060,580))),
- ('Ăn đi con',C('me',bieu='cuoi',bg='nha_dao_mo',vai='ME',s=2.5,x=960,y=655,liec=7,c0=(1.02,960,540),c1=(1.12,960,520))),
- ('Sao hôm nay',M_(mat_can(1030,520,1.55,thia=_thia_dut,mo=lambda u:.9*em(u/.5)*(1-.8*em((u-1.0)/.3))),(1.08,990,600),(1.2,1000,620))),
+ ('Sao hôm nay',C('me',bieu='cuoi',bg='nha_dao_mo',vai='ME',s=2.5,x=960,y=655,liec=7,c0=(1.02,960,540),c1=(1.12,960,520))),
  ('Tôi ngồi ngay',goc('nha_dao',gian(con=True),(1.34,1090,680),(1.22,1070,660),amb='nha_dem')),
  ('Đói cồn cào',C('phu',bieu='buon',bg='nha_dao_mo',s=3.0,x=960,y=520,liec=8,c0=(1.0,960,540),c1=(1.12,960,520))),
  ('Mẹ không nhìn tôi',goc('nha_dao',gian(con=True,me_liec=9,con_liec=8),(1.75,930,720),(1.9,960,700),amb='nha_dem')),
@@ -89,9 +108,11 @@ CAU[1]=[
  ('Chuyện bắt đầu',goc('vach',_ket,(1.0,960,540),(1.14,960,500),amb='nha_dem')),
 ]
 TIENG[1]=[
- ('Đêm thứ hai',-.5,'van_san',.06,-.2),('đút cơm',.1,'thia',.09,.2),
+ ('Mẹ ơi',-.78,'giat',.2,0),('Mẹ ơi',-.7,'nut',.16,.1),('Mẹ ơi',.9,'cuoi_go',.1,.2),
+ ('Ăn đi con',.15,'thia',.11,-.2),('Ăn đi con',.65,'nhai',.14,0),
+ ('Nhưng đứa vừa gọi mẹ',-.05,'tram',.14,0),('Nhưng đứa vừa gọi mẹ',.6,'ket',.1,.15),
+ ('không phải tôi',.9,'rit_go',.2,0),('không phải tôi',.95,'giat',.2,0),
  ('Mâm cơm có',.1,'bat_dua',.06,-.1),
- ('Rồi mẹ đưa',.2,'thia',.05,-.2),('treo trên vách',.3,'ket',.07,.15),
  ('Sao hôm nay',.5,'thia',.08,0),('Sao hôm nay',1.0,'nhai',.07,0),
  ('Cái mặt trên vách',-.2,'tram',.12,0),
  ('Nó liếc sang',.35,'ket',.11,.1),
