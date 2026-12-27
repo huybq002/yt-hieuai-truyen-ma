@@ -121,6 +121,7 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 ## 2. Bài học đã rút
 **Giữ người xem**
 - Lời kể hoặc tiếng ma phải có trong 3 giây đầu. Kênh mẫu mất 33 giây và mở bằng mã QR: đừng làm vậy.
+- **Móc mở đầu (người dùng đặt, 27/12/2026):** khung đầu là hình rợn nhất của truyện, cú lật trong 10 giây đầu, rồi mới tới cảnh bình yên và phong tục. Điều này đứng trên mục 1.2 (mở bằng thời điểm, phong tục).
 - Mở bằng tiếng ma/điều trái lẽ, rồi một câu lật: "Đó là tiếng bà tôi gọi. Nhưng bà tôi mất đã ba ngày."
 - **Dạy luật trước, gây sợ sau.** Một việc nhỏ được giải thích lúc bình yên, vài phút sau bị vi phạm là đủ lạnh người.
 - Cứ 2–3 phút mở một câu hỏi mới; chỉ đóng câu cũ khi câu mới đã mở.
@@ -146,7 +147,7 @@ Kịch bản cho người đọc giữ đúng định dạng [CẢNH]/[KỂ]/[TH
 - [KỂ], [THOẠI] → `LOI=[(vai, câu, khoảng lặng trước)]`. Dấu `|` ngắt phụ đề ở chỗ nghỉ tự nhiên, mỗi dòng ≤ 60 ký tự.
 - Khoảng lặng: cùng mạch .4–.6; đổi ý .75–1; trước thoại 1–1.5; trước tiếng ma 1.5; sau ma 2–2.5.
 - [CẢNH] → 1–4 góc máy trong `canh(M)`; [SFX] → `tieng(M)`; [NHẠC] → cột kiểu nhạc (drone trầm=tram, căng=cang, ấm=am, im lặng=im).
-- Câu rào hai câu: hiện thành chữ nhỏ giữa phía trên trong ~6 giây đầu (`chu_man` ở đoạn 01, khuôn trống có sẵn) và ghi trong mô tả. Không đọc thành tiếng, để giây đầu dành cho truyện.
+- Câu rào hai câu: hiện thành chữ nhỏ giữa phía trên trong ~6 giây, **sau cú móc mở đầu** (khoảng giây 11–18; `chu_man` ở đoạn 01) và ghi trong mô tả. Không đọc thành tiếng, để giây đầu dành cho truyện.
 
 ## 5. Kiểm chứng phong tục
 Tra ít nhất hai nguồn (báo lớn, nghiên cứu, bảo tàng, Wikipedia tiếng Việt chỉ để tìm đầu mối) cho mỗi tục dùng làm xương sống. Đánh dấu ✔ kèm link, **[CẦN KIỂM CHỨNG]**, hoặc **[HƯ CẤU]**. Điều hư cấu thì cho người kể nói là cảm nhận riêng hoặc lời một bà cụ, không nói "người … có tục". Còn [CẦN KIỂM CHỨNG] mà là xương sống thì sửa truyện hoặc báo người dùng trước khi tạo giọng.

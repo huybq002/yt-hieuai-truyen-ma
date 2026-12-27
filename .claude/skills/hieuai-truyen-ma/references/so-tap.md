@@ -8,7 +8,7 @@
 | 2 | Đứa em cõng về | Ma huýt sáo · bản Mông, Tây Bắc, cuối đông | anh em, ân hận | em thật còn sống ngoài hốc đá, không dám đáp | huýt sáo ba tiếng, nốt hụt, cái mang hình người, con Mực | Đã dựng xong 1080p, có bộ đăng YouTube |
 | 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Đã dựng xong 1080p (29 phút), có bộ đăng YouTube |
 | 4 | Hai cái vía | Gọi vía nhầm · người Thái, Sơn La, mùa măng | vợ chồng, ân hận | người kể buông tay vợ rồi nói dối; thứ được gọi về là thứ chưa ai từng gọi | hai cầu thang, đếm bậc, bấm tay hai cái, áo biết thở, năm dấu ngón tay, đặt tên cho ma, áo thứ năm | Đã dựng xong cả tập (23:49), có bộ đăng YouTube, chờ người dùng xem |
-| 5 | Mặt nạ không tháo | Ma mượn mặt · bản Dao vùng cao, cuối đông | thầy trò, mẹ con | thầy đang mang mặt bạn; thầy tên thật là Phùng, mẹ đẻ ở ngay cuối bản | mặt gỗ, cái đinh trống, rửa mặt quay lưng, mẹ đút cơm lên vách, gõ đũa ba cái, hai tiếng ho, mặt đi theo tên | Đã dựng 1080p (27 phút), gửi 27/12, chờ góp ý |
+| 5 | Mặt nạ không tháo | Ma mượn mặt · bản Dao vùng cao, cuối đông | thầy trò, mẹ con | thầy đang mang mặt bạn; thầy tên thật là Phùng, mẹ đẻ ở ngay cuối bản | mặt gỗ, cái đinh trống, rửa mặt quay lưng, mẹ đút cơm lên vách, gõ đũa ba cái, hai tiếng ho, mặt đi theo tên | Đã xong: 1080p (27 phút), người dùng chốt 27/12 |
 
 ## Ý còn để dành (đã gợi ý, chưa làm)
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
