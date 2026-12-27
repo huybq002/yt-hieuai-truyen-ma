@@ -1,7 +1,7 @@
 # Trạng thái: Mặt nạ không tháo
 
 - Giai đoạn: **Fix**. Thể loại: `truyen-ma-dan-gian`.
-- Việc tiếp theo: người dùng duyệt dựng cả tập (27/12), đang `dung-het`. Xong thì soi các `ra/SOI.md`, `ghep`, `gui`, điền mốc thời gian mô tả, vẽ lại ảnh bìa.
+- Việc tiếp theo: đã gửi cả tập 1080p (27 phút), mô tả và ảnh bìa ngày 27/12; chờ người dùng xem và góp ý. Nói xong thì sang Done.
 
 ## Bài học chờ ghi (gộp vào references khi người dùng nói đã xong)
 - 27/12: tay, khuỷu, bàn tay không được có nét ngang cắt qua. (đã ghi `hinh.md`, sửa `ron.py`)

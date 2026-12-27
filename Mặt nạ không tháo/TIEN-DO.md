@@ -8,5 +8,6 @@
 - [x] Tìm âm thanh nguồn mở theo kịch bản (nguồn ở `3. Dựng/am-thanh/NGUON.md`)
 - [x] Đoạn thử (đoạn 01, 45 giây, 1080p) đã gửi 26/12
 - [x] Người dùng duyệt đoạn thử
-- [ ] 27/12: tay mềm, thêm cảnh hù → đã gửi đoạn thử 27/12, chờ duyệt
-- [ ] Dựng 1080p cả tập, bộ đăng YouTube, ảnh bìa
+- [x] 27/12: tay mềm, thêm cảnh hù → người dùng duyệt đoạn thử 27/12
+- [x] Dựng 1080p cả tập (27 phút), bộ đăng YouTube, ảnh bìa A/B (27/12), đã gửi
+- [ ] Người dùng xem cả tập, góp ý
