@@ -103,7 +103,7 @@ TIENG[1]=[
 
 # ---- các đoạn sau ----
 import importlib
-for _m in('canh_a','canh_b','canh_c','canh_d'):
+for _m in('canh_a','canh_b','canh_c','canh_d','tieng_tap'):
     try: _x=importlib.import_module(_m)
     except ModuleNotFoundError as e:
         if e.name!=_m: raise

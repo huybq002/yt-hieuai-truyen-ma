@@ -382,7 +382,7 @@
 [CẢNH 145 | 11:34] Tôi lấy than củi viết lên nền đất hai chữ lớn: con đây.
 [KỂ] Tôi nhặt cục than, viết lên nền đất: con đây, mẹ ơi.
 [CẢNH 146 | 11:39] Cận nét than run, chữ to, nguệch ngoạc.
-[KỂ] Tay cứng, chữ xiêu vẹo, mỗi nét như đẽo vào đá.
+[KỂ] Tay cứng, chữ xiêu vẹo, mỗi nét như đục vào đá.
 [CẢNH 147 | 11:43] Mẹ nhìn chữ, rồi nhìn lên vách; mặt gỗ lắc đầu.
 [THOẠI | Cái mặt | giọng: nam, trẻ, mềm] Nó viết đấy. Nó muốn lừa mẹ.
 [CẢNH 148 | 11:45] Chổi quét ngang qua dòng chữ, chữ nhòe đen.
@@ -498,7 +498,7 @@
 [CẢNH 187 | 14:51] Gần nửa đêm, nhà tôi; cửa liếp hé, mặt trên vách sáng trong ánh đèn, mẹ ngủ gục bên dưới.
 [KỂ] Lễ cần cái mặt. Tôi lẻn về nhà mình lấy nó.
 [CẢNH 188 | 14:55] Tôi mở then bằng lưỡi tre, rón rén vào.
-[KỂ] Cái then ấy chính tay tôi đẽo. Tôi mở không một tiếng động.
+[KỂ] Cái then ấy chính tay tôi gọt. Tôi mở không một tiếng động.
 [CẢNH 189 | 15:00] Mặt trên vách ngáp, há miệng rất rộng.
 [KỂ] Nó đang chờ tôi. Nó ngáp một cái, rất giống người vừa ngủ dậy.
 [CẢNH 190 | 15:05] Mặt gỗ mở mắt, cười bằng nụ cười của tôi.
@@ -542,7 +542,7 @@
 [KỂ] Cái dưới đáy đã mòn nhẵn vì tay sờ. Chỉ còn chỗ lông mày đứt.
 [CẢNH 204 | 16:02] Tay thầy đóng sập nắp rương.
 [SFX] nắp rương đập
-[THOẠI | Thầy | giọng: nam, trung niên, run] Ta đẽo để khỏi quên.
+[THOẠI | Thầy | giọng: nam, trung niên, run] Ta khắc để khỏi quên.
 [CẢNH 205 | 16:04] Thầy ngồi phệt xuống cạnh rương, ôm một cái mặt vào lòng.
 [THOẠI | Thầy | giọng: nam, trung niên, khản] Năm nào ta cũng quên thêm một nét.
 

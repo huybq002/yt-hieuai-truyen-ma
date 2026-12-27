@@ -77,6 +77,7 @@ def d19():
      ('Đinh trống là',VE('vach',lambda t,u: H.dinh_(960,430,3.4),loc='lua',c0=c_(1.0),c1=c_(1.4,960,450))),
      ('Treo sang đó',VE('vach',lambda t,u: H.dinh_(620,300,2.0)+H.mat_o(t,1250,600,.95,**matf(mat=.8*em((u-.9)/.6),liec=-1.0)),loc='lua',c0=c_(1.0),c1=c_(1.25,1200,540))),
      ('Ba mươi năm',VE('vach',lambda t,u: H.dinh_(900,420,2.6)+''.join(ln(f'M900,420 L{900+math.cos(i*.9)*330:.0f},{420+math.sin(i*.9)*250:.0f}',c='#C8C0B0',w=3,e='opacity=".45"') for i in range(7))+''.join(f'<circle cx="900" cy="420" r="{r}" fill="none" stroke="#C8C0B0" stroke-width="2" opacity=".35"/>' for r in(90,170,250))+H.tay(1500-240*em(u/1.3)+200*em((u-2.0)/1.0),760-130*em(u/1.3)+110*em((u-2.0)/1.0),1.05,-56,da='#D9A77E',ao='#2B2733',nam=.35),loc='lanh',c0=c_(1.0),c1=c_(1.14,960,500))),
+     ('không dám nhổ',VE('vach',lambda t,u: H.dinh_(900,420,2.6)+H.tay(1180-90*em(u/1.0)+160*em((u-1.5)/.8),620-70*em(u/1.0)+90*em((u-1.5)/.8),1.3,-50,da='#D9A77E',ao='#2B2733',nam=.15),loc='lanh',c0=c_(1.4,940,480),c1=c_(1.6,940,460),rung=.3)),
      ('Mặt đi theo',VE('nen_chieu',lambda t,u: H.dao_sac(960,520,1.15,mo=.9,cu=1)+H.tay(1420,930-120*abs(math.sin(u*5.5)),1.05,-36,da='#D9A77E',ao='#2B2733',nam=.55),loc='lua',c0=c_(1.0),c1=c_(1.14,1100,620))),
      ('Đặt được tên',VE('ban_ngay',lambda t,u: H.ga(960,760,2.4,gay=abs(math.sin(u*3.2)) if u>.5 else 0),loc='dem',c0=c_(1.0),c1=c_(1.2,960,600))),
      ('mặt con phải về',CM('thay','buon',bg='nha_thay_mo',liec=-4,c0=(1.3,960,500),c1=(1.5,960,480))),
@@ -196,6 +197,7 @@ def d23():
         return H.ruong_dong(t,960,760+r,1.5)+(H.G(960,760-285-320*(1-v),1.5,p('M-384,-60 H384 L364,18 H-364Z','#5A3A22',11)) if v<1 else '')+H.tay(960,760-340-320*(1-v)+r,1.4,172,da='#D9A77E',ao='#2B2733',nam=.15)
     CAU[23]=[
      ('Thầy bảo cất',CANH('nha_thay_ngay',P('phu_ao',760,1000,1.6,dang='quy',bieu='buon',tp=(-40,-20),liec=-9),sau=lambda t,a,b:mau('lua',H.ruong_dong(t,430,900,.62)+H.mat_o(t,720,860,.3,**matf(day=False))),c0=c_(1.5,560,780),c1=c_(1.75,520,800))),
+     ('dưới bàn thờ',VE('nha_thay_ngay',lambda t,u: H.ruong_dong(t,960,860,1.5),loc='lua',c0=c_(1.0),c1=c_(1.18,960,760))),
      ('Tôi mở nắp',VE('toi',mo_nap,loc='',c0=c_(1.0),c1=c_(1.05,960,560))),
      ('Trong rương toàn',VE('toi',lambda t,u: H.ruong_mo(t,mo=0,den=.5),loc='',c0=c_(1.6,640,500),c1=c_(1.6,1280,620))),
      ('Hàng chục cái',VE('toi',lambda t,u: H.ruong_mo(t,mo=0,den=.45),loc='',c0=c_(1.25,960,600),c1=c_(1.0))),
@@ -208,7 +210,7 @@ def d23():
      ('Ba mươi cái',VE('toi',lambda t,u: H.khac_vach(960,540,1.6,30,1.0),loc='lua',c0=c_(1.7,960,520),c1=c_(2.0,960,540))),
      ('Cái dưới đáy',VE('toi',mon,loc='lua',c0=c_(1.0),c1=c_(1.14,960,520))),
      ('Chỉ còn chỗ',VE('toi',lambda t,u: mon(t,u+2),loc='lua',c0=c_(2.2,1080,420),c1=c_(2.8,1070,400))),
-     ('Ta đẽo để',VE('nha_thay_mo',sap,loc='lua',c0=c_(1.0),c1=c_(1.14,960,660),rung=.3)),
+     ('Ta khắc để',VE('nha_thay_mo',sap,loc='lua',c0=c_(1.0),c1=c_(1.14,960,660),rung=.3)),
      ('khỏi quên',CM('thay','khoc',vai='THAY',bg='nha_thay_mo',c0=(1.2,960,520),c1=(1.35,960,505))),
      ('Năm nào ta',CANH('nha_thay_mo',P('thay',960,1000,2.0,dang='quy',bieu='khoc',vai='THAY',tt=(-40,-110),tp=(40,110),nghieng=8),sau=lambda t,a,b:mau('lua',H.ruong_dong(t,1500,940,.6)+H.mat_o(t,985,800,.42,**matf(day=False))),c0=c_(1.2,960,700),c1=c_(1.45,970,740))),
     ]

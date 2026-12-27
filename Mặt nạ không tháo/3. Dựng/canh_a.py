@@ -228,6 +228,7 @@ def d7():
      ('tôi nín thở',CM('phu_sach','sung',bg='cua_dem',liec=9,x=700,c0=(1.05,900,540),c1=(1.2,860,520))),
      ('Thầy xem',CM('me','buon',vai='ME',liec=8,c0=(1.02,960,540),c1=(1.1,960,520))),
      ('Đủ tuổi mà',CM('thay','buon',vai='THAY',liec=-6,c0=(1.05,960,540),c1=(1.14,960,520))),
+     ('Năm nay chưa',CM('thay','nham',vai='THAY',c0=(1.7,960,500),c1=(1.9,960,480))),
      ('Ống nước tuột',VE('san_dem',roi,loc='dem',c0=c_(1.05),c1=c_(1.2,960,700),rung=.55)),
      ('Con Đừng nói',CM('me','so',vai='ME',bg='cua_dem',run=2,c0=(1.02,960,540),c1=(1.14,960,520))),
      ('Thầy không muốn',CANH('nha_dao',P('phu_sach',700,1000,1.75,bieu='gian',vai='PHU',tp=(-92,0),run=2),P('me',300,1000,1.55,bieu='so',tt=(-40,-60),tp=(70,30),liec=9),P('thay',1420,1000,1.6,dang='quy',bieu='buon',liec=-9),c0=c_(1.15,900,660),c1=c_(1.25,960,660))),
