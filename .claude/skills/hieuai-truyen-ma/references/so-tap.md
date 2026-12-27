@@ -15,6 +15,7 @@
 - **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
 - **Ghế đầu bàn** – bản Mông · cha con · thứ ngồi vào ghế cha, ăn đủ bảy bữa thì thành cha. (Cũng đếm bảy bữa như tập 3: đổi luật nếu làm.)
 - *(Gợi ý 25/12/2026, chi tiết ở "Tập 4 - ý tưởng/y-tuong.md")* **Người múc nước đêm** – giếng làng, Hà Tĩnh · chị dâu, em chồng · chị gánh nước vì sợ cháy lần nữa. **Chỗ trống bên trái** – rừng táng treo, Kon Tum · cha con · giữ chỗ cho người con mất tích.
+- *(Gợi ý 27/12/2026, chi tiết ở "Tập 6 - ý tưởng/y-tuong.md")* **Cha gọi cửa** – ma trành, người Mường, Thanh Hóa · cha con gái · cha gọi để con biết hổ ở đâu. **Heo năm móng** – miền Tây · mẹ chồng nàng dâu · nó là người cả nhà đã nợ. **Bà đếm trong chum** – thần trùng, Bắc Bộ · bà cháu · trùng chỉ bắt máu mủ, người kể biết mình không phải cháu ruột.
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
