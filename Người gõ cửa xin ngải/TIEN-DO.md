@@ -10,7 +10,7 @@
 ## Việc
 - [x] 1. Ý tưởng (đã ghi vào sổ tập)
 - [x] 2. Dàn ý + bảng điềm + bảng kiểm chứng
-- [x] 3. Kịch bản (84 đoạn, chờ người dùng duyệt)
+- [x] 3. Kịch bản (84 đoạn, người dùng đã duyệt 28/12; đang chờ chọn giọng nhân vật)
 - [x] 4. Bộ sản xuất (câu rào, nhân vật, bối cảnh, mô tả, tag)
 - [ ] 5. Đoạn thử 30 giây bằng giọng nháp → người dùng duyệt kịch bản + credit
 - [ ] 6. Giọng thật
