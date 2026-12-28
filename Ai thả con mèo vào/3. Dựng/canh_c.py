@@ -140,7 +140,7 @@ def _sau_lung(t,u):
     return s
 def _nuoc_mat(t,u):
     v=em((u-.5)/1.6)
-    return D.chieu(960,1000,1900,120)+G(960,600,4.6,ron.mat_nguoi('me',bieu='hon',mo_mieng=0,liec=4),r=-74)+D.giot(770+10*v,520+330*v,1.4)
+    return D.chieu(960,1000,1900,120)+D.co_nam('me',740,600,4.0)+G(740,600,4.0,ron.mat_nguoi('me',bieu='hon',mo_mieng=0,liec=4),r=-74)+D.giot(575+9*v,530+287*v,1.4)
 C3[21]=[
  (117,B('buong_mo',_lay,den(300,1020,.9),z=(1.02,1.14),at=(1000,800))),
  (118,B('buong_mo',_mat_me(lambda u:-9+18*em((u-.3)/1.8)),den(1700,1040,.7),z=(1.0,1.14),at=(960,520))),
@@ -365,8 +365,15 @@ def _lac(t,u):
 def _loc_quy(t,u,x=1260,mo_=True):
     return (xac(640,1010,1.05,liec=9,khan=True,vai='XAC' if mo_ else None)(t,u)+ng('loc',x,1010,1.55,'lua',vai='LOC',bieu='cuoi',dang='quy',nghieng=-10,liec=-10,voi_trai=(x-90,770),voi_phai=(x-60,775))(t,u)+D.cuoc(x+240,700,1.0,r=-16))
 def _cuoi_rong(t,u):
-    v=em((u-.6)/1.0)
-    return D.mat_xam(960,420,1.9,mo=.15+.6*v,xoa=True)+''.join(H._n(f'M{960+b*70},{560} Q{960+b*(150+150*v):.0f},{560+20*v:.0f} {960+b*(170+200*v):.0f},{540-140*v:.0f}','#1A060A',24*v) for b in (-1,1))
+    v=em((u-.6)/1.0); w=100+112*v; yc=578-108*v; L,R=960-w,960+w
+    s=D.mat_xam(960,420,1.9,mo=.15+.6*v,xoa=True)
+    s+=H.p(f'M{L:.0f},{yc:.0f} C{L+60:.0f},575 890,548 960,548 C1030,548 {R-60:.0f},575 {R:.0f},{yc:.0f} C{R-20:.0f},655 1055,704 960,704 C865,704 {L+20:.0f},655 {L:.0f},{yc:.0f}Z','#14040A',11)
+    for k in range(-6,7):
+        x=960+k*31
+        if abs(k*31)>w-30: continue
+        q=(abs(k*31)/w)**2; tren=550+(yc-550)*q; duoi=702+(yc-702)*q; h=min(34,(duoi-tren)*.4)
+        for y0 in (tren+4,duoi-h-4): s+=f'<rect x="{x-12}" y="{y0:.0f}" width="24" height="{h:.0f}" rx="8" fill="#0A0506" stroke="#8A7479" stroke-width="3"/>'
+    return s+H._n(f'M{L:.0f},{yc:.0f} q-14,-16 -30,-18 M{R:.0f},{yc:.0f} q14,-16 30,-18','#1A0E10',9)
 def _chi(t,u):
     return (D.mat_xam(620,300,1.0,mo=min(1,.15+1.4*am('XAC',t)),xoay=14)+D.tay_xam((500,520),(820,560),(1060,660),'#A2A89A','#CBC7BA',5)
             +G(1190,780,1.0,ron.union_(['M-150,-90 C-90,-130 -10,-120 10,-70 C10,-20 -60,0 -110,-20Z','M-20,-80 C40,-50 110,20 150,80 C160,110 130,122 110,102 C70,50 10,0 -30,-30Z'],'#A2A89A',9)))

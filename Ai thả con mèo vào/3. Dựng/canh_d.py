@@ -142,7 +142,7 @@ def _cham_sanh(t,u):
     return s
 def _gap_nguoc(t,u):
     v=em(u/1.8)
-    return (_duoi_gam(t,u,D.ho(960,1000,420),lambda t,u:D.dau_lon(t,1100,-260+620*v,1.35,mo=.25,liec=-5),mt('loc_tran',480,760,2.0,'so',liec=9,ls='dem'),H.den(t,1620,960,1.0,mau='#5CFFB0')))
+    return (_duoi_gam(t,u,D.ho(960,1000,420),lambda t,u:D.dau_lon(t,1100,-260+720*v,1.35,mo=.25,liec=-5),mt('loc_tran',480,760,2.0,'so',liec=9,ls='dem'),H.den(t,1620,960,1.0,mau='#5CFFB0')))
 def _nguoc_sat(t,u): return _duoi_gam(t,u,mt('loc_tran',520,720,2.6,'so',liec=10,run=4,ls='dem'),lambda t,u:D.dau_lon(t,1180,520,1.75,mo=min(1,.12+1.3*am('XAC',t)),liec=-9))
 def _keo_chan(t,u):
     v=em((u-.5)/.9)
@@ -251,7 +251,7 @@ def _tim_giong(t,u):
 def _doi_giong(vai,xoay=0):
     return lambda t,u:D.mat_xam(960,450,1.75,mo=min(1,.12+1.5*am(vai,t)),xoay=xoay+3*math.sin(t*2.2),liec=4)
 def _me_im(t,u):
-    return (D.chieu(960,900,1900,200)+G(880,600,5.2,ron.mat_nguoi('me',bieu='hon',mo_mieng=0,liec=0,chop=0),r=-70)+D.phu_('#1A1240',.2))
+    return (D.chieu(960,900,1900,200)+D.co_nam('me',760,600,4.2)+G(760,600,4.2,ron.mat_nguoi('me',bieu='hon',mo_mieng=0,liec=0,chop=0),r=-70)+D.phu_('#1A1240',.2))
 def _om_dau(t,u,vai='LOC'):
     j=26*math.sin(t*9)
     return (mt('loc',960+j,560,3.0,'so',vai,liec=5*math.sin(t*9),lech=18)(t,u)+H.ban_om(640+j,520,2.8,'#C28C66',lat=True,xoay=26)+H.ban_om(1280+j,520,2.8,'#C28C66',xoay=-26))

@@ -80,9 +80,18 @@ def ba_bo(t,x,y,sc=1.0,mo=.3,bo=1.0):
 def dau_lon(t,x,y,sc=1.0,mo=.2,liec=0.0):
     """đầu lộn ngược, tóc bạc xổ xuống; (x,y)=sống mũi"""
     s=''.join(_n(f'M{a*.7:.0f},60 C{a},200 {a+20*math.sin(t*1.7+a)},300 {a*1.15:.0f},{440+abs(a)%90}','#B7B3A8',6,.95) for a in range(-110,111,22))
+    # cổ ngắn và vai áo liệm nằm SAU đầu, cằm đè lên cổ
+    s+=p('M-52,-80 C-64,-130 -62,-180 -56,-225 L56,-225 C62,-180 64,-130 52,-80Z','url(#h_xac)',9)
+    s+=(p('M-58,-196 C-170,-215 -300,-280 -340,-700 L340,-700 C300,-280 170,-215 58,-196 C30,-168 -30,-168 -58,-196Z','#CBC7BA',10)
+        +''.join(_n(f'M{k},-232 q{k*.25:.0f},-130 {k*.15:.0f},-400','#8E897C',8,.7) for k in (-190,-90,90,190)))
     s+=H.HD+f'<g transform="rotate(180)">{H.dau(True,mo,0,liec,False)}</g>'
-    s+=p('M-46,-96 C-60,-200 -60,-300 -52,-360 L52,-360 C60,-300 60,-200 46,-96Z','url(#h_xac)',8)
     return G(x,y,sc,s)
+def co_nam(nv,x,y,sc):
+    """cổ và thân nối sang phải cho cái đầu nằm nghiêng (x,y,sc = chỗ đặt đầu)"""
+    c=NV[nv]; r=117*sc
+    return (p(f'M{x+r*.55:.0f},{y-r*.12:.0f} C{x+r*.9:.0f},{y-r*.14:.0f} {x+r*1.15:.0f},{y-r*.05:.0f} {x+r*1.45:.0f},{y:.0f} L{x+r*1.45:.0f},{y+r*.62:.0f} C{x+r*1.1:.0f},{y+r*.62:.0f} {x+r*.85:.0f},{y+r*.66:.0f} {x+r*.5:.0f},{y+r*.55:.0f}Z',c['da'],11)
+            +p(f'M{x+r*1.2:.0f},{y+r*.84:.0f} C{x+r*1.08:.0f},{y+r*.25:.0f} {x+r*1.2:.0f},{y-r*.42:.0f} {x+r*1.95:.0f},{y-r*.45:.0f} C{x+r*2.6:.0f},{y-r*.45:.0f} 2000,{y-r*.3:.0f} 2100,{y-r*.2:.0f} L2100,{y+r*.84:.0f}Z',c['ao'],12)
+            +_n(f'M{x+r*1.24:.0f},{y-r*.02:.0f} q{r*.2:.0f},{r*.3:.0f} {r*.1:.0f},{r*.72:.0f}','#1A1210',10,.6))
 def mat_xam(x,y,sc,mo=.2,liec=0.0,xac=True,xoay=0.0,xoa=True,than_=True,fx=0.0,mat_mo=False,miem=False):
     """cận mặt bà (liền cổ vai)"""
     return H.ba(x,y,sc,xac=xac,mo=mo,fx=fx,liec=liec,xoay=xoay,xoa=xoa,than_=than_,mat_mo=mat_mo,miem=miem)

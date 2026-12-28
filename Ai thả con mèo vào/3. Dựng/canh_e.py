@@ -60,7 +60,7 @@ def _lao(t,u):
 def _treo(t,u):
     v=em((u)/2.6)
     s=p('M1180,80 h150 v1010 h-150Z','#4A2E1A',12)+_xa(y=130,h=90)+D.chum_(1000,1120,1.1,nap=True)
-    return s+ng('khang',1090,930-520*v,1.35,'lua',bieu='so',nghieng=10*math.sin(t*5),voi_phai=(1210,540-520*v),voi_trai=(1200,620-520*v),tt=(60,30+30*math.sin(t*5)),tp=(20,40-30*math.sin(t*5)))(t,u)
+    return s+ng('khang',1090,980-420*v,1.35,'lua',bieu='so',nghieng=10*math.sin(t*5),voi_phai=(1210,590-420*v),voi_trai=(1200,670-420*v),tt=(60,30+30*math.sin(t*5)),tp=(20,40-30*math.sin(t*5)))(t,u)
 def _ngoi(x,y,sc,a): return G(x,y,sc,p('M-110,0 C-110,-60 -40,-90 0,-60 C40,-90 110,-60 110,0 L90,26 C40,4 -40,4 -90,26Z','#8A3E2A',8)+H._n('M-70,-10 q70,-34 140,0','#5A2616',6),r=a)
 def _mai_nen(t,u):
     s=p('M-10,-10 H1930 V1090 H-10Z','#2A1208',0)+''.join(_ngoi(x+(y%220)//2,y,1.0,0) for y in range(60,1200,110) for x in range(0,2100,230))
@@ -259,7 +259,7 @@ def _nhin_duoi(t,u):
     return s+D.chieu(1300,960,900,90)+D.nam('loc_tran',1300,960,1.3,bieu='hon')+D.giot(1010+40*em(u/3),900,1.0)
 def _nuoc_mat_chu(t,u):
     v=em((u-.4)/1.6)
-    return D.chieu(960,960,1900,160)+G(960,600,4.8,ron.mat_nguoi('loc',bieu='hon',mo_mieng=0,liec=0,chop=0,lech=18),r=-76)+D.giot(790-200*v,500+260*v,1.4)+H._n(f'M790,500 q{-100*v:.0f},{120*v:.0f} {-200*v:.0f},{260*v:.0f}','#CFE8F6',7,.6)
+    return D.chieu(960,960,1900,160)+D.co_nam('loc',760,600,4.2)+G(760,600,4.2,ron.mat_nguoi('loc',bieu='hon',mo_mieng=0,liec=0,chop=0,lech=18),r=-76)+D.giot(611-175*v,512+228*v,1.4)+H._n(f'M611,512 q{-87*v:.0f},{105*v:.0f} {-175*v:.0f},{228*v:.0f}','#CFE8F6',7,.6)
 C3[50]=[
  (316,B('buong_mo',_nhin_duoi,den(200,1040,.8),z=(1.02,1.12),at=(960,660))),
  (317,B('buong_mo',_nuoc_mat_chu,z=(1.02,1.18),at=(820,620))),
@@ -632,8 +632,12 @@ def _than_nam():   # cổ và thân người nằm, liền từ cằm xuống ch
     c=NV['khang_gia']
     return (p('M600,630 C700,610 800,640 880,690 L880,850 C780,856 680,830 600,780Z',c['da'],10)
             +p('M780,860 C760,700 900,610 1100,622 C1420,640 1700,720 1830,860Z',c['ao'],11)+H._n('M790,700 q50,60 30,150','#1A1210',9,.6))
+def _cua_mua(t):
+    s=p('M1180,150 H1640 V470 H1180Z','#1B2A44',16)
+    s+=''.join(H._n(f'M{1200+i*97%425},{160+(t*640+i*131)%270:.0f} l-4,34','#A9BCD6',3,.7) for i in range(34))
+    return s+''.join(H._n(f'M{a},150 V470','#2A1A10',18) for a in (1295,1410,1525))+H._n('M1180,310 H1640','#2A1A10',14)
 def _nam_nghe(t,u,sang=False,mo_=True):
-    s=D.chieu(960,860,1800,200)+_than_nam()+G(520,700,3.6,ron.mat_nguoi('khang_gia',bieu='so' if mo_ else 'nham',mo_mieng=0,liec=10*math.sin(t*.9) if mo_ else 0,chop=chop(t,7) if mo_ else 0),r=-76)
+    s=_cua_mua(t)+D.chieu(960,860,1800,200)+_than_nam()+G(520,700,3.6,ron.mat_nguoi('khang_gia',bieu='so' if mo_ else 'nham',mo_mieng=0,liec=10*math.sin(t*.9) if mo_ else 0,chop=chop(t,7) if mo_ else 0),r=-76)
     return s+p('M760,860 C770,640 1000,580 1300,600 C1600,620 1800,720 1820,860Z','#5A3A52',11)+H._n('M900,690 q300,-60 660,20','#3A2438',10)
 def _cach_cach(t,u):
     k=abs(math.sin(t*5))
@@ -652,7 +656,7 @@ def _ngu_cuoi(t,u):
 C3[61]=[
  (380,B('hien',_bau_cua,z=(1.02,1.16),at=(960,640))),
  (381,B('buong',_ban_cuoi,z=(1.02,1.18),at=(960,600))),
- (382,B('buong_mo',_nam_nghe,mua_(.16,70),z=(1.02,1.14),at=(720,640))),
+ (382,B('buong_mo',_nam_nghe,z=(1.02,1.14),at=(720,640))),
  (383,B('buong_mo',_cach_cach,z=(1.1,1.2),at=(760,600))),
  (384,B('buong_mo',_keo_chan,Q(1500,300,600,480,.14,'#F0B060'),z=(1.02,1.12),at=(940,640))),
  (385,B('buong_mo',_ngu_cuoi,z=(1.0,1.18),at=(960,520))),
