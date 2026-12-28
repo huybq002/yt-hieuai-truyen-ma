@@ -101,7 +101,7 @@ def _ba_cuoi(t,a,b):          # bà cười, răng đen
     return H.ba(960,430+3*math.sin(t*1.3),1.6,xac=False,mo=.2+.8*em(u/1.2),xoay=4*math.sin(t*.8),xoa=False)
 def _mieng(t,a,b):            # cười là tối cả miệng
     u=t-a
-    return H.ba(960,540-84*6.2+110,6.2,xac=False,mo=.6+.4*em(u/1.0),xoa=False,than_=False)+toi_(.45*em((u-.9)/.7))
+    return H.ba(960,540-84*6.2+110,6.2,xac=False,mo=.6+.4*em(u/1.0),xoa=False)+toi_(.45*em((u-.9)/.7))
 _be=C('khang_be',bieu='sung',bg='hien_mo',s=3.0,x=960,y=560,rot=4,c0=(1.0,960,540),c1=(1.14,960,520))
 CAU[2]=[
  ('Năm ấy tôi',S('lang',_lang,(1.0,960,540),(1.14,940,580))),
@@ -117,3 +117,11 @@ TIENG[2]=[
  ('Cả đời',-1.3,'ngoay_trau',.13,.1),('Cạch',.02,'ngoay_trau',.18,0),('Cạch',.95,'ngoay_trau',.15,0),
  ('hồi bé',.6,'go_khe',.05,0),
 ]
+
+# ================= CÁC ĐOẠN SAU (canh_b … canh_e) =================
+import importlib,os
+for _m in ('canh_b','canh_c','canh_d','canh_e'):
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),_m+'.py')): CAU.update(importlib.import_module(_m).C3)
+import canh_e
+CAU[2]=CAU[2]+canh_e.C2
+CAU[44]=CAU[44]+canh_e.C3_44

@@ -6,7 +6,12 @@ from nhanvat import K,p,ln,el,C as NV
 
 # ================= LỜI =================
 KB=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','1. Truyện','kich-ban.md')
-VAI_TEN={'Cái xác':'XAC','Bà':'BA','Mẹ':'ME','Chú Lộc':'LOC','Cụ Khán':'CU','Khang':'KHANG'}
+VAI_TEN={'Cái xác':'XAC','Bà':'BA','Mẹ':'ME','Chú Lộc':'LOC','Cụ Khán':'CU','Khang':'KHANG','Thím Hợi':'HOI','Người khiêng':'KHIENG'}
+def _nhai(vai,mo_ta):   # cái xác nhại giọng người khác
+    if vai!='XAC': return vai
+    for k,v in (('giọng chú','XAC_LOC'),('giọng cụ','XAC_CU'),('giọng mẹ','XAC_ME'),('giống thật','XAC_BA'),('như thật','XAC_BA'),('ngái ngủ','XAC_BA')):
+        if k in mo_ta: return v
+    return vai
 def _vai(ten,c):
     if ten not in VAI_TEN: raise SystemExit('Vai lạ: '+ten)
     return VAI_TEN[ten]
@@ -38,7 +43,7 @@ def doc_doan(n,toi=None):
         elif the.startswith('CẢNH'): cid=int(re.search(r'\d+',the)[0]); moi_=True
         elif the=='SFX': cho.append(loi)
         elif the=='KỂ' or the.startswith('THOẠI'):
-            q=the.split('|'); vai='KE' if the=='KỂ' else _vai(q[1].strip(),cid)
+            q=the.split('|'); vai='KE' if the=='KỂ' else _nhai(_vai(q[1].strip(),cid),q[2] if len(q)>2 else '')
             them={}
             if len(q)>2 and ('thì thào' in q[2] or 'sát tai' in q[2]): them={'kg':'ap'}
             for i,c in enumerate(_gop(_cat(loi,110),110)):
@@ -54,13 +59,14 @@ def _mt(i,v): return f'<filter id="{i}" x="-20%" y="-20%" width="140%" height="1
 LOC=(_mt('f_dem','.54 0 0 0 0  0 .62 0 0 0  0 0 .8 0 .02 ')+_mt('f_lua','.98 0 0 0 .02  0 .8 0 0 0  0 0 .64 0 0 ')+_mt('f_am','1 0 0 0 0  0 .9 0 0 0  0 0 .76 0 0 ')
     +_mt('f_som','.8 .05 .02 0 0  .03 .78 .05 0 0  .03 .08 .76 0 .01 ')+_mt('f_lanh','.3 .42 .08 0 0  .26 .52 .1 0 .01  .28 .46 .26 0 .04 '))
 def anh_sang(bg):
-    if bg in('buong','buong_mo','cua'): return 'lua'
-    if bg in('hien','hien_mo','lang'): return 'som'
+    if bg in('buong','buong_mo','cua','ban','nong','bep','leu'): return 'lua'
+    if bg in('hien','hien_mo','lang','san_ngay','dong','dong_mo','mo','de','mo'): return 'som'
+    if bg=='tranh': return 'am'
     return 'dem'
-AMB_BG=dict(buong='buong_mua',buong_mo='buong_mua',gam='buong_mua',cua='cua_mua',lang='mua_ngoai',hien='hien_mua',hien_mo='hien_mua',toi='buong_mua')
+AMB_BG=dict(san='dem_lang',san_ngay='ban_ngay',ngo='mua_ngoai',ban='buong_mua',xa='xa_mua',mai='xa_mua',leu='dem_lang',dong='ban_ngay',dong_mo='ban_ngay',mo='ban_ngay',de='ban_ngay',chuong='dem_lang',tranh='dem_lang',bep='buong_mua',ngoai_cua='mua_ngoai',nong='buong_mua',buong='buong_mua',buong_mo='buong_mua',gam='buong_mua',cua='cua_mua',lang='mua_ngoai',hien='hien_mua',hien_mo='hien_mua',toi='buong_mua')
 def AMB_CUA(bg): return AMB_BG.get(bg,'buong_mua')
 # tiếng nền riêng: mưa phùn làng Bắc Bộ (doan.py phải nhập AMB_THEM để am.py thấy)
-AMB_THEM={'buong_mua':dict(mua=-9,lua=-10,gio=-14),'cua_mua':dict(mua=-4,gio=-10),'mua_ngoai':dict(mua=-2,gio=-8),'hien_mua':dict(mua=-7,gio=-10,de=-20)}
+AMB_THEM={'dem_lang':dict(de=-12,gio=-14),'ban_ngay':dict(chim=-10,gio=-14),'xa_mua':dict(mua=-3,gio=-9),'buong_mua':dict(mua=-9,lua=-10,gio=-14),'cua_mua':dict(mua=-4,gio=-10),'mua_ngoai':dict(mua=-2,gio=-8),'hien_mua':dict(mua=-7,gio=-10,de=-20)}
 F=ron.DEFS+LOC
 
 # ================= KHUNG GÓC MÁY =================
@@ -152,27 +158,62 @@ def DEN(chu=None,bg='toi'):
 
 # ================= CẮT CẢNH =================
 def _chu(s): return re.findall(r'\w+',s.lower())
-def _theo_cau(M,ds,SC,NH,dau_):
-    """cắt cảnh theo từng cụm chữ (canh_cau.py): góc máy vào đúng lúc đọc tới cụm chữ, sớm hơn 0,12 giây"""
-    import json; from nap import RA
-    W=[(w,b,k) for v,c,b,k in json.load(open(RA+'/dong.json'))['tu'] for w in _chu(c)]
-    ra=[]; i=0; ds=list(ds)
-    for cum,f in ds:
-        c,_,tre=cum.partition('+'); q=_chu(c); n=len(q)
-        j=next((j for j in range(i,len(W)-n+1) if [w[0] for w in W[j:j+n]]==q),None)
-        if j is None: raise SystemExit(f'Không thấy cụm chữ “{c}” (sau chữ thứ {i}) trong lời kể')
-        i=j+1; t0=(W[j+n-1][2]+float(tre)) if tre else W[j][1]-.12
-        if not ra: t0=0
-        k=max([k for k in dau_ if dau_[k][0]<=t0+.6] or [0])
-        ra.append((t0,f,f.amb or AMB_CUA(f.bg),NH[k]))
-    for (a,*_),(b,*_),(cum,_) in zip(ra,ra[1:]+[(M.tong,)],ds):
-        if b-a<.7: raise SystemExit(f'Góc máy “{cum}” chỉ dài {b-a:.2f} giây, gộp lại')
-        if b-a>5.2: import sys; print(f'  góc máy “{cum}” dài {b-a:.1f} giây: nên chia thêm',file=sys.stderr)
-    return ra
-def _bump(f,k):
+def _phong(f,a0,k):
+    """nửa sau của một cảnh dài: cùng hình, máy quay áp sát hơn (giữ nguyên nhịp chuyển động)"""
     def g(t,a,b):
-        n,c,d,s,o=f(t,a,b); return n,giu(c[0]*k,c[1],c[2]-14),d,s,o
+        n,c,d,s,o=f(t,a0,b); return n,giu(c[0]*k,c[1],c[2]-14),d,s,o
     g.bg=f.bg; g.amb=f.amb; return g
+def _theo_cau(M,ds,SC,NH,LOI,dau_):
+    """cắt cảnh theo canh_*.py. Khóa là SỐ CẢNH trong kịch bản (vào đúng lúc đọc câu đầu của cảnh)
+    hoặc cụm chữ (vào khi đọc tới cụm đó); 'cụm+0.3' = sau khi đọc xong cụm 0,3 giây."""
+    import json,sys; from nap import RA
+    W=[(w,b,k) for v,c,b,k in json.load(open(RA+'/dong.json'))['tu'] for w in _chu(c)]
+    dem=[0]
+    for x in LOI: dem.append(dem[-1]+len(_chu(x[1].replace('|',' '))))
+    ra=[]; i=0
+    for cum,f in ds:
+        if isinstance(cum,int):
+            if cum not in SC: continue
+            i=dem[SC.index(cum)]
+            if i>=len(W): break
+            t0=W[i][1]-.15
+        else:
+            c,_,tre=cum.partition('+'); q=_chu(c); n=len(q)
+            j=next((j for j in range(i,len(W)-n+1) if [w[0] for w in W[j:j+n]]==q),None)
+            if j is None: raise SystemExit(f'Không thấy cụm chữ “{c}” (sau chữ thứ {i}) trong lời kể')
+            i=j+1; t0=(W[j+n-1][2]+float(tre)) if tre else W[j][1]-.12
+        if not ra: t0=0
+        elif t0-ra[-1][0]<.75: continue
+        ra.append((t0,f))
+    while len(ra)>1 and M.tong-ra[-1][0]<.75: ra.pop()
+    r=[]
+    for (a,f),(b,_) in zip(ra,ra[1:]+[(M.tong,None)]):
+        if b-a>5.4:
+            moc=[w[1]-.1 for w in W if a+2.0<w[1]<b-1.8]
+            if moc:
+                m=min(moc,key=lambda x:abs(x-(a+b)/2)); r+=[(a,f),(m,_phong(f,a,1.16))]; continue
+        r.append((a,f))
+    out=[]
+    for a,f in r:
+        k=max([k for k in dau_ if dau_[k][0]<=a+.6] or [0])
+        out.append((a,f,f.amb or AMB_CUA(f.bg),NH[k]))
+    return out
+# tiếng động theo nhãn [SFX] của kịch bản: (tệp, to, lệch trái/phải, giây so với đầu câu)
+SFX_={'mèo gào':[('meo_gao',.15,-.2,-1.35)],'ngoáy trầu cạch cạch':[('ngoay_trau',.17,0,-1.1),('ngoay_trau',.14,0,.9)],'ngoáy trầu':[('ngoay_trau',.17,0,-1.1)],
+ 'vật kim loại lăn':[('thau',.07,.3,-.9),('thau',.04,.4,-.5)],'cuốc đất':[('cuoc',.15,-.1,-1.4),('cuoc',.13,-.1,-.6)],'mèo gừ':[('meo_gu',.11,0,-1.2)],
+ 'gỗ giường kẽo kẹt':[('ket',.13,-.2,-1.0)],'vỏ trứng nứt':[('nut_co',.14,0,-.5)],'chó tru':[('cho',.09,.5,-1.5)],'cào vải sột soạt':[('sot',.13,.2,-1.0),('sot',.11,.2,-.4)],
+ 'hơi thở':[('tho_so',.09,.3,-1.3)],'móng cào vách':[('sot',.14,-.7,-1.5),('sot',.14,0,-.9),('sot',.14,.7,-.3)],'tim đập':[('tim',.17,0,-1.4),('tim',.19,0,-.7)],
+ 'gõ chiếu':[('go',.08,0,-.7),('go',.08,0,-.3)],'hít hơi dài':[('hit',.17,0,-1.3)],'gậy gõ cửa':[('go',.15,0,-1.4),('go',.15,0,-1.0),('go',.15,0,-.6)],
+ 'trống mõ xa':[('mo',.08,.4,-1.3),('mo',.08,.4,-.8),('mo',.08,.4,-.3)],'vỗ hai cái':[('go_khe',.14,0,-.9),('go_khe',.14,0,-.45)],'ngáy khẽ':[('ngay',.11,0,-1.3),('ngay',.09,0,2.6)],
+ 'gỗ gãy':[('tre_ket',.19,.2,-1.0),('nut_co',.16,.2,-.45)],'sấm':[('sam',.2,.2,-1.2)],'lược sừng chải tóc':[('sot',.11,0,-1.1),('sot',.09,0,-.5)],'then gỗ kéo':[('tre_ket',.16,0,-1.3)],
+ 'gõ chậu thau dồn':[('thau',.17,0,-1.5),('thau',.17,0,-1.15),('thau',.18,0,-.8),('thau',.18,0,-.45),('thau',.19,0,-.12)],'vải quật':[('vai',.18,0,-.8)],
+ 'cuốc chạm sành':[('cuoc',.13,0,-1.0),('go',.14,0,-.45)],'chum sành vỡ':[('sanh',.2,0,-1.2)],'giường gỗ kẽo kẹt':[('ket',.13,0,-1.1)],'đèn phụt tắt':[('tat',.14,0,-.5)],
+ 'gà gáy':[('ga',.13,.3,-1.5)],'mưa đổ mạnh':[('mua_hien',.16,0,-1.5)],'diêm xòe':[('diem',.16,0,-.8)],'ngói rơi vỡ':[('sanh',.11,-.3,-.9)],'tiếng ru xa':[],
+ 'cổ kêu răng rắc':[('nut_co',.17,0,-.9),('nut_co',.15,0,-.45)],'giọt nước':[('giot',.2,0,-.7)],'nắp gỗ đóng':[('go',.2,0,-.8),('tum',.14,0,-.75)],
+ 'đập thình thình':[('tum',.17,0,-1.3),('tum',.17,0,-.8),('tum',.18,0,-.3)],'gõ quan tài':[('go_khe',.16,0,-1.5),('go_khe',.16,0,-1.1)],'ho sặc':[('ho',.15,.2,-1.2)],
+ 'cối đá đặt xuống':[('tum',.2,0,-.9)],'im bặt':[],'trống đám ma chậm':[('trong_ma',.11,0,-1.6),('trong_ma',.09,0,2.6)],'mưa rơi':[('mua_hien',.09,0,-1.4)],'then gỗ':[('tre_ket',.14,0,-1.0)],
+ 'hơi thở lạnh':[('tho_so',.11,-.3,-1.3)],'móng cào gỗ':[('sot',.15,0,-1.4),('sot',.13,0,-.8)],'vỡ lớp niêm':[('nut_co',.17,0,-.8)],
+ 'gõ nan tre':[('go_khe',.13,0,-.9),('sot',.1,0,-.4)],'tiếng guốc':[('buoc',.1,.4,-1.3),('buoc',.1,.4,-.7)],'gà gáy xa':[('ga',.06,.5,-1.3)]}
 def lam(so,toi=None):
     LOI,SC,NH,SFX,cuoi=doc_doan(so,toi)
     def _dau(M):
@@ -182,10 +223,16 @@ def lam(so,toi=None):
     def canh_(M):
         from canh_cau import CAU
         if so not in CAU: raise SystemExit(f'Đoạn {so} chưa có góc máy trong canh_cau')
-        return _theo_cau(M,CAU[so],SC,NH,_dau(M))
+        return _theo_cau(M,CAU[so],SC,NH,LOI,_dau(M))
     def tieng(M):
         r=[]
         from canh_cau import TIENG
+        if so not in (1,2):   # đoạn 1-2 khai tiếng tay; các đoạn sau lấy theo nhãn [SFX]
+            d=_dau(M)
+            for k,ds in SFX:
+                for ten_sfx in ds:
+                    if ten_sfx not in SFX_: print('  chưa có tiếng cho nhãn SFX:',ten_sfx)
+                    r+=[(ten,d[k][0]+lech,to,lr) for ten,to,lr,lech in SFX_.get(ten_sfx,[]) if k in d]
         if so in TIENG:
             import json; from nap import RA
             W=[(w,b_) for v,c,b_,k in json.load(open(RA+'/dong.json'))['tu'] for w in _chu(c)]

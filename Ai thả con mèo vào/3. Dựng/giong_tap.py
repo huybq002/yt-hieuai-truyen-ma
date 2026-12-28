@@ -18,14 +18,16 @@ def chuan(y,db=-20):
 def hai_lop(y):   # cái xác: hai giọng chồng nhau (một gần, một trầm sâu)
     a=loc(y,f'rubberband=pitch={2**(-1/12):.4f}:tempo=0.8:formant=preserved'); b=loc(y,f'rubberband=pitch={2**(-9/12):.4f}:tempo=0.8'); n=min(len(a),len(b))
     return loc(chuan(a[:n])+chuan(b[:n],-27),'aecho=0.8:0.7:30:0.25')
-XU=dict(KE=lambda y:y,XAC=hai_lop,BA=chinh(-2.5,.82),ME=chinh(0,.82),LOC=chinh(-1,.84),CU=chinh(-2,.82),KHANG=chinh(0,.86))
+XU=dict(KE=lambda y:y,XAC=hai_lop,BA=chinh(-2.5,.82),ME=chinh(0,.82),LOC=chinh(-1,.84),CU=chinh(-2,.82),KHANG=chinh(0,.86),HOI=chinh(0,.86),KHIENG=chinh(0,.9))
+def nhai(nua,nhip): return lambda y:loc(y,f'rubberband=pitch={2**(nua/12):.4f}:tempo={nhip}:formant=preserved,aecho=0.8:0.75:45:0.22')   # giống thật, chỉ vang nhẹ
+XU.update(XAC_BA=nhai(-2.5,.82),XAC_ME=nhai(0,.82),XAC_LOC=nhai(-1,.84),XAC_CU=nhai(-2,.82))
 chu=lambda s:re.findall(r'\w+',s.lower())
 def doc(v,s):
     """đọc nhiều lần, giữ bản mà SAU khi xử lý theo vai máy vẫn nghe đúng chữ nhất → trả tiếng đã xử lý"""
     giong=tap.VAI[v]['giong']; f=CHON/(hashlib.sha1(f'xl|{v}|{giong}|{s}'.encode()).hexdigest()+'.wav')
     if f.exists(): return XU[v](sf.read(f,dtype='float32')[0])
     best=(-1,None,'')
-    for k in range(14):
+    for k in range(7):
         y=gv.cat_lang(np.asarray(tts.infer(text=s,voice=tts.get_preset_voice(giong)),dtype=np.float32),SR); z=XU[v](y)
         y16=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-f','f32le','-ar','16000','-ac','1','-'],input=z.astype(np.float32).tobytes(),capture_output=True,check=True).stdout,np.float32).copy()
         seg,_=wm.transcribe(y16,language='vi',beam_size=5,condition_on_previous_text=False)

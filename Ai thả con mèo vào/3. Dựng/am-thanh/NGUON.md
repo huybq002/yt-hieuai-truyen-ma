@@ -14,5 +14,13 @@
 | giat.ogg | https://freesound.org/s/430977/ | Big impact.wav | AudioPapkin | 0–2,6 giây, lọc bớt chói |
 | tho_so.ogg | https://freesound.org/s/434548/ | Scared Breathing 2.flac | TheCurlyOne | 0,3–3,3 giây |
 | nut_co.ogg | https://freesound.org/s/164472/ | Crack of branch 3.wav | Adam_N | cả đoạn, làm trầm |
+| diem.ogg | https://freesound.org/s/423809/ | Match strike 01 | scalywhale | 0–1.0 giây |
+| ngay.ogg | https://freesound.org/s/432996/ | Male Snore 2.wav | mattyharm | 0.3–3.9 giây |
+| hit.ogg | https://freesound.org/s/394732/ | inhale | inseedee | 0.25–2.2 giây |
+| cuoc.ogg | https://freesound.org/s/386145/ | Forge - Adding coal shortest | ldezem | 0–0.8 giây |
+| sanh.ogg | https://freesound.org/s/194685/ | BreakingVase01.wav | kingsrow | 0.35–1.9 giây |
+| ga.ogg | https://freesound.org/s/268018/ | Rooster - single cry.wav | luckylittleraven | 0.7–2.8 giây |
+| thau.ogg | https://freesound.org/s/257938/ | Tin Pan Hit.wav | Kane53126 | 0–0.6 giây |
+| trong_ma.ogg | https://freesound.org/s/232335/ | Slow Drum Loop | Leifgreen | 0–4.0 giây |
 
 Nhạc nền, tiếng tim (tim.ogg): tự tổng hợp.

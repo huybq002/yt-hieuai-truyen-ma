@@ -1,0 +1,4 @@
+"""Đoạn 5 – Chú Lộc và cái hũ."""
+from dao_dien import lam,AMB_THEM
+LOI,canh,tieng,ma=lam(5)
+MO_DEN=False; TAT_DEN=False; DUOI=.6

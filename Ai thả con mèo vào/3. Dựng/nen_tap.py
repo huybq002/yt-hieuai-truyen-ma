@@ -109,4 +109,99 @@ def hien():
     return xong(s,.16,.66)
 def hien_mo(): d,s=hien(); return blur(d,s,11,'translate(960,540) scale(1.7) translate(-960,-520)')
 def toi(): return xong(rect(0,0,W,H,'#030203'),.12,.2)
-N=dict(buong=buong,buong_mo=buong_mo,gam=gam,cua=cua,lang=lang,hien=hien,hien_mo=hien_mo,toi=toi)
+def troi(a,b,i='g_t'): return f'<linearGradient id="{i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient>'+rect(0,0,W,H,f'url(#{i})')
+def bui_tre(seed,y=640,mau='#26342C',n=17): 
+    R=random.Random(seed); return ''.join(el(x,y+R.randint(-40,40),R.randint(90,180),R.randint(90,170),mau,0,'opacity=".92" filter="url(#r_mo9)"') for x in range(-60,2000,int(2040/n)))
+def dat_(y,mau='#3A2C24',seed=4):
+    R=random.Random(seed); return rect(0,y,W,H-y,mau)+''.join(el(R.randint(0,1920),R.randint(y+10,1070),R.randint(10,80),R.randint(3,14),R.choice(('#4A3A2E','#2A201A','#54422F')),0,'opacity=".7"') for _ in range(90))
+def san():
+    """sân đêm: hiên nhà bên trái, gốc cau, hàng rào"""
+    s=troi('#0A101E','#22304A')+bui_tre(3,600,'#101C1C')+cau(760,800,520,7)+cau(1700,800,560,8)+nha_ngoi(-500,780,900)+dat_(780,'#2A201C',5)
+    s+=el(1620,170,56,56,'#C8D4E8',0,'opacity=".7"')+lop('ls1',1620,170,700,'#4A6A9A',.35)
+    return xong(s,.2,.8)
+def san_ngay():
+    s=troi('#8FB6CC','#E8DCC0')+bui_tre(3,600,'#4A6A40')+cau(300,800,500,1)+nha_ngoi()+cau(1700,805,460,4)+dat_(792,'#8A6E54',6)
+    s+=lop('lsn',1500,160,900,'#FFD890',.4)
+    return xong(s,.12,.35)
+def ngo():
+    """ngõ làng đêm mưa: rào tre, cổng, đèn leo lét"""
+    s=troi('#0C1424','#2A3A50')+bui_tre(9,560,'#122020')+dat_(800,'#2A241F',7)
+    R=random.Random(12)
+    for x in range(-20,1960,46): s+=p(f'M{x},{600+R.randint(-20,20)} h22 v230 h-22Z','#3A2E20',5)
+    s+=p('M-10,660 H1940 V686 H-10Z M-10,760 H1940 V782 H-10Z','#4A3A26',5)
+    for x in (300,1500): s+=p(f'M{x-150},520 h36 v320 h-36Z M{x+114},520 h36 v320 h-36Z','#2E2014',8)+p(f'M{x-190},520 L{x},440 L{x+190},520Z','#3E3226',8)+rect(x-114,540,228,292,'#0A0806')
+    s+=el(900,900,500,40,'#6A8AA0',0,'opacity=".22"')+mua_nen(0,0,1920,1080,260,.3,5)
+    return xong(s,.22,.82)
+def ban():
+    """gian thờ: vách gỗ, hoành phi, ban thờ vẽ động trong cảnh"""
+    s=tuong_voi('#3E3226',31,880)+xa_ngang(50)+cot(260)+cot(1660)
+    s+=p('M560,130 H1360 V250 H560Z','#4A1E14',10)+''.join(el(x,190,44,34,'#B08A34',0,'opacity=".8"') for x in (760,960,1160))
+    s+=p('M440,200 H510 V760 H440Z M1410,200 H1480 V760 H1410Z','#4A1E14',8)+''.join(el(x,y,18,22,'#B08A34',0,'opacity=".7"') for x in (475,1445) for y in range(270,720,90))
+    s+=nen_gach(880,17)+lop('lbn',960,600,800,'#C8701E',.3)+rect(0,0,W,H,'#05040A','opacity=".2"')
+    return xong(s,.18,.72)
+def xa():
+    """dưới mái: rui mè, ngói, một cây xà to ngang giữa khung"""
+    s=rect(0,0,W,H,'#140E0C')
+    for r in range(8):
+        y=r*56-10; s+=''.join(p(f'M{x+(r%2)*44},{y} h84 v46 q-42,26 -84,0Z','#3A1E18',4) for x in range(-60,1960,88))
+    s+=''.join(p(f'M{x},-20 h40 L{x+120},520 h-40Z','#2A180E',7) for x in range(-100,2000,330))
+    s+=rect(0,470,W,610,'#1A1410')
+    s+=p('M-10,760 H1930 V900 H-10Z','#3A2416',11)+ln('M0,792 q500,26 960,-4 t960,6',c='#54341E',w=10)+ln('M200,850 h500 M1100,838 h600',c='#22140A',w=6)
+    s+=cot(150,90,760)+cot(1780,90,760)+lop('lx',960,1080,900,'#A85A18',.4)+rect(0,0,W,H,'#04040A','opacity=".18"')
+    return xong(s,.2,.85)
+def mai():
+    """nhìn lên mái ngói thủng một lỗ thấy trời chì"""
+    s=rect(0,0,W,H,'#140E0C')
+    for r in range(19):
+        y=r*60-20; s+=''.join(p(f'M{x+(r%2)*48},{y} h92 v48 q-46,30 -92,0Z','#4A261C',4) for x in range(-70,1960,96))
+    s+=p('M720,300 L900,260 L960,300 L1140,270 L1220,420 L1180,620 L1050,700 L820,660 L690,540 L760,440Z','#8E98A4',12)+el(900,400,200,70,'#A8B2BC',0,'opacity=".7" filter="url(#r_mo30)"')+el(1060,560,180,60,'#6E7884',0,'opacity=".7" filter="url(#r_mo30)"')
+    s+=''.join(p(f'M{x},-20 h54 v1120 h-54Z','#2E1B0E',8) for x in (420,1420))+rect(0,0,W,H,'#04040A','opacity=".14"')
+    return xong(s,.18,.75)
+def leu():
+    """lều bạc: phên tối, đèn treo"""
+    s=tuong_voi('#241C14',51,1080)+''.join(ln(f'M{x},0 V760',c='#120C08',w=9) for x in range(40,1920,120))+''.join(ln(f'M0,{y} H1920',c='#3A2C1C',w=12) for y in (120,420,700))
+    s+=cot(160,60,800)+cot(1760,60,800)+dat_(780,'#1E1610',8)+lop('lle',960,240,900,'#E8952E',.35)
+    return xong(s,.22,.85)
+def dong():
+    """đường làng qua đồng, sau mưa có nắng"""
+    s=troi('#9AB8C8','#E8E0C8')+bui_tre(13,520,'#4A6A48',23)+rect(0,600,W,480,'#5E7A3A')+''.join(ln(f'M{-200+k*130},1080 L{700+k*30},600',c='#4A6230',w=5) for k in range(18))
+    s+=p('M780,600 H1140 L1720,1090 H200Z','#8A6E50',8)+el(900,900,160,20,'#A8C0CC',0,'opacity=".6"')+el(1200,1010,200,24,'#A8C0CC',0,'opacity=".6"')+cau(260,620,260,3)+cau(1660,615,240,4)
+    s+=lop('ldg',400,150,900,'#FFD890',.4)
+    return xong(s,.12,.35)
+def dong_mo():
+    d,s=dong(); return blur(d,s,9,'translate(960,540) scale(1.5) translate(-960,-520)')
+def mo():
+    """nghĩa địa đồng làng buổi chiều"""
+    s=troi('#4A4660','#C8906A')+bui_tre(19,620,'#2A3A30',21)+rect(0,680,W,400,'#3E4A2A')
+    R=random.Random(23)
+    s+=''.join(p(f'M{(x:=R.randint(60,1860))-90},{(y:=R.randint(700,800))} Q{x},{y-80} {x+90},{y}Z','#4E4A30',6) for _ in range(9))
+    s+=''.join(ln(f'M{(x:=R.randint(0,1920))},{(y:=R.randint(720,1070))} q{R.randint(-10,10)},-20 {R.randint(-22,22)},-38',c='#6A7A40',w=5) for _ in range(160))
+    s+=lop('lmo',1500,560,900,'#E8833A',.35)
+    return xong(s,.2,.6)
+def de():
+    s=troi('#7A8E9E','#D8D0BC')+rect(0,640,W,440,'#7E96A0')+''.join(ln(f'M{x},{y} h90',c='#C0D4D8',w=4) for y in (680,720,770) for x in range(-40,1960,240))
+    s+=bui_tre(27,600,'#3E5A44',25)+p('M-20,830 Q960,760 1940,830 V1090 H-20Z','#6A7A3A',9)+p('M-20,880 Q960,815 1940,880 V960 Q960,895 -20,960Z','#8A6E50',7)
+    return xong(s,.14,.45)
+def chuong():
+    """chuồng lợn: rào gỗ, máng cám"""
+    s=troi('#0E1220','#26303C')+bui_tre(33,520,'#142020')+dat_(780,'#241A14',9)
+    s+=p('M300,300 L960,150 L1620,300Z','#4A3E28',9)+''.join(ln(f'M{x},295 l40,-60',c='#2E2416',w=5) for x in range(340,1600,60))+p('M340,290 h50 v560 h-50Z M1530,290 h50 v560 h-50Z','#2E2014',8)
+    for x in range(380,1540,120): s+=p(f'M{x},620 h40 v230 h-40Z','#4A3420',7)
+    s+=p('M360,660 H1560 V700 H360Z','#5A4028',7)+lop('lch',1700,300,800,'#4A6A9A',.3)
+    return xong(s,.22,.82)
+def tranh():
+    """nhà tranh trong chuyện cũ: vách đất, xà tre"""
+    s=tuong_voi('#6A5436',61,860)+''.join(ln(f'M0,{y} H1920',c='#4A3820',w=14) for y in (70,120))+''.join(ln(f'M{x},0 V860',c='#4A3820',w=20) for x in (230,960,1690))
+    s+=dat_(860,'#4A3622',10)+lop('ltr',960,500,800,'#E8A83A',.25)+rect(0,0,W,H,'#3A2A10','opacity=".22"')
+    return xong(s,.34,.85)
+def bep():
+    s=tuong_voi('#2E241C',71,880)+xa_ngang(60)+dat_(880,'#241A14',11)+p('M380,900 C380,760 520,720 620,760 L640,900Z','#4A2E1E',9)+p('M760,900 C760,760 900,720 1000,760 L1020,900Z','#4A2E1E',9)
+    s+=el(700,880,150,30,'#E86A1E',0,'opacity=".8" filter="url(#r_mo9)"')+el(700,892,170,30,'#8A8078',6)+lop('lbe',700,850,800,'#E86A1E',.4)+rect(0,0,W,H,'#05040A','opacity=".22"')
+    return xong(s,.2,.8)
+def ngoai_cua():
+    """ngoài cửa nhìn vào: cánh cửa đóng, hiên, mưa đêm"""
+    s=tuong_voi('#2E2A26',81,900)+p('M640,160 H1280 V900 H640Z','#3E2816',11)+''.join(ln(f'M{x},170 V890',c='#26160B',w=7) for x in range(720,1280,80))+ln('M960,168 V896',c='#120A05',w=12)
+    s+=cot(420,70,930)+cot(1500,70,930)+xa_ngang(60)+nen_gach(900,19)+mua_nen(0,0,1920,1080,240,.35,15)+rect(0,0,W,H,'#0A1224','opacity=".3"')
+    return xong(s,.2,.78)
+def nong(): return xong(rect(0,0,W,H,'#1A0C08')+lop('ln0',960,620,900,'#C86A1E',.45),.3,.8)
+N=dict(san=san,san_ngay=san_ngay,ngo=ngo,ban=ban,xa=xa,mai=mai,leu=leu,dong=dong,dong_mo=dong_mo,mo=mo,de=de,chuong=chuong,tranh=tranh,bep=bep,ngoai_cua=ngoai_cua,nong=nong,buong=buong,buong_mo=buong_mo,gam=gam,cua=cua,lang=lang,hien=hien,hien_mo=hien_mo,toi=toi)

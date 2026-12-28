@@ -19,7 +19,7 @@ def toc_sau():
     s+=el(118,82,50,46,'url(#h_toc)',8)+_n('M96,62 C132,54 156,86 134,108 C118,120 100,104 108,90 C116,80 132,88 126,98','#6E6A62',5)
     s+=''.join(_n(f'M{x},-182 C{x*1.5:.0f},-120 {x*1.6:.0f},-30 {x*1.35:.0f},80','#7E7A70',3,.7) for x in (-70,-44,48,74))
     return s
-def dau(xac=True,mo=.2,fx=0.0,liec=0.0,xoa=True):
+def dau(xac=True,mo=.2,fx=0.0,liec=0.0,xoa=True,mat_mo=False,miem=False):
     """mo: độ há miệng 0…1; fx: lệch nét mặt (quay đầu); liec: lệch con ngươi; xoa: vài lọn tóc rũ trước mặt (xác)"""
     da='url(#h_xac)' if xac else 'url(#h_song)'; toi='#4A524C' if xac else '#8A5A40'; cam=150+(mo*44 if xac else mo*14)
     s=toc_sau()
@@ -39,6 +39,11 @@ def dau(xac=True,mo=.2,fx=0.0,liec=0.0,xoa=True):
             s+=f'<circle cx="{x+liec-sx*2}" cy="{y-1}" r="9.5" fill="#6E7A70"/><circle cx="{x+liec-sx*2}" cy="{y-1}" r="4.6" fill="#0A0606"/><circle cx="{x+liec-sx*2-3}" cy="{y-5}" r="2.2" fill="#fff"/>'
             s+=_n(f'M{x-32},{y-28} Q{x},{y-46} {x+32},{y-30}',toi,5,.8)+_n(f'M{x-22},{y+34} Q{x},{y+44} {x+24},{y+32}',toi,4,.75)
             s+=_n(f'M{x-sx*22},{-72} Q{x},{-82} {x+sx*30},{-66}','#B9B6AC',7)
+        elif mat_mo:   # bà sống, mắt mở
+            s+=f'<path d="M{x-27},{y} Q{x},{y-21} {x+27},{y} Q{x},{y+17} {x-27},{y}Z" fill="#EFE4D0" stroke="{K}" stroke-width="4.5" stroke-linejoin="round"/>'
+            s+=f'<circle cx="{x+liec-sx*2}" cy="{y-1}" r="10" fill="#3A2416"/><circle cx="{x+liec-sx*2-3}" cy="{y-5}" r="3" fill="#fff"/>'
+            s+=_n(f'M{x-29},{y-3} Q{x},{y-27} {x+29},{y-3}',K,6)+_n(f'M{x-20},{y+20} Q{x},{y+27} {x+20},{y+18}',toi,3.5,.7)
+            s+=_n(f'M{x+sx*34},{y-6} l{sx*18},-8 M{x+sx*35},{y+5} l{sx*20},2',toi,3.5,.85)+_n(f'M{x-28},{-64} Q{x},{-76} {x+28},{-62}','#C8C4BA',7)
         else:
             s+=_n(f'M{x-26},{y+2} Q{x},{y-20} {x+26},{y+2}',K,7)+_n(f'M{x-20},{y+16} Q{x},{y+22} {x+20},{y+14}',toi,3.5,.7)
             s+=_n(f'M{x+sx*34},{y-6} l{sx*18},-8 M{x+sx*35},{y+5} l{sx*20},2 M{x+sx*32},{y+15} l{sx*16},10',toi,3.5,.85)
@@ -54,6 +59,10 @@ def dau(xac=True,mo=.2,fx=0.0,liec=0.0,xoa=True):
             s+=_n(f'M{-26+m},{y0+h-7} Q{m},{y0+h+1} {26+m},{y0+h-7}','#6A2A30',9)
             s+=''.join(f'<rect x="{x-5.5+m}" y="{y0+h-20-(abs(x)*.22)}" width="11" height="15" rx="4" fill="#0E0A0A" stroke="#6E6068" stroke-width="1.6"/>' for x in (-18,-6,6,18))
         s+=_n(f'M{-20+m},{y0+h+16} Q{m},{y0+h+22} {20+m},{y0+h+16}',toi,3,.7)
+    elif miem:   # bà sống, không cười
+        y0=72; h=6+mo*26
+        s+=f'<path d="M{-32+m},{y0} Q{m},{y0-10} {32+m},{y0} Q{m},{y0+h} {-32+m},{y0}Z" fill="#1A070A" stroke="#8A4A40" stroke-width="7" stroke-linejoin="round"/>'
+        s+=_n(f'M{-42+m},{y0+6} q6,-8 12,-6 M{42+m},{y0+6} q-6,-8 -12,-6',toi,4)+_n(f'M{-20+m},{y0+h+14} Q{m},{y0+h+18} {20+m},{y0+h+14}',toi,3,.7)
     else:     # cười móm, răng đen bóng
         h=30+mo*30; y0=62
         s+=f'<path d="M{-52+m},{y0} Q{m},{y0+12} {52+m},{y0} C{42+m},{y0+h*.9} {20+m},{y0+h+8} {m},{y0+h+8} C{-20+m},{y0+h+8} {-42+m},{y0+h*.9} {-52+m},{y0}Z" fill="#1A070A" stroke="#7A3A34" stroke-width="7" stroke-linejoin="round"/>'
@@ -80,9 +89,9 @@ def than(xac=True):
         s+=p('M-68,222 C-148,234 -212,286 -232,380 L-258,660 L258,660 L232,380 C212,286 148,234 68,222 Q0,286 -68,222Z','#5B3A28',9)
         s+=_n('M-68,222 Q0,300 68,222','#3A2519',16)+_n('M0,268 V660','#3A2519',9)+''.join(el(14,y,10,9,'#C9B48A',4) for y in (316,396,476))+_n('M-190,330 q40,80 20,220 M190,330 q-40,80 -20,220','#3A2519',8)
     return s
-def ba(x,y,sc,xac=True,mo=.2,fx=0.0,liec=0.0,xoay=0.0,xoa=True,than_=True):
+def ba(x,y,sc,xac=True,mo=.2,fx=0.0,liec=0.0,xoay=0.0,xoa=True,than_=True,mat_mo=False,miem=False):
     """(x,y) = sống mũi"""
-    return HD+f'<g transform="translate({x:.1f},{y:.1f}) scale({sc:.3f})">'+(than(xac) if than_ else '')+f'<g transform="rotate({xoay:.2f} 0 150)">{dau(xac,mo,fx,liec,xoa)}</g></g>'
+    return HD+f'<g transform="translate({x:.1f},{y:.1f}) scale({sc:.3f})">'+(than(xac) if than_ else '')+f'<g transform="rotate({xoay:.2f} 0 150)">{dau(xac,mo,fx,liec,xoa,mat_mo,miem)}</g></g>'
 
 # ---------- TẤM VẢI LIỆM ----------
 VAI_D='M0,-222 C92,-224 134,-150 132,-62 C130,0 118,50 138,116 C236,150 330,236 366,372 L450,700 L-450,700 L-366,372 C-330,236 -236,150 -138,116 C-118,50 -130,0 -132,-62 C-134,-150 -92,-224 0,-222Z'
@@ -150,24 +159,53 @@ def tay_ngoay(t,danh=()):
     else: day=80*min(abs(t-d) for d in danh)/.2
     da='#C99470'; ao='#5B3A28'
     s=el(940,1010,330,46,'#000',0,'opacity=".4"')
-    s+=canh_tay((120,1280),(360,930),(760,760),da,ao,6.4)          # tay trái ôm ống
     # ống đồng
     s+=p('M830,600 C826,720 836,880 856,930 Q950,968 1044,930 C1064,880 1074,720 1070,600Z','#A87E34',11)+el(950,600,120,34,'#3A2408',11)+el(950,600,82,20,'#6E2A20',0)
     s+=_n('M862,650 C864,760 872,860 884,912','#E8C46A',16,.85)+_n('M1036,660 C1036,760 1030,850 1022,904','#6E4E1A',20,.8)+_n('M838,690 Q950,730 1062,690 M852,868 Q950,904 1048,868','#5E4214',8)
-    s+=ban_om(862,772,1.25,da,lat=True,xoay=8)
+    s+=ban_om(862,772,1.25,da,lat=True,xoay=8,tu=(120,1280),khuyu=(360,930),ao=ao)
     y=360+day*1.6
     s+=p(f'M934,{y} H970 L962,{y+250} Q952,{y+266} 942,{y+250}Z','#7A6A58',8)+el(952,y,30,18,'#9A8A72',7)
-    s+=canh_tay((1960,1200),(1500,820),(1112,y+70),da,ao,6.0)        # tay phải cầm chìa
-    s+=p(f'M{1090},{y+44} C{1040},{y+30} {970},{y+44} {930},{y+62} C{916},{y+84} {934},{y+100} {956},{y+94} C{1000},{y+80} {1050},{y+84} {1096},{y+92}Z',da,7)+el(946,y+80,12,9,'#E6C0A0',3)
+    s+=ban_om(1030,y+76,1.3,da,xoay=8,tu=(1960,1200),khuyu=(1560,760),ao=ao)        # tay phải cầm chìa
     return s
 def cot_truoc(x=1190,w=150):
     s=p(f'M{x-w/2},-20 H{x+w/2} V1100 H{x-w/2}Z','#3A2416',11)+_n(f'M{x-w/4},40 C{x-w/4-8},400 {x-w/4+10},760 {x-w/4},1060','#54341E',10)+_n(f'M{x+w/5},120 q10,240 -4,520','#22140A',6)
     return s
-def ban_om(x,y,sc=1.0,da='#D9A67E',lat=False,xoay=0):
-    """một bàn tay liền khối ôm vòng: gốc ở cổ tay, ngón hướng sang trái (lat=True: sang phải); chỉ có khe ngắn ở đầu ngón"""
-    s=p('M76,-66 C40,-92 -40,-100 -92,-80 C-116,-68 -108,-46 -84,-44 C-122,-40 -126,-8 -96,-2 C-124,4 -120,34 -90,36 C-110,46 -100,70 -72,68 C-20,74 40,84 82,60Z',da,7)
-    s+=_n('M-84,-44 q24,-3 40,4 M-96,-2 q26,-1 42,6 M-90,36 q22,0 36,7','#8A5A40',5,.9)
-    return f'<g transform="translate({x},{y}) rotate({xoay}) scale({-sc if lat else sc},{sc})">{s}</g>'
+def ban_om(x,y,sc=1.0,da='#D9A67E',lat=False,xoay=0,tu=None,khuyu=None,ao=None):
+    """bàn tay nắm tròn mập liền cánh tay: ngón ngắn bo tròn hướng sang trái (lat=True: sang phải).
+    tu = điểm vai (ngoài khung), khuyu = điểm khuỷu; bỏ trống thì cánh tay tự đi ra mép khung"""
+    k=sc*.76
+    long_='M132,4 C132,-46 92,-74 34,-72 C-30,-76 -64,-44 -60,4 C-60,54 -16,82 40,78 C96,76 132,50 132,4Z'
+    ban=ron._ong('M40,4 L40,4',164,K)+p(long_,K,16)
+    for (x1,y1),(x2,y2),w in (((64,-44),(-6,-84),42),((-10,-44),(-82,-44),36),((-14,-12),(-104,-8),38),((-14,24),(-98,30),38),((-8,56),(-72,60),34)):
+        d=f'M{x1},{y1} L{x2},{y2}'; ban+=ron._ong(d,w+15,K)+ron._ong(d,w,da)
+    ban+=f'<path d="{long_}" fill="{da}"/>'+_n('M-48,-28 q18,-3 30,2 M-52,6 q18,-2 32,3 M-44,40 q16,0 28,5',K,6,.85)+_n('M62,-58 q30,8 44,34','#FFF',9,.22)
+    sx=-k if lat else k; c,si=math.cos(math.radians(xoay)),math.sin(math.radians(xoay))
+    F=lambda lx,ly:(x+c*sx*lx-si*k*ly, y+si*sx*lx+c*k*ly)
+    W=F(96,4); W2=F(196,4); dn=math.hypot(W2[0]-W[0],W2[1]-W[1]) or 1; d=((W2[0]-W[0])/dn,(W2[1]-W[1])/dn)
+    return ong_tay(W,d,k,da,ao,tu,khuyu)+f'<g transform="translate({x},{y}) rotate({xoay}) scale({sx},{k})">{ban}</g>'
+def ong_tay(W,d,sc,da,ao=None,tu=None,khuyu=None,w=52,vien=6.4):
+    """ống tay áo như ống cao su, to đều, cong mềm từ cổ tay W (hướng d đi ra khỏi bàn tay) tới vai"""
+    if ao is None: ao={'#A2A89A':'#CBC7BA','#C99470':'#5B3A28','#D2A07C':'#5B3A28','#DDB394':'#5E4A56','#C28C66':'#3E4A48','#D2A880':'#46403A','#B9AE98':'#5B3A28'}.get(da,'#4C3B2C')
+    if tu is None:
+        tu=(W[0]+d[0]*800,-350) if d[1]<-.35 else (W[0]+d[0]*760,1450)
+    vx,vy=tu[0]-W[0],tu[1]-W[1]; L=math.hypot(vx,vy) or 1
+    ex,ey=d
+    if (ex*vx+ey*vy)/L<0:
+        ex,ey=ex+1.6*vx/L,ey+1.6*vy/L; m=math.hypot(ex,ey) or 1; ex,ey=ex/m,ey/m
+    l1=min(300*sc,L*.45)
+    P0=W; P1=(W[0]+ex*l1,W[1]+ey*l1)
+    P2=khuyu if khuyu else (W[0]+vx*.55+ex*l1*.5, W[1]+vy*.55+ey*l1*.5)
+    P3=tu; r=max(w*sc,44); N=28; sang=[]; toi=[]
+    for i in range(2,N-1):
+        t=i/N; u=1-t
+        qx=u**3*P0[0]+3*u*u*t*P1[0]+3*u*t*t*P2[0]+t**3*P3[0]; qy=u**3*P0[1]+3*u*u*t*P1[1]+3*u*t*t*P2[1]+t**3*P3[1]
+        gx=3*u*u*(P1[0]-P0[0])+6*u*t*(P2[0]-P1[0])+3*t*t*(P3[0]-P2[0]); gy=3*u*u*(P1[1]-P0[1])+6*u*t*(P2[1]-P1[1])+3*t*t*(P3[1]-P2[1])
+        g=math.hypot(gx,gy) or 1; nx,ny=-gy/g,gx/g
+        if ny>0 or (ny==0 and nx>0): nx,ny=-nx,-ny
+        sang.append(f'{qx+nx*r*.45:.1f},{qy+ny*r*.45:.1f}'); toi.append(f'{qx-nx*r*.5:.1f},{qy-ny*r*.5:.1f}')
+    duong=f'M{P0[0]:.1f},{P0[1]:.1f} C{P1[0]:.1f},{P1[1]:.1f} {P2[0]:.1f},{P2[1]:.1f} {P3[0]:.1f},{P3[1]:.1f}'
+    v=max(9,vien*sc+3)
+    return (ron._ong(duong,2*r+2*v*.75,K)+ron._ong(duong,2*r,ao)+ron._ong('M'+' L'.join(toi),r*.6,'#000',.16)+ron._ong('M'+' L'.join(sang),r*.24,'#FFF',.2))
 def chop_trang(u,moc=(.25,.45),o=.55):
     a=max([0]+[1-abs(u-m)/.09 for m in moc])
     return f'<rect width="1920" height="1080" fill="#C8D8F0" opacity="{o*a:.3f}" style="mix-blend-mode:screen"/>' if a>0 else ''
