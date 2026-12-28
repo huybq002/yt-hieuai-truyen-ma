@@ -19,20 +19,24 @@ def mau(ls,m): return f'<g filter="url(#f_{ls})">{m}</g>'
 def mau(ls,m): return f'<g filter="url(#f_{ls})">{m}</g>'
 
 def bia_A():
-    """cái xác ngồi dậy mở trừng mắt, con mèo đen mắt xanh ngồi ngay phía trước"""
-    s=anh('buong',-60,1.1,7)+'<rect width="1920" height="1080" fill="#04060A" opacity=".5"/>'
-    s+=quang(1330,900,700,520,'#FF8A30',.42)+tru(330,560,600,640,.3)+quang(470,760,330,300,'#5C9AD0',.28)
-    s+=mau('lua',D.mat_xam(1380,450,3.15,mo=.6))
+    """cái xác ngồi dậy mở trừng mắt (da xám xanh, tóc bạc, đúng như trong phim), con mèo đen mắt xanh ngồi phía trước"""
+    s=anh('buong',-60,1.1,7)+'<rect width="1920" height="1080" fill="#02050A" opacity=".6"/>'
+    s+=quang(1390,470,640,620,'#4FA89A',.42)+tru(1390,620,420,520,.35)+quang(520,760,400,360,'#FF8A30',.55)
+    s+=D.mat_xam(1390,450,3.15,mo=.6)
     s+=D.meo_ngoi(0,520,1010,2.0)
     s+=chu(560,340,'AI THẢ?',240,'#F6F0DC',44)
     s+=chu(130,95,'TRUYỆN MA DÂN GIAN',58,'#F0C46A',14,'start')
     return s
 
 def bia_B():
-    """nửa mặt bà hiền đang cười, nửa mặt cái xác"""
-    s=anh('buong_mo',-60,1.1,7)+'<rect width="1920" height="1080" fill="#02060E" opacity=".5"/>'
-    s+=quang(360,880,620,430,'#FF7A28',.5)+quang(940,330,420,520,'#5CB89A',.2)+tru(1500,560,620,700,.5)
-    s+=mau('lua',D.mat_hai_nua(620,500,4.2,0.0))
+    """nửa mặt bà hiền đang cười (ánh đèn ấm), nửa mặt cái xác (xám xanh, lạnh)"""
+    x,y,sc=620,500,4.2
+    s=anh('buong_mo',-60,1.1,7)+'<rect width="1920" height="1080" fill="#02060E" opacity=".55"/>'
+    s+=quang(260,760,560,520,'#FF7A28',.55)+quang(1000,420,460,600,'#4FA89A',.36)+tru(1500,560,620,700,.5)
+    s+=(f'<clipPath id="c_trai"><rect x="-200" y="-200" width="{x+200}" height="1500"/></clipPath><clipPath id="c_phai"><rect x="{x}" y="-200" width="2400" height="1500"/></clipPath>'
+        +'<g clip-path="url(#c_trai)">'+mau('lua',H.ba(x,y,sc,xac=False,mo=.5,xoa=False))+'</g>'
+        +'<g clip-path="url(#c_phai)">'+H.ba(x,y,sc,xac=True,mo=.4,xoa=False)+'</g>'
+        +ln(f'M{x},{y-200*sc} q14,{90*sc} -8,{190*sc} t6,{170*sc}',c='#0A0406',w=14))
     s+=chu(1440,520,'ĐỪNG',290,'#F6F0DC',46)+chu(1440,830,'THƯA!',290,'#E8362C',46)
     s+=chu(1440,190,'TRUYỆN MA DÂN GIAN',58,'#F0C46A',14)
     return s
