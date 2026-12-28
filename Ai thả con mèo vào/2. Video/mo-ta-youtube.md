@@ -52,7 +52,9 @@ Vẽ lại hoặc đổi chữ: chạy `3. Dựng/anh_bia.py`.
 | Người kể (ông Khang) | Thiện Minh |
 | Khang lúc trong truyện | Hải Đăng |
 | Bà | Quỳnh Anh |
-| Cái xác | Đoan Trang (hai lớp giọng) |
+| Cái xác | Đoan Trang (hai lớp giọng); khi nhại người thì dùng giọng người bị nhại |
 | Mẹ | Ngọc Huyền |
 | Chú Lộc | Xuân Vĩnh |
 | Cụ Khán | Phạm Tuyên |
+| Thím Hợi | Ngọc Linh |
+| Người khiêng | Quốc Tuấn |
