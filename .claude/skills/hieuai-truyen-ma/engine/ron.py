@@ -241,25 +241,31 @@ def mat_nguoi(n,so=True,quang=True,mo_mieng=None,liec=0.0,bieu=None,lech=0.0,**f
     b+=f'<clipPath id="r_cm"><path d="{MAT_MAT}"/></clipPath><g clip-path="url(#r_cm)"><rect x="-120" y="-120" width="240" height="220" fill="url(#r_bong)"/>'+_mo('M-110,-70 L110,-70 L110,-36 Q0,-58 -110,-36Z','#0A1020',.5,9)+'</g>'
     return d.replace('<g id="toc-truoc"',b+'<g id="toc-truoc"')
 # ---------- TAY MỀM ----------
+def _ong(d,w,c,o=1.0): return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w:.1f}" stroke-linecap="round" stroke-linejoin="round" opacity="{o}"/>'
+def tay_tron(da,vien=3.6):
+    """bàn tay mở kiểu hoạt hình: lòng tròn, bốn ngón ngắn bo tròn và ngón cái; gốc ở cổ tay, ngón hướng xuống"""
+    s=f'<circle cx="0" cy="12" r="{14.5+vien}" fill="{K}"/>'
+    for (x1,y1),(x2,y2),w in (((-9,8),(-21,18),10),((-9,18),(-14,34),9),((-3.5,20),(-5,39),9.4),((3.5,20),(5,39),9.4),((9,18),(13.5,33),8.6)):
+        d=f'M{x1},{y1} L{x2},{y2}'; s+=_ong(d,w+2*vien,K)+_ong(d,w,da)
+    return s+f'<circle cx="0" cy="12" r="14.5" fill="{da}"/>'
 def tay_mem(S,E,W_,da,ao,dau_=19.0,co=13.0):
-    """một cánh tay liền khối: ống áo cong mềm vai → khuỷu → cổ tay rồi bàn tay, không có đường cắt ngang"""
+    """cánh tay như ống cao su: to đều, khuỷu bo cong, không nét cắt ngang; bàn tay tròn đè lên cửa tay"""
     (sx,sy),(ex,ey),(wx,wy)=S,E,W_
     mx,my=(sx+wx)/2,(sy+wy)/2; cx,cy=ex+.6*(ex-mx),ey+.6*(ey-my)
-    N=18; L=[]; R=[]; huong=(0,1)
+    r=co*1.08; N=16; sang=[]; toi=[]; huong=(0,1)
     for i in range(N+1):
         t=i/N
         px=(1-t)**2*sx+2*(1-t)*t*cx+t*t*wx; py=(1-t)**2*sy+2*(1-t)*t*cy+t*t*wy
         dx=2*(1-t)*(cx-sx)+2*t*(wx-cx); dy=2*(1-t)*(cy-sy)+2*t*(wy-cy); d=math.hypot(dx,dy) or 1
-        nx,ny=-dy/d,dx/d; w=dau_+(co-dau_)*t+3.2*max(0,t-.72)/.28   # cửa tay loe nhẹ
-        L.append((px+nx*w,py+ny*w)); R.append((px-nx*w,py-ny*w)); huong=(dx/d,dy/d)
+        nx,ny=-dy/d,dx/d
+        if ny>0 or (ny==0 and nx>0): nx,ny=-nx,-ny   # phía đón sáng là phía trên
+        if 2<=i<=N-3: sang.append(f'{px+nx*r*.45:.1f},{py+ny*r*.45:.1f}'); toi.append(f'{px-nx*r*.5:.1f},{py-ny*r*.5:.1f}')
+        huong=(dx/d,dy/d)
     hx,hy=huong; a=math.degrees(math.atan2(hy,hx))-90
-    ban=(f'<g transform="translate({wx:.1f},{wy:.1f}) rotate({a:.1f}) scale({co/13:.2f})">'
-         +union_(['M-9,-6 C-14,4 -15,18 -8,27 C-3,33 8,33 12,25 C16,17 14,4 9,-6Z','M-8,2 C-18,6 -21,18 -16,22 C-12,25 -8,18 -6,12Z'],da,7)
-         +_net('M-2,18 q0,7 1,10 M5,18 q1,6 0,9','#7A4A38',2.2,.6)+'</g>')
-    pt=lambda q:f'{q[0]:.1f},{q[1]:.1f}'
-    ong=(f'M{pt(L[0])} '+' '.join('L'+pt(q) for q in L[1:])+f' Q{wx+hx*7:.1f},{wy+hy*7:.1f} {pt(R[-1])} '
-         +' '.join('L'+pt(q) for q in R[-2::-1])+f' Q{sx-(cx-sx)*.18:.1f},{sy-(cy-sy)*.18:.1f} {pt(L[0])}Z')
-    return ban+p(ong,ao,8)
+    d=f'M{sx:.1f},{sy:.1f} Q{cx:.1f},{cy:.1f} {wx:.1f},{wy:.1f}'
+    ong=_ong(d,2*r+7.6,K)+_ong(d,2*r,ao)+_ong('M'+' L'.join(toi),r*.62,'#000',.16)+_ong('M'+' L'.join(sang),r*.26,'#FFF',.2)
+    ban=f'<g transform="translate({wx-hx*3:.1f},{wy-hy*3:.1f}) rotate({a:.1f}) scale({-co/13 if sx<0 else co/13:.2f},{co/13:.2f})">{tay_tron(da)}</g>'
+    return ong+ban
 def union_(ds,f,w=7):
     """nhiều mảnh thành một khối: viền chung bên ngoài, bên trong không có đường ghép"""
     return ''.join(f'<path d="{d}" fill="{K}" stroke="{K}" stroke-width="{w}" stroke-linejoin="round"/>' for d in ds)+''.join(f'<path d="{d}" fill="{f}"/>' for d in ds)

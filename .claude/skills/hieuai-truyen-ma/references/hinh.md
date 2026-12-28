@@ -19,8 +19,10 @@ Các xưởng góc máy cũ (`MaHien`, `MaCan`, `dat_nguoi`, `Can`) và bảng n
 - Góc đêm dễ bị tự soi báo quá tối: thêm vệt trăng (`r_mo30`, `screen`) và quầng nhạt sau đầu ma.
 - Giọng đọc sai dấu: khai `DOC={chữ: cách viết}` trong `tap.py`. Tạo giọng xong, xoá `giong/*.chu.json` rồi `tm.py chep` để có giờ chữ thật.
 
-## Tay (người dùng bắt lỗi 27/12/2026)
-Cánh tay, khuỷu, bàn tay vẽ **liền một khối mềm**: không nét ngang cắt qua khuỷu, cổ tay, đốt ngón; không dải màu vắt ngang tay. Dùng `ron.tay_mem` / `ron.union_`. Đạo cụ cầm tay không được vẽ thêm ống áo riêng đè lên người (thành ba tay). Sau khi dựng phải phóng to cảnh có tay để xem.
+## Tay (người dùng bắt lỗi 27/12/2026; 28/12/2026 gửi clip mẫu: "tay tôi muốn nó như clip")
+- Cánh tay như **ống cao su**: to đều từ vai tới cổ tay, khuỷu bo cong, viền đậm, một vệt sáng và một vệt tối chạy dọc. Không nét ngang cắt qua khuỷu, cổ tay; không loe to về phía vai.
+- Bàn tay **tròn mập, ngón ngắn bo tròn**, nhỏ hơn đầu rõ rệt. Tay mở: lòng tròn + bốn ngón tách nhau + ngón cái. Tay nắm: khối tròn, ba nét gập ngắn. Bàn tay ma cùng kiểu, ngón dài hơn, móng là chấm tím.
+- `ron.tay_mem` đã theo kiểu này; bàn tay cận cảnh: chép `ban_om`, `ong_tay` (hinh.py) và `mong_tay` (do_vat.py) của tập "Ai thả con mèo vào". Đạo cụ cầm tay không được vẽ thêm ống áo riêng đè lên người (thành ba tay). Sau khi dựng phải phóng to cảnh có tay để xem.
 Ma, hồn không mặt dùng `ma_so.khong_mat` (gầy, tay dài, đầu trơn rạn), đừng vẽ bóng tròn trơn: trông như con ky bowling.
 
 ## Luật vẽ (kiểu cũ, chỉ để sửa các tập đã làm)
