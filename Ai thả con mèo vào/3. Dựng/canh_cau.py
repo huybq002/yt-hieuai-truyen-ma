@@ -63,7 +63,7 @@ def _ten(t,a,b):              # tên truyện, mắt mèo mở ra phía sau
 CAU[1]=[
  ('Đứa nào',S('buong_mo',_vai_day,(1.0,960,540),(1.14,960,480),amb='buong_mua')),
  ('Bà tôi tắt thở',S('buong_mo',_vai_truot,(1.02,960,540),(1.16,960,500))),
- ('Nửa đêm',S('gam',_gam,(1.0,960,560),(1.18,960,640))),
+ ('chập tối+0.35',S('gam',_gam,(1.0,960,560),(1.18,960,640))),
  ('bà ngồi dậy',S('buong',_toan_buong,(1.04,960,580),(1.2,960,600),rungm=.0)),
  ('hỏi câu ấy+0.05',S('buong_mo',_quay,(1.0,960,540),(1.08,960,480))),
  ('Khang',_khang_mat),

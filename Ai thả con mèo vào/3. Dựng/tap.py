@@ -2,10 +2,10 @@
 from vai import vai
 from nhanvat import them_nv
 TEN='Ai thả con mèo vào'            # tên truyện, hiện nhỏ dưới tên kênh
-# Giọng VieNeu (người dùng chọn 28/12/2026). Đoạn thử đổi người kể sang Xuân Vĩnh.
-# Nhịp, cao và hiệu ứng ma đã xử lý sẵn trong file giọng (giong_tap.py) nên cao=nhip=1.
+# Giọng VieNeu (người dùng chọn 28/12/2026; đã thử người kể Xuân Vĩnh rồi quay lại giọng cũ).
+# Người kể giữ Thiện Minh, đọc như các tập trước (nhip .82). Giọng nhân vật đã xử lý sẵn trong file giọng (giong_tap.py) nên cao=nhip=1.
 def _v(giong,ten=None,kg='phong'): return vai('KE',ncc='VieNeu',giong=giong,ten=ten,cao=1.0,nhip=1.0,kg=kg)
-VAI={'KE':_v('Xuân Vĩnh',None,'ke'),
+VAI={'KE':vai('KE',ncc='VieNeu',giong='Thiện Minh',ten=None,cao=1.0,nhip=.82,kg='ke'),
      'XAC':_v('Đoan Trang','CÁI XÁC','phong'),
      'BA':_v('Quỳnh Anh','BÀ'),
      'ME':_v('Ngọc Huyền','MẸ'),

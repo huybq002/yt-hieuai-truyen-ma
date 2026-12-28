@@ -18,7 +18,7 @@ def chuan(y,db=-20):
 def hai_lop(y):   # cái xác: hai giọng chồng nhau (một gần, một trầm sâu)
     a=loc(y,f'rubberband=pitch={2**(-1/12):.4f}:tempo=0.8:formant=preserved'); b=loc(y,f'rubberband=pitch={2**(-9/12):.4f}:tempo=0.8'); n=min(len(a),len(b))
     return loc(chuan(a[:n])+chuan(b[:n],-27),'aecho=0.8:0.7:30:0.25')
-XU=dict(KE=chinh(-1,.77),XAC=hai_lop,BA=chinh(-2.5,.82),ME=chinh(0,.82),LOC=chinh(-1,.84),CU=chinh(-2,.82),KHANG=chinh(0,.86))
+XU=dict(KE=lambda y:y,XAC=hai_lop,BA=chinh(-2.5,.82),ME=chinh(0,.82),LOC=chinh(-1,.84),CU=chinh(-2,.82),KHANG=chinh(0,.86))
 chu=lambda s:re.findall(r'\w+',s.lower())
 def doc(v,s):
     """đọc nhiều lần, giữ bản mà SAU khi xử lý theo vai máy vẫn nghe đúng chữ nhất → trả tiếng đã xử lý"""
