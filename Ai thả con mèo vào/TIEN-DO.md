@@ -4,7 +4,7 @@
 - Vùng – thời kỳ – mùa: làng đồng bằng Bắc Bộ, chưa có điện, tháng Chạp mưa dầm
 - Tình cảm: bà – cháu
 - Người kể: ông Khang
-- Thời lượng đích: ~22 phút
+- Thời lượng đích: ~29 phút
 - Chế độ: duyệt từng bước
 
 ## Việc

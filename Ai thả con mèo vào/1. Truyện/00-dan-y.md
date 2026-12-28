@@ -1,7 +1,7 @@
 # Ai thả con mèo vào – dàn ý (tập 7)
 
 **Tên video đề xuất:** Đêm Canh Xác Bà, Bà Ngồi Dậy Hỏi: "Đứa Nào Thả Con Mèo Vào?" | Truyện Ma Quỷ Nhập Tràng
-**Chữ ảnh bìa:** AI THẢ? · **Dài:** khoảng 22–23 phút (ước theo nhịp tập 5)
+**Chữ ảnh bìa:** AI THẢ? · **Dài:** khoảng 28–30 phút (ước theo nhịp tập 5)
 **Bối cảnh:** làng đồng bằng Bắc Bộ, tháng Chạp mưa dầm, ngày chưa có điện.
 **Người kể:** ông Khang, kể lại năm mười chín tuổi. **Tình cảm:** bà – cháu.
 
@@ -15,13 +15,14 @@
 ## Điềm: gieo → trả
 | Điềm | Gieo | Trả |
 |---|---|---|
-| Tai trái bà điếc | đoạn 2, 4 | đoạn 29 (lật: không phải bà), 30, 40 |
-| Ống ngoáy trầu cạch cạch | đoạn 2 | đoạn 15, 19, 46, 49 |
-| Kéo chăn, vỗ hai cái; "Để bà thức" | đoạn 2 | đoạn 20, 43, 49 |
-| Vỏ khoai | đoạn 3 | đoạn 40 (phép thử cuối) |
-| Cái hũ | đoạn 5 | đoạn 27–28, 47 |
-| Cái bao tải, lông đen | đoạn 11 | đoạn 24 |
-| Đừng để nước mắt rơi | đoạn 7 | đoạn 39 |
+| Tai trái bà điếc | đoạn 2, 4 | đoạn 36, 37, 49 |
+| Ống ngoáy trầu cạch cạch | đoạn 2 | đoạn 18, 24, 57, 59, 61 |
+| Kéo chăn, vỗ hai cái; "Để bà thức" | đoạn 2 | đoạn 25, 53, 61 |
+| Vỏ khoai | đoạn 3 | đoạn 49, 55 |
+| "Trông được không" | đoạn 7 | đoạn 52 |
+| Cái hũ | đoạn 5 | đoạn 34, 35, 58 |
+| Cái bao tải, lông đen | đoạn 13, 14 | đoạn 30 |
+| Đừng để nước mắt rơi | đoạn 8 | đoạn 48 |
 
 ## Mốc
 | Đoạn | Phút (ước) | Việc |
@@ -32,49 +33,61 @@
 | 4 | 1:05 | Luật của bà |
 | 5 | 1:32 | Chú Lộc và cái hũ |
 | 6 | 2:02 | Con mèo đầu nhà |
-| 7 | 2:21 | Bà đi |
-| 8 | 2:41 | Bát cơm quả trứng |
-| 9 | 3:05 | Lời cụ Khán |
-| 10 | 3:40 | Chuyện nhà ông Bát |
-| 11 | 4:03 | Cái bao tải |
-| 12 | 4:26 | Canh đầu |
-| 13 | 4:58 | Tấm vải |
-| 14 | 5:23 | Tôi ngủ quên |
-| 15 | 5:41 | Một cái nhảy |
-| 16 | 6:07 | Bà ngồi dậy |
-| 17 | 6:32 | Một tiếng thưa |
-| 18 | 6:59 | Ngoài cửa |
-| 19 | 7:28 | Nó ngoáy trầu |
-| 20 | 7:58 | Nó kéo chăn |
-| 21 | 8:30 | Cửa sổ |
-| 22 | 8:59 | Nó vấn khăn |
-| 23 | 9:32 | Chú tôi hỏi |
-| 24 | 10:06 | Sợi lông đen |
-| 25 | 10:36 | Chú tôi ngày bé |
-| 26 | 10:59 | Tiếng gọi ngoài ngõ |
-| 27 | 11:30 | Dưới gầm giường |
-| 28 | 11:54 | Đổi hũ lấy hơi |
-| 29 | 12:20 | Gọi bên trái |
-| 30 | 12:49 | Nó học được |
-| 31 | 13:15 | Nó đổi giọng |
-| 32 | 13:43 | Nó đếm |
-| 33 | 14:20 | Chui vào giường bà |
-| 34 | 14:49 | Tắt đèn |
-| 35 | 15:23 | Trong tối |
-| 36 | 15:53 | Lên xà nhà |
-| 37 | 16:16 | Trên xà |
-| 38 | 16:42 | Nó trèo lên |
-| 39 | 17:05 | Giọt nước mắt |
-| 40 | 17:39 | Bên tai trái |
-| 41 | 18:21 | Lời cho chú |
-| 42 | 18:35 | Bà giữ nó |
-| 43 | 19:04 | Đậy nắp |
-| 44 | 19:26 | Chờ nắng |
-| 45 | 19:46 | Nắng |
-| 46 | 20:16 | Đưa bà |
-| 47 | 20:35 | Cái hũ |
-| 48 | 21:06 | Chú Lộc bây giờ |
-| 49 | 21:21 | Để bà thức |
+| 7 | 2:21 | Áo mặc đi xa |
+| 8 | 2:46 | Bà đi |
+| 9 | 3:06 | Bà còn ấm |
+| 10 | 3:35 | Bát cơm quả trứng |
+| 11 | 3:58 | Lời cụ Khán |
+| 12 | 4:33 | Chuyện nhà ông Bát |
+| 13 | 4:57 | Cái bao tải |
+| 14 | 5:20 | Trong bao có gì |
+| 15 | 5:38 | Canh đầu |
+| 16 | 6:10 | Tấm vải |
+| 17 | 6:35 | Tôi ngủ quên |
+| 18 | 6:53 | Một cái nhảy |
+| 19 | 7:19 | Bà ngồi dậy |
+| 20 | 7:44 | Một tiếng thưa |
+| 21 | 8:11 | Mắt mẹ tôi |
+| 22 | 8:31 | Ngoài cửa |
+| 23 | 9:01 | Cả làng đừng thưa |
+| 24 | 9:27 | Nó ngoáy trầu |
+| 25 | 9:58 | Nó kéo chăn |
+| 26 | 10:30 | Nằm với bà |
+| 27 | 11:06 | Cửa sổ |
+| 28 | 11:37 | Nó vấn khăn |
+| 29 | 12:10 | Chú tôi hỏi |
+| 30 | 12:44 | Sợi lông đen |
+| 31 | 13:14 | Chú tôi ngày bé |
+| 32 | 13:37 | Tiếng gọi ngoài ngõ |
+| 33 | 14:08 | Giữ đèn |
+| 34 | 14:43 | Dưới gầm giường |
+| 35 | 15:07 | Đổi hũ lấy hơi |
+| 36 | 15:33 | Gọi bên trái |
+| 37 | 16:02 | Nó học được |
+| 38 | 16:28 | Nó đổi giọng |
+| 39 | 16:56 | Nó đếm |
+| 40 | 17:33 | Chui vào giường bà |
+| 41 | 18:02 | Tắt đèn |
+| 42 | 18:36 | Trong tối |
+| 43 | 19:06 | Hai que diêm |
+| 44 | 19:38 | Gà gáy |
+| 45 | 20:10 | Lên xà nhà |
+| 46 | 20:35 | Trên xà |
+| 47 | 21:01 | Nó trèo lên |
+| 48 | 21:23 | Giọt nước mắt |
+| 49 | 21:58 | Bên tai trái |
+| 50 | 22:40 | Lời cho chú |
+| 51 | 22:53 | Bà giữ nó |
+| 52 | 23:23 | Chải tóc cho bà |
+| 53 | 24:06 | Đậy nắp |
+| 54 | 24:28 | Chờ nắng |
+| 55 | 24:48 | Nó van |
+| 56 | 25:23 | Nắng |
+| 57 | 25:52 | Đưa bà |
+| 58 | 26:11 | Cái hũ |
+| 59 | 26:42 | Con mèo trở lại |
+| 60 | 27:10 | Chú Lộc bây giờ |
+| 61 | 27:25 | Để bà thức |
 
 ## Kiểm chứng
 | Chi tiết | Mức | Nguồn |
