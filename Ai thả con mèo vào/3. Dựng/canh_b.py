@@ -60,7 +60,7 @@ C3[7]=[
  (35,B('buong_mo',mx(960,450,1.6,'BA',.2,xac_=False,nghieng=6,xoa=False),den(1620,1010,1.0),z=(1.02,1.12),at=(960,480))),
  (36,B('buong_mo',mt('khang',820,520,3.0,'khoc',liec=-11,rot=-7),L(D.phu_,'#10141E',.18),z=(1.02,1.14),at=(860,500))),
  (37,B('gam',mx(960,520,1.3,'BA',.1,xac_=False,mat_mo=True,miem=True,liec=-4,xoay=9),L(D.phu_,'#020206',.2),z=(1.0,1.16),at=(960,620))),
- (38,B('gam',lambda t,u:H.meo(t,960,620+(-30 if 1.6<u<2.0 else 0),.9,mo=1 if (u<1.0 or u>1.25) else 0,than_=False),L(D.phu_,'#000',.3),z=(1.0,1.2),at=(960,620),rung=1.6)),
+ (38,B('gam',lambda t,u:H.meo(t,960,620+(-30 if 1.6<u<2.0 else 0),.9,mo=1 if (u<1.0 or u>1.25) else 0,than_=False),L(D.phu_,'#000',.1),z=(1.0,1.2),at=(960,620),rung=1.6)),
  (39,B('buong',beo(720,740,.95,mat_mo=True,miem=True,xoay=-12,liec=-7,T=(-40,-60),P=(40,-60)),lambda t,u:H.meo(t,720,930,.34,than_=False),den(1560,772,.8),z=(1.04,1.2),at=(780,660))),
 ]
 def _nambuong(sang=False,**k): return lambda t,u:D.ba_nam(720,770,1.0,xac=sang,**k)

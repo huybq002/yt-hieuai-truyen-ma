@@ -13,6 +13,22 @@ Truyện ma dân gian: bà tôi tắt thở từ chập tối. Nửa đêm, tấ
 
 Hồi còn sống, bà dạy tôi: đêm khuya ai gọi tên, đừng thưa vội. Đêm ấy, người gọi tôi lại chính là bà.
 
+⏱ Mốc thời gian
+00:00 Câu hỏi lúc nửa đêm
+00:21 Bà tôi
+01:07 Luật của bà
+02:03 Con mèo đầu nhà
+02:49 Bà đi
+04:01 Lời cụ Khán
+05:39 Canh đầu
+07:26 Một tiếng gọi tên
+09:10 Cả làng đừng thưa
+11:22 Cửa sổ
+13:54 Tiếng gọi ngoài ngõ
+18:29 Tắt đèn
+20:08 Gà gáy
+22:33 Bên tai trái
+
 🎧 Nên đeo tai nghe, nghe một mình lúc đêm khuya.
 👉 Nếu nửa đêm có giọng người thân gọi tên bạn, bạn có thưa không? Kể ở phần bình luận.
 🔔 Đăng ký kênh để nghe tập tiếp theo.

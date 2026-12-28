@@ -396,13 +396,13 @@ def _phut(t,u):
     tat=1 if u<.55 else 0
     s=H.den(t,960,900,2.4,tat=tat)
     if not tat: s+=''.join(el(960+20*math.sin(u*3+i),560-i*90-u*60,26+i*14,20+i*10,'#9A9A92',0,f'opacity="{max(0,.5-i*.1-(u-.55)*.2):.2f}" filter="url(#r_mo9)"') for i in range(4))
-    return s+D.phu_('#000',.9*em((u-.6)/.7))
+    return s+D.phu_('#000',.68*em((u-.6)/.7))
 def _toi_vong(t,u):
     a=u*2.0
     x=960+620*math.sin(a); y=760+150*math.cos(a); k=abs(math.sin(t*9))
-    s=D.phu_('#000',.75)+mt('khang',960,600,2.0,'so',ls='dem',liec=12*math.sin(a),run=2)(t,u)
+    s=D.phu_('#000',.55)+mt('khang',960,600,2.0,'so',ls='dem',liec=12*math.sin(a),run=2)(t,u)
     r=G(x,y,.7+.35*max(0,math.cos(a)),D.ong_trau(0,0,1.0)+D.chia(30,-60+22*k,1.0,r=-24))
-    return s+r+D.phu_('#000',.35)+(''.join(el(x,y-90,40+i*40,24+i*24,'none',0,f'stroke="#B8C8D8" stroke-width="6" opacity="{(1-k)*.5-i*.12:.2f}"') for i in range(3)))
+    return s+r+D.phu_('#000',.14)+quang(960,540,620,430,'#7A90B0',.2)+(''.join(el(x,y-90,40+i*40,24+i*24,'none',0,f'stroke="#B8C8D8" stroke-width="6" opacity="{(1-k)*.5-i*.12:.2f}"') for i in range(3)))
 def _chop_mat(t,u):
     sang=(.3<u<.75) or (1.15<u<2.6)
     return D.mat_xam(960,470,2.3,mo=1.0,liec=0,xoay=6,than_=True)+D.phu_('#C8E0F0' if sang and ((u*14)%1<.2) else '#000',.2 if sang else .94)
@@ -426,8 +426,8 @@ C3[41]=[
 # ---------- 42 ----------
 def _hai_hoi(t,u):
     v=em((u-1.0)/1.2)
-    return (D.phu_('#02030A',.5)+mt('khang',640,560,2.8,'nham',ls='dem',than_=True)(t,u)+(D.suong_tho(t,1360,700,7))
-            +f'<g opacity="{.10+.3*v:.2f}">'+D.mat_xam(1420,520,1.6,mo=.3+.25*math.sin(t*2.6),liec=-9,xoay=-10)+'</g>'+D.phu_('#000',.4))
+    return (D.phu_('#02030A',.35)+mt('khang',640,560,2.8,'nham',ls='dem',than_=True)(t,u)+(D.suong_tho(t,1360,700,7))
+            +f'<g opacity="{.10+.3*v:.2f}">'+D.mat_xam(1420,520,1.6,mo=.3+.25*math.sin(t*2.6),liec=-9,xoay=-10)+'</g>'+D.phu_('#000',.2)+quang(700,520,640,460,'#7A90B0',.16))
 def _so_mat(t,u):
     v=em(u/3.2)
     return (mt('khang',960,540,3.6,'nham',ls='dem')(t,u)+D.tay_xam((2100,-300),(1600,0),(1210,170+470*v),'#A2A89A','#CBC7BA',5)
@@ -488,7 +488,7 @@ def _thoi_tat(t,u):
     tat=em((u-1.6)/.25)
     s=D.dau_lon(t,1060,430,1.9,mo=min(.3,am('XAC',t)),liec=-4)+el(1060,270,34,30,'#1A070A',8)
     if .9<u<1.9: s+=''.join(H._n(f'M{1000-i*40-(u-.9)*200:.0f},{300+i*70+(u-.9)*300:.0f} l-90,60','#DCEEF4',8,.6) for i in range(4))
-    return s+_tay_diem(t,u,520,960,1-tat,-30*em((u-.9)/.6))+D.phu_('#000',.95*tat)
+    return s+_tay_diem(t,u,520,960,1-tat,-30*em((u-.9)/.6))+D.phu_('#000',.74*tat)+quang(960,460,700,500,'#6A80A8',.18*tat)
 C3[43]=[
  (270,B('gam',_bao,z=(1.02,1.14),at=(960,760))),
  (271,B('buong_mo',_que1,z=(1.02,1.1),at=(960,720))),
@@ -501,7 +501,7 @@ C3[43]=[
 # ---------- 44 ----------
 def _ga_toi(t,u):
     v=em((u-.4)/.8)
-    return D.phu_('#000',.9)+mt('khang',960,540,3.2,'sung' if u<1.4 else 'cuoi',ls='dem')(t,u)+D.phu_('#04061A',.55-.2*v)
+    return D.phu_('#000',.75)+mt('khang',960,540,3.2,'sung' if u<1.4 else 'cuoi',ls='dem')(t,u)+D.phu_('#04061A',.36-.16*v)+quang(960,500,620,460,'#7A90B0',.14)
 def _thao_then(t,u):
     v=em((u-.6)/1.8)
     return (p('M-10,100 H1930 V1090 H-10Z','#3E2614',12)+''.join(H._n(f'M{x},110 V1090','#24150A',8) for x in range(140,1920,170))+p('M700,500 H1500 V590 H700Z','#2A1A0E',10)
@@ -511,7 +511,7 @@ def _den_dac(t,u):
     v=em(u/1.8)
     w=40+520*v
     return (p('M-10,-10 H1930 V1090 H-10Z','#3E2614',12)+''.join(H._n(f'M{x},0 V1090','#24150A',8) for x in range(120,1920,170))
-            +p(f'M{960-w/2:.0f},80 H{960+w/2:.0f} V1090 H{960-w/2:.0f}Z','#010102',12)+mua(t,.16*v,60)+mt('khang',380,600,2.4,'so',liec=10,ls='dem')(t,u)+D.phu_('#04061A',.25))
+            +p(f'M{960-w/2:.0f},80 H{960+w/2:.0f} V1090 H{960-w/2:.0f}Z','#010102',12)+mua(t,.16*v,60)+mt('khang',380,600,2.4,'so',liec=10,ls='dem')(t,u)+D.phu_('#04061A',.08)+quang(520,520,760,560,'#E8A862',.24))
 def _sau_lung(t,u):
     v=em((u-.5)/.9)
     return (p('M560,40 H1360 V1090 H560Z','#010102',12)+mt('khang',760,560,3.0,'sung',liec=11 if u>.8 else 0,run=4)(t,u)+f'<g opacity="{v:.2f}">'+D.mat_xam(1520,430,1.35,mo=.9*abs(math.sin(t*5)),liec=-10,xoay=-12)+'</g>'+D.phu_('#04061A',.25))
