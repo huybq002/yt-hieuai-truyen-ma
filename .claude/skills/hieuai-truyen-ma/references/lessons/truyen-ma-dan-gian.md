@@ -10,4 +10,8 @@
 - Tay, khuỷu, bàn tay (người và ma) liền một khối mềm, không nét ngang cắt qua. Ngón tay ma vẽ nét rời trông như que tre.
 - Mặt trơn không được làm bằng quầng mờ (như che mặt kiểm duyệt): vẽ da liền có khối, gờ mắt mũi, vết miệng dính.
 - Bóng hồn đầu trơn tròn trông như ky bowling; ma hay người gỗ cười hiền thì không sợ.
-- Cận một bộ phận (đầu gối, tóc) thì phải thấy thân hoặc cả người, không để khối tròn trơ trọi.
+- Cận một bộ phận (đầu gối, tóc) thì phải thấy thân hoặc cả người, không để khối tròn trơ trọi. Đầu nằm nghiêng hay treo ngược cũng phải liền cổ vai, bàn tay phải liền cánh tay, mái nhà phải có tường.
+- Cảnh tắt đèn vẫn phải nhìn được trên điện thoại (tự soi từ 7/100 trở lên): phủ tối vừa, thêm quầng sáng lạnh quanh mặt.
+
+## Tiếng
+- Mưa to làm không nghe rõ người kể (người dùng chê, tập 7). `engine/am.py` đã hạ mưa và cho nền né giọng sâu hơn; tiếng mưa thêm bằng hiệu ứng (vd. `mua_hien`) để âm lượng từ .07 trở xuống, không đặt đè lên câu kể. Trước khi giao phải nghe/đo từng chỗ có mưa, số trung bình cả đoạn không lộ ra chỗ lấn giọng.

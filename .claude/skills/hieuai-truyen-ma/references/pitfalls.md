@@ -12,3 +12,6 @@
 
 ## Thêm câu vào kịch bản đã có giọng
 `giong_vieneu.py` đọc lại **mọi câu** của vai, mỗi lần đọc một khác, nên câu đang ổn có thể hỏng. Trước khi sửa lời chạy `scripts/giu_giong.py <đoạn…>` (đặt `VIENEU_CHON`), sửa lời xong mới đọc.
+- **Việc chạy nền quá 2 giờ bị dừng** (thu giọng 61 đoạn mất ~2,5 giờ): chạy tiếp từ đoạn dở, câu đã đọc nằm trong bộ nhớ đệm giọng nên không đọc lại.
+- **Sửa một tệp `.py` chung của tập làm `dung-het` coi mọi đoạn là cũ**: chỉ sửa vài cảnh thì chạy `dung` riêng các đoạn đó rồi `ghep`; chỉ sửa âm lượng thì chạy `am` rồi `ghep`.
+- **Câu rất ngắn hoặc giọng hai lớp của cái xác**: máy dò chữ hay bịa. Nghe thử bản đọc thô trước khi đọc lại.

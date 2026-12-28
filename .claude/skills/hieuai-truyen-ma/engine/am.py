@@ -22,7 +22,7 @@ Z=np.zeros; SFX=Z((2,N)); NEN=Z((2,N)); NH=Z((2,N))
 # ---------- các lớp không gian (dB; -80 = tắt) ----------
 AMB={'dem_nuoc':dict(de=4,nuoc=2),'dem':dict(de=4,gio=-8),'trong_nha':dict(lua=-3,de=-18,nuoc=-22),'nha_den':dict(de=-12,gio=-16),'ngay_mua':dict(mua=-1,nuoc=-4),'ngay_nuoc':dict(chim=-2,nuoc=0,gio=-6),'ngay':dict(chim=0,gio=-3),'mua_dem':dict(muato=0,de=-22),'rung_dem':dict(de=0,gio=2),'im':{}}
 AMB.update(lay('AMB_THEM',{}))
-NHAC={'im':{},'mo':dict(d1=-9),'tram':dict(d1=-2),'cang':dict(d1=0,d2=-3,day=-7),'am':dict(d3=-1,dan=0),'am_nhe':dict(d3=-6,dan=-3)}
+NHAC={'im':{},'mo':dict(d1=-9),'tram':dict(d1=-2),'cang':dict(d1=-2,d2=-5,day=-9),'am':dict(d3=-1,dan=0),'am_nhe':dict(d3=-6,dan=-3)}
 LECH={}   # phần cộng thêm theo mốc: lớp → [(giây,dB)…]
 def them(lop,moc): LECH.setdefault(lop,[]).append(sorted(moc))
 def duong(lop,bang,cot,len_,xuong):
@@ -90,8 +90,8 @@ elif dung(2,AMB,'lua'):
     lu=lp(nhieu_hong(N),260)*.016*(1+.5*np.sin(2*np.pi*tt*.7)); cr=Z((2,N)); t=0
     while t<TG: n=int(R.uniform(.004,.02)*SR); y=bp(R.standard_normal(n+200),1400,7000)[:n]*np.exp(-np.linspace(0,6,n)); dat_(cr,y*R.uniform(.02,.11),t,1,R.uniform(-.5,.3)); t+=R.exponential(.11)
     NEN+=(np.stack([lu,lu])+cr)*A_('lua')
-if dung(2,AMB,'mua'): NEN+=(np.stack([hp(nhieu_hong(N),1200),hp(nhieu_hong(N),1200)])*.024+np.stack([bp(nhieu_hong(N),200,700),bp(nhieu_hong(N),200,700)])*.014*(1+.5*np.sin(2*np.pi*tt*.17)))*A_('mua')
-if dung(2,AMB,'muato'): NEN+=(np.stack([hp(nhieu_hong(N),700),hp(nhieu_hong(N),700)])*.05+np.stack([lp(nhieu_hong(N),300)]*2)*.03*(1+.4*np.sin(2*np.pi*tt*.11)))*A_('muato')
+if dung(2,AMB,'mua'): NEN+=(np.stack([hp(nhieu_hong(N),1200),hp(nhieu_hong(N),1200)])*.017+np.stack([bp(nhieu_hong(N),200,700),bp(nhieu_hong(N),200,700)])*.010*(1+.5*np.sin(2*np.pi*tt*.17)))*A_('mua')
+if dung(2,AMB,'muato'): NEN+=(np.stack([hp(nhieu_hong(N),700),hp(nhieu_hong(N),700)])*.035+np.stack([lp(nhieu_hong(N),300)]*2)*.021*(1+.4*np.sin(2*np.pi*tt*.11)))*A_('muato')
 if NEN_THU['gio'] is not None and dung(2,AMB,'gio'): NEN+=vong(NEN_THU['gio'],.012)*A_('gio')
 elif dung(2,AMB,'gio'):
     w=1+.6*np.sin(2*np.pi*tt*.09)+.4*np.sin(2*np.pi*tt*.23+1); NEN+=np.stack([bp(nhieu_hong(N),180,620),bp(nhieu_hong(N),220,700)])*.022*w.clip(.15)*A_('gio')
@@ -188,7 +188,7 @@ for kieu in NHAC:
 NH=NH*(1-phu)+them_
 # ---- né giọng (hạ nhạc khi có lời) và trộn
 V=np.load(RA+'/thoai.npy').astype(float)[:,:N]; e=np.sqrt(sosfilt(butter(1,4,'low',fs=SR,output='sos'),V.mean(0)**2).clip(0)); co=np.clip(e/(.16*np.percentile(e,97)),0,1); co=sosfiltfilt(butter(1,1.6,'low',fs=SR,output='sos'),co).clip(0,1)
-NH*=1-.42*co; NEN*=1-.28*co
+NH*=1-.42*co; NEN*=1-.5*co   # tiếng nền (nhất là mưa) phải né giọng rõ, người dùng chê mưa lấn lời kể
 NH*=.72*db(lay('NHAC_DB',0)); NEN*=1.75; MIX=V+NH+NEN+SFX; k=.5
 V=V.copy()
 for ten,x in(('mix',MIX),('gi_giong',V),('gi_nhac',NH),('gi_nen',NEN),('gi_sfx',SFX)): wavfile.write(f'{RA}/{ten}.wav',SR,(x*k).T.astype(np.float32))
