@@ -9,9 +9,16 @@
 - [x] 2. Dàn ý, bảng điềm và nguồn kiểm chứng
 - [x] 3. Bản thảo đủ 7 phần, 125 cảnh, 6005 đơn vị lời đọc
 - [x] 4. Bộ sản xuất bản kế hoạch và lời đọc sạch
-- [ ] 5. Đoạn thử 30 giây (chưa dựng)
+- [x] 5. Đoạn thử 30 giây 1080p (giọng nháp Sound, chờ người dùng duyệt)
 - [ ] 6. Giọng thật VieNeu (chưa tạo)
 - [ ] 7. Dựng từng đoạn 1080p
 - [ ] 8. Ghép, tự soi, giao
 
 Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo giọng. Chưa xác minh trang phục tang lịch sử theo từng vai bằng ảnh, chưa tạo âm thanh, hình nền hay ảnh bìa. Chỉ lưu kịch bản và tài liệu chuẩn bị.
+
+## Demo 30 giây
+- Đã xuất đủ 30,000 giây, 1920×1080, H.264/AAC, 30 fps (hình vẽ 15 fps), 900 khung; đo -14,0 LUFS, true peak -1,3 dBFS.
+- Dùng nhân vật kiểu rợn của engine và vẽ nền riêng; 9 góc máy. Giữ lời mở đầu và câu lật.
+- VieNeu chưa có mô hình tại phiên này; người dùng đã đồng ý giọng nháp Sound cho hai vai. Chưa xác nhận phát âm bằng tai, chưa dò chữ tự động.
+- Chromium không chạy được; bản demo raster SVG qua FFmpeg/librsvg. Các script và nguồn âm thanh trong 3. Dựng/demo-30s và 3. Dựng/am-thanh.
+- MP4 giao qua ChatGPT, không đưa vào git theo quy tắc repo. Chưa tạo giọng VieNeu hoặc dựng cả tập.
