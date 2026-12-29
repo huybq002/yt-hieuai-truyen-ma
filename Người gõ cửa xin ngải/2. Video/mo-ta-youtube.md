@@ -12,7 +12,25 @@ Video: `2. Video/Người gõ cửa xin ngải.mp4` (1080p). Ảnh bìa: `anh-bi
 Truyện ma dân gian: Sang và Đắc ngậm ngải vào rừng tìm trầm. Chỉ một người về. Ba hôm sau, người còn lại cũng về, khỏe mạnh, không thiếu gì. Vậy thứ đêm nào cũng gõ cửa xin ngải, ngang đầu gối, là ai?
 
 ⏱ Mốc thời gian
-{{MOC}}
+00:00 Tiếng xin ngải ngoài cửa
+00:25 Hai thằng cùng làng
+01:10 Năm đói
+02:04 Ông thầy ngải
+03:23 Đi vào rừng
+04:39 Đôi mắt ngang tầm người
+05:49 Bãi trầm
+06:59 Cơn sốt
+07:38 Về làng
+10:09 Bát cà muối
+11:07 Đêm ăn gạo sống
+12:46 Tiếng gõ đầu tiên
+14:39 Hũ trống
+15:58 Còn bốn đêm
+17:42 Dân làng
+19:06 Bàn tay trong đêm
+22:58 Đốt trầm
+25:01 Đừng thưa
+27:06 Cái áo hoa
 
 🎧 Nên đeo tai nghe, nghe một mình lúc đêm khuya.
 👉 Nếu nửa đêm có tiếng gõ cửa, đúng giọng bạn thân gọi tên bạn, bạn có mở không? Kể ở phần bình luận.

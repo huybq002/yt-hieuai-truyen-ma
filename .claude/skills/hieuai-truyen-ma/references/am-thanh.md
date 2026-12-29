@@ -26,6 +26,7 @@ Xem tên bằng `tm.py kho`. Mỗi câu nhiều nhất 1–2 tiếng, độ to .
 
 ## Âm lượng
 - Giọng là mốc; nhạc thấp hơn 14–20 dB, tiếng nền 14–20 dB; nhạc tự né thêm khi có lời. Toàn tập nhạc to/nhỏ hơn: `NHAC_DB=±3`. Người xem kênh mẫu chê nhạc quá nhỏ, nên đừng hạ quá 20.
+- **Đang có lời thì mọi tiếng phụ phải thấp hơn giọng** (luật người dùng đặt sau tập 7: mưa to lấn lời kể). `engine/am.py` tự hạ nhạc, nền và hiệu ứng (kể cả sấm) khi có lời. Vẫn đo lại theo khúc nửa giây bằng các lớp `ra/gi_*.wav`, không chỉ nhìn số trung bình cả đoạn.
 - Bản giao **−14 LUFS ± 0,5, đỉnh ≤ −1 dBFS** (tm.py tự bù). Ghép phim: chỉnh một lần cho cả phim, không từng đoạn.
 - Phim đêm khuya: không tiếng đột ngột to hơn giọng.
 

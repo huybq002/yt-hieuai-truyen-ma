@@ -13,9 +13,9 @@
 - [x] 3. Kịch bản (84 đoạn, người dùng đã duyệt 28/12)
 - [x] 4. Bộ sản xuất (câu rào, nhân vật, bối cảnh, mô tả, tag)
 - [x] 5. Đoạn thử (đoạn 1, giọng thật VieNeu) gửi 29/12, người dùng đã duyệt
-- [ ] 6. Giọng thật (đã chốt 7 vai + người kể; đang đọc 84 đoạn)
-- [ ] 7. Dựng từng đoạn
-- [ ] 8. Ghép, tự soi, giao
+- [x] 6. Giọng thật (7 vai + người kể, đủ 84 đoạn)
+- [x] 7. Dựng từng đoạn (84/84, 1080p)
+- [x] 8. Ghép, tự soi, giao (chờ người dùng xem và nghe)
 
 ## Bảng đoạn
 | Đoạn | Phút | Nội dung | Lời | Giọng | Hình | Soi |

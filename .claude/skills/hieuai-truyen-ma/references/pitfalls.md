@@ -10,6 +10,8 @@
 - **Gửi file trong app** có giới hạn (gặp 500 MB rồi 400 MB): dùng `tm.py gui`.
 - **Phiên mới, máy mới**: video và nền không có trong git, giọng thì có. `dung-het` tự vẽ lại nền.
 
+- **Góc máy bị soi “quá tối” sau khi đã dựng cả tập**: không cần dựng lại hình. Chép `3. Dựng/lam_sang.sh` của tập “Người gõ cửa xin ngải”, ghi đoạn và khoảng giây, chạy sau khi dựng và trước khi ghép.
+
 ## Thêm câu vào kịch bản đã có giọng
 `giong_vieneu.py` đọc lại **mọi câu** của vai, mỗi lần đọc một khác, nên câu đang ổn có thể hỏng. Trước khi sửa lời chạy `scripts/giu_giong.py <đoạn…>` (đặt `VIENEU_CHON`), sửa lời xong mới đọc.
 - **Việc chạy nền quá 2 giờ bị dừng** (thu giọng 61 đoạn mất ~2,5 giờ): chạy tiếp từ đoạn dở, câu đã đọc nằm trong bộ nhớ đệm giọng nên không đọc lại.

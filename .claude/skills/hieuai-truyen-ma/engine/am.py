@@ -189,7 +189,15 @@ NH=NH*(1-phu)+them_
 # ---- né giọng (hạ nhạc khi có lời) và trộn
 V=np.load(RA+'/thoai.npy').astype(float)[:,:N]; e=np.sqrt(sosfilt(butter(1,4,'low',fs=SR,output='sos'),V.mean(0)**2).clip(0)); co=np.clip(e/(.16*np.percentile(e,97)),0,1); co=sosfiltfilt(butter(1,1.6,'low',fs=SR,output='sos'),co).clip(0,1)
 NH*=1-.42*co; NEN*=1-.5*co   # tiếng nền (nhất là mưa) phải né giọng rõ, người dùng chê mưa lấn lời kể
-NH*=.72*db(lay('NHAC_DB',0)); NEN*=1.75; MIX=V+NH+NEN+SFX; k=.5
+NH*=.72*db(lay('NHAC_DB',0)); NEN*=1.75
+# chặn cuối: đang có lời thì nhạc + nền + tiếng động (kể cả sấm, móng cào) phải thấp hơn giọng ít nhất 12 dB, đo từng khúc 0,4 giây
+from scipy.ndimage import uniform_filter1d,minimum_filter1d
+pv=uniform_filter1d((V**2).mean(0),int(.4*SR)); pb=uniform_filter1d(((NH+NEN+SFX)**2).mean(0),int(.4*SR))
+noi=co>.6
+if noi.any():
+    g=np.sqrt(np.minimum(1,np.median(pv[noi])*10**-1.3/(pb+1e-20))); g=1-np.clip(1.6*co,0,1)*(1-g)
+    g=uniform_filter1d(minimum_filter1d(g,int(.25*SR)),int(.25*SR)); NH*=g; NEN*=g; SFX*=g
+MIX=V+NH+NEN+SFX; k=.5
 V=V.copy()
 for ten,x in(('mix',MIX),('gi_giong',V),('gi_nhac',NH),('gi_nen',NEN),('gi_sfx',SFX)): wavfile.write(f'{RA}/{ten}.wav',SR,(x*k).T.astype(np.float32))
 L=lambda x:10*np.log10(np.mean(x**2)+1e-12); n_=co>.6
