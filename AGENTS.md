@@ -1,0 +1,79 @@
+# Hướng dẫn cho AI làm video trong repo này
+
+Kênh truyện ma hoạt hình 2D (16:9) cho YouTube. Video dựng hoàn toàn bằng mã trên máy, không cần dịch vụ tạo ảnh hay video. Đọc hết file này trước khi làm gì.
+
+## Người dùng
+Nói tiếng Việt, **không rành kỹ thuật**: trả lời đơn giản, không kể tên file mã hay lệnh.
+
+## Đọc theo thứ tự
+1. `.claude/skills/hieuai-truyen-ma/SKILL.md` – quy trình làm một tập. **Đây là hướng dẫn chính**, AI nào cũng làm theo (`SK` = thư mục này).
+2. `SK/references/so-tap.md` – tập đã làm, ý đã gợi (đọc trước khi gợi ý).
+3. File trong `SK/references/` theo việc đang làm (bảng trong `SKILL.md`). Trước khi dựng cả tập: `pitfalls.md`.
+
+## Luật người dùng đã đặt (bắt buộc)
+- Chỉ sinh và giao **1080p**, không làm bản 720p.
+- **Kịch bản không được vi phạm quy định YouTube** – soát ngay lúc viết (`an-toan-youtube.md`), đạt mới gửi duyệt.
+- **Ý tưởng phải là của mình**: không lấy đề tài hay cốt của kênh khác.
+- Chọn truyện **ghê rợn**; được hư cấu phong tục cho truyện hay hơn. Đồ họa rợn ở cả nhân vật lẫn bối cảnh.
+- **Hook ngay mấy giây đầu.** Viết theo “Bảng giữ người nghe” (`viet-truyen.md`, mục 3).
+- **Hình phải đúng chi tiết lời đang kể.** Cận cảnh người phải liền cổ, vai, thân.
+- Tay vẽ mềm: ống cong, bàn tay tròn mập ngón ngắn, không nét ngang ở khuỷu và cổ tay (`SK/engine/nhanvat.py`, `hinh.md`).
+- Giọng **VieNeu** (miễn phí); người kể giữ giọng “Thiện Minh”, chậm rãi, có cảm xúc.
+- Trước khi dựng: đọc kịch bản và **tìm nhạc nền, hiệu ứng mã nguồn mở hợp truyện** (`am-thanh.md`), không có thì dùng tiếng sẵn; ghi giấy phép ở `NGUON.md`.
+- **Tiếng mưa, tiếng nền không được lấn giọng kể.**
+
+## Phải dừng hỏi người dùng
+- Chọn ý tưởng tập mới; duyệt kịch bản; duyệt đoạn thử 30 giây trước khi dựng cả tập.
+- Cài thêm phần mềm ngoài bộ cài sẵn; tốn tiền; đăng video lên bất cứ đâu; gộp hay đẩy lên nhánh `main`.
+
+## Cài máy
+Cần Python 3, Node.js, ffmpeg và mạng tới PyPI, npm, `huggingface.co` (mô hình giọng ~2 GB, dò chữ ~1,6 GB, tải ở lần dùng đầu).
+
+| Máy | Lệnh | Ghi chú |
+|---|---|---|
+| Linux (đã thử) | `bash .claude/skills/hieuai-truyen-ma/setup-linux.sh` | tạo hai môi trường ở `~/.venvs/` |
+| Mac / Windows | `setup.sh` / `setup.ps1` trong cùng thư mục | chưa thử lại gần đây |
+
+Sau khi cài trên Linux:
+- `PY=$HOME/.venvs/hieuai-truyen-ma/bin/python` (dựng hình)
+- `PYG=$HOME/.venvs/hieuai-truyen-ma-giong/bin/python` (giọng đọc)
+- `TM=.claude/skills/hieuai-truyen-ma/scripts/tm.py`
+
+## Dựng lại một tập đã làm
+Video không lưu trong git; giọng, hình, tiếng thì có. Tại gốc repo:
+
+```bash
+$PY $TM dung-het "Người gõ cửa xin ngải"   # vẽ nền rồi dựng mọi đoạn; chạy nền, khoảng 2–5 phút máy cho 1 phút phim
+$PY $TM ghep "Người gõ cửa xin ngải"       # ghép, ra 2. Video/
+$PY $TM gui "Người gõ cửa xin ngải"        # nén 1080p nếu file quá nặng để gửi
+```
+
+Bị ngắt giữa chừng thì chạy lại, đoạn đã xong được giữ. Không chạy lại phần giọng cho tập cũ (mỗi lần đọc ra một khác).
+
+## Làm tập mới
+1. `$PY $TM moi . "Tên truyện"`
+2. Viết dàn ý, kịch bản, điền hai bảng soát trong `1. Truyện/00-dan-y.md`, chạy `$PY $TM soat-truyen "Tên truyện"`. **Người dùng duyệt.**
+3. Đoạn thử 30 giây. Máy Linux không có giọng nháp nên dùng luôn VieNeu: `$PYG SK/scripts/giong_vieneu.py <thư mục đoạn> KE="Thiện Minh"`, rồi `$PY $TM chep|xem|dung <thư mục đoạn>`. **Người dùng duyệt.**
+4. Đủ giọng, `dung-het`, `ghep`; soi theo `tu-kiem.md`; viết `2. Video/mo-ta-youtube.md` và 2 ảnh bìa.
+5. Cập nhật `TIEN-DO.md`, `STATE.md`, `so-tap.md`; commit và push.
+
+Mẫu để chép: tập **“Người gõ cửa xin ngải”** (mới nhất) và `SK/templates/`.
+
+## Các tập (tính đến 29/12/2026)
+| Tập | Tình trạng |
+|---|---|
+| Đứa em cõng về | đã dựng và giao, chờ người dùng xem |
+| Nắm cơm sau lễ bỏ mả | đã dựng |
+| Hai cái vía | đã dựng |
+| Mặt nạ không tháo | xong |
+| Ai thả con mèo vào | xong |
+| Người gõ cửa xin ngải | đã dựng và giao; `1. Truyện/kich-ban-nang-cap.md` là bản viết lại **chưa dựng** |
+| Thả thang cho cha | tạm gác |
+| Tập 9 | chưa chọn ý: ba ý ở `Tập 9 - ý tưởng/y-tuong.md` |
+
+`TIEN-DO.md` của vài tập cũ còn ô chưa đánh dấu; theo bảng này và `STATE.md`.
+
+**Không đụng tập “Chum trong xó tối”** (đang làm ở máy khác; nhánh `claude/bold-cerf-7bbcq7` chỉ đọc).
+
+## Git
+Không đưa video vào git (`.gitignore` đã chặn). Giọng đọc thì đưa vào. Push xong mới coi là đã lưu.
