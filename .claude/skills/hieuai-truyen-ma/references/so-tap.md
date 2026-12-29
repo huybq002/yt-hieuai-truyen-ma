@@ -8,6 +8,8 @@
 | 2 | Đứa em cõng về | Ma huýt sáo · bản Mông, Tây Bắc, cuối đông | anh em, ân hận | em thật còn sống ngoài hốc đá, không dám đáp | huýt sáo ba tiếng, nốt hụt, cái mang hình người, con Mực | Đã dựng xong 1080p, có bộ đăng YouTube |
 | 3 | Nắm cơm sau lễ bỏ mả | Ma đói về nhà · làng Jrai, Tây Nguyên, mùa khô | vợ chồng, ân hận | đêm anh mất chị bảo hết cơm; người kể không mở then | cơm sau bỏ mả, tượng nhà mồ đi theo, "Còn cơm không?", gà không gáy, kiến | Xong kịch bản (~30 phút), chờ duyệt |
 
+| 4 | Cái bóng trên khăn tang | Thần trùng (hư cấu) · Tây Nam Bộ, mùa nước lên | chị em dâu | người kể giấu chuyện chìa khóa, tiếp tay lời oan; giải bằng đính chính | khăn tang, dấu tay đen, đèn dầu nứt, chìa khóa móp, bóng thừa | Xong bản thảo 35 phút mục tiêu, chờ duyệt |
+
 ## Ý còn để dành (đã gợi ý, chưa làm)
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
 - **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
@@ -15,7 +17,6 @@
 
 - **Gian nhà thứ tư** – bùa Lỗ Ban · làng mộc Bắc Bộ, mùa rét · thầy trò · nhà ba gian mọc gian thứ tư mỗi lần món nợ công bị chối bỏ; người kể trả lại danh dự cho thầy. Luật hư cấu. Nền dân gian: https://tuoitre.vn/plo/chuyen-xua-chuyen-nay-bua-lo-ban-mua-riu-qua-mat-tho-10960740.htm
 - **Ngọn lửa dưới chân bà** – ma trơi · làng ven đồng Bắc Trung Bộ, mùa gặt · bà cháu · ngọn lửa tìm lối tới ngôi mộ vô danh bị lấp, bà phải nhận lỗi và trả lại lối đi. Luật hư cấu. Nền dân gian: https://cand.vn/doi-song-van-hoa/ma-troi-lap-loe-nhay-mua-trong-van-hoa--i789502/
-- **Cái bóng trên khăn tang** – thần trùng · làng ven sông Nam Bộ, mùa nước lên · chị em dâu · bóng đen lớn dần mỗi lần một người trong họ bị đổ lỗi cho tang sự; người kể minh oan cho chị dâu. Luật hư cấu. Nền dân gian: https://beta.tapchinghiencuuphathoc.vn/trung-tang-giai-trung-tang-trong-doi-song-van-hoa-ton-giao-cua-nguoi-viet.html
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
