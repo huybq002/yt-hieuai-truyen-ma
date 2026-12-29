@@ -21,6 +21,8 @@
 - *(Gợi ý 27/12/2026, chi tiết ở "Tập 6 - ý tưởng/y-tuong.md")* **Heo năm móng** – miền Tây · mẹ chồng nàng dâu · nó là người cả nhà đã nợ. **Bà đếm trong chum** – thần trùng, Bắc Bộ · bà cháu · trùng chỉ bắt máu mủ, người kể biết mình không phải cháu ruột.
 - *(Gợi ý 28/12/2026, chi tiết ở "Tập 6 - ý tưởng/y-tuong-2.md")* **Cái hố thứ hai** – thần giữ của, duyên hải miền Trung · đôi sắp cưới · chủ cần người giữ mới. **Tôi ngồi sau lưng vợ** – ma giấu, trung du · vợ chồng, mẹ con · mẹ đã mất giấu con để thứ bắt người không tìm ra.
 - *(Gợi ý 28/12/2026, sau tập 7)* **Con gái về làm dâu nhà cha đã yểm** – bùa Lỗ Ban, làng mộc Bắc Bộ · cha con gái · hình nhân trên xà là do chính cha đặt. **Xó nhà giữ người** – ma xó, vùng cao · chị dâu, em chồng · em "bỏ đi" vẫn ở trong xó vì chị đổ tội lấy vòng bạc.
+- *(Gợi ý 29/12/2026 sau khi nghiên cứu kênh khác, chi tiết ở `nghien-cuu-kenh.md`)* **Đừng tắt đèn khi mẹ bảo** – ma trơi · mẹ chồng nàng dâu · đèn ngoài đồng là mẹ thật. **Đừng nghe loa lúc ba giờ sáng** – cáo phó đọc trước · mẹ con · mẹ xin đổi tên. **Đừng nằm giường gỗ đa** – mộc tinh · cha con trai · cha quỵt lời hứa với cây.
+- Kênh Dạ Hành Dị Tạp đã làm thần trùng đếm khăn, heo năm móng, bùa trên xà: ba ý để dành cùng loại phải đổi mạnh.
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
