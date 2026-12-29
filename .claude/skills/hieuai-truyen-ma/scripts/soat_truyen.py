@@ -7,15 +7,19 @@ import sys, os, re, glob, unicodedata
 TIEU_DE = '## Bảng giữ người nghe'
 # hàng: (bắt buộc, cài trong khoảng %, trả trong khoảng %, cài→trả cách nhau ít nhất %, nhiều nhất %)
 LUAT = {
+    'Luật ở câu đầu':        (True,  (0, 3),   (0, 45),   0,  100),
     'Móc chưa lộ đáp án':    (True,  (0, 3),   (15, 100), 0,  100),
+    'Đếm ngược theo được':   (True,  (0, 22),  (55, 100), 30, 100),
     'Vật chứng':             (True,  (0, 45),  (50, 100), 20, 100),
     'Sự thật về người kể':   (True,  (0, 45),  (50, 80),  15, 100),
     'Ma như người thường':   (False, (0, 100), (0, 100),  0,  100),
     'Bình yên giả':          (False, (0, 100), (0, 100),  0,  12),
     'Báo động giả hóa thật': (False, (0, 100), (0, 100),  0,  6),
     'Người kể bị dồn':       (False, (20, 80), (0, 100),  0,  100),
+    'Kết giả rồi dồn chứng': (False, (60, 90), (60, 100), 1,  30),
+    'Câu cuối cho người xem': (False, (0, 15), (95, 100), 0,  100),
 }
-BO_TOI_DA = 2
+BO_TOI_DA = 3
 
 
 def gon(s):

@@ -132,6 +132,14 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 
 **Kỹ thuật kể** (người dùng đặt, 29/12/2026: lấy điểm hay của truyện audio mẫu cho mọi tập sau): xem mục 3, “Bảng giữ người nghe”.
 
+**Học từ kênh đang đông người xem (29/12/2026, người dùng đặt; số liệu ở `nghien-cuu-kenh.md`)**
+- Người xem tua lại nhiều nhất chỗ **luật bị phá**, chỗ **đọc luật**, chỗ **lật**: viết ba chỗ đó kỹ nhất.
+- Đồ vật đời nay (điện thoại, camera, loa phường, xe) làm cửa cho ma vào thì người xem thấy gần. Mỗi lần gợi ý 3 ý phải có ít nhất 1 ý đời nay.
+- Tên video ưu tiên một trong hai dạng: “Đừng …” (kiêng kỵ) hoặc đồ vật + con số (“chiếc khăn thứ 32”). Vẫn đúng nội dung.
+- Ảnh bìa: bản A giữ chữ tối đa 2 từ; bản B được 2–5 từ to, trắng và đỏ, có thể nói thẳng với người xem. Cả hai có **một thứ “sai” nhìn ra ngay** (người không mặt giữa đám tang).
+- Trước khi gợi ý, đọc mục “đụng hàng” trong `nghien-cuu-kenh.md`; đề tài kênh khác đã làm nổi thì đổi hẳn góc.
+- Không học: chuyển lời truyện dịch của nước ngoài.
+
 **Câu chữ**
 - Câu người kể 6–16 chữ, mỗi câu một hình. Đặt chữ báo hiệu ("cất tiếng", "quay lại", "mở mắt") ngay trước lúc ma hiện để hình bám vào.
 - Tránh chữ máy dễ nghe nhầm hoặc khó nghe khi mất hình (chôn/trôn, gốc/góc) ở câu then chốt; nếu cần thì thêm chữ đỡ: "chôn cất", "gốc cây gáo".
@@ -149,6 +157,8 @@ Lập ngay ở bước dàn ý, điền câu thật khi viết xong kịch bản
 
 | Hàng | Câu cài → câu trả | Vị trí | Ví dụ (viết mới mỗi tập, đừng chép) |
 |---|---|---|---|
+| Luật ở câu đầu * | Câu đầu tiên là một điều kiêng kỵ lạ → lúc nó bị phá | cài ≤ 3%, trả ≤ 45% | “Quê tôi có tang, việc đầu tiên là đếm khăn.” |
+| Đếm ngược theo được * | Đặt ra cái người xem đếm được → nấc cuối | cài ≤ 22%, trả ≥ 55%, cách ≥ 30% | Ba món nó cần lấy đủ; vết hằn khép dần vòng cổ tay; bảy thửa ruộng |
 | Móc chưa lộ đáp án * | Câu hỏi trái lẽ → lúc người nghe biết sự thật | cài ≤ 3%, trả ≥ 15% | “Thằng Đắc đang ở nhà nó. Vậy ai đang gõ cửa?” |
 | Vật chứng * | Chi tiết nhỏ → lấy ra đúng lúc lật | cài ≤ 45%, trả ≥ 50%, cách ≥ 20% | Vạt áo dính bùn cất đáy hòm, đến lúc thú tội mới đặt ra |
 | Sự thật về người kể * | Dấu hé người kể giấu gì → thú ra: chuyện ma là chuyện của chính mình | cài ≤ 45%, trả 50–80% | “Đó là câu tôi kể cho cả làng nghe.” → “Tôi nhắm mắt.” |
@@ -156,8 +166,14 @@ Lập ngay ở bước dàn ý, điền câu thật khi viết xong kịch bản
 | Bình yên giả | Lời giải thích rất có lý, người nghe thở ra → bằng chứng phá nó | cách ≤ 12% | “Đêm qua tao say” → bàn tay đủ năm ngón |
 | Báo động giả hóa thật | “Chỉ là cái áo phơi” → “nhà tôi không ai có áo ấy” | cách ≤ 6% | |
 | Người kể bị dồn | Người thân tin thứ kia, không tin người kể → lúc người thân quay lại | cài 20–80% | Vợ bạn đóng cổng → mở cổng |
+| Kết giả rồi dồn chứng | “Thế là xong” → bằng chứng nhỏ dồn lại, người nghe biết trước người kể | cài 60–90%, cách ≤ 30% | Chó nhà sủa chủ; thèm món chưa từng ăn |
+| Câu cuối cho người xem | Câu hỏi treo ở đầu → câu nói thẳng với người đang xem | cài ≤ 15%, trả ≥ 95% | “Màn hình sắp tối, bạn nhìn vào đó xem…” |
 
-\* không được bỏ. Hàng khác bỏ tối đa 2, có lý do.
+\* không được bỏ. Hàng khác bỏ tối đa 3, có lý do.
+- **Câu đầu là luật, câu 2–3 là điều trái lẽ**, gói trong 10 giây đầu. Luật này đi cùng luật hook, không thay nó.
+- **Luật của ma đọc gọn, đếm được** (một, hai, ba), rồi phá từng món. Người xem tự đếm theo.
+- **Nấc leo thang:** cứ 2–3 phút một nấc; cú sợ nguy đến tính mạng đầu tiên nên có trước phút 8. Một cách giải bị thất bại trước khi có cách đúng.
+- **Từ sợ sang khóc:** dành 3–4 phút cuối cao trào cho người bị mất và người ở lại, có một đồ vật làm dấu (cái áo đỏ, cái cối trầu).
 - **Móc:** vẫn theo luật hook (hình rợn nhất ở khung đầu, cú lật trong 10 giây) nhưng **chưa cho thấy trọn con ma** và chưa nói nó là gì: chỉ bóng, tay, móng, giọng.
 - **Chỉ học cách kể**, không lấy cốt, tên, cảnh của ai. Không dùng đánh thuốc mê, cưỡng hiếp, quay lén để tạo cú sốc (YouTube hạn chế).
 - Không bắt chước chỗ dở của truyện audio: mở đầu chào hỏi, giải thích dài và lặp. Video có hình, mỗi câu phải có việc để vẽ.

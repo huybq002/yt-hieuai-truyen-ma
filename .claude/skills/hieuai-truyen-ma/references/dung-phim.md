@@ -28,6 +28,11 @@ Người xem bỏ đi nếu mấy phút đầu chỉ kể chuyện nền. Truy�
 - Mặt “dọa” phải khác hẳn mặt thường (hốc đen, miệng rạn, cổ xoay); nhân vật ác mà vẫn cười hiền thì người xem không thấy gì.
 - Vẫn theo `an-toan-youtube.md`: không máu, không vết thương, ma không chạm vào trẻ con.
 
+## Ba chỗ người xem tua lại (người dùng đặt 29/12/2026)
+- Chỗ **đọc luật, phá luật, lật sự thật**: nhiều góc máy nhất, đồ vật và mặt hiện rõ, không để tối đến mức không thấy.
+- Đọc luật “một, hai, ba” thì mỗi món một góc cận riêng; lúc phá món nào, chiếu lại đúng góc ấy.
+- **Đồng hồ đếm phải nhìn thấy:** mỗi nấc nhích hiện chữ nhỏ bằng `chu_man` (“CÒN BA ĐÊM”, “MỘT TRONG BA”) kèm cận cảnh vật đang đếm. Chữ 2–4 tiếng, hiện 2–3 giây, không che mặt.
+
 ## Mốc từ giọng thật
 Trong `doan.py` không gõ số giây tay (giọng thật sẽ khác giọng nháp):
 `M.cau('Đó là')` lúc bắt đầu dòng phụ đề · `M.cau('Mót ơi',1)` lần thứ hai · `M.het('…')` lúc dứt câu · `M.chu('cất',sau)` lúc nói một chữ. Cất vào `moc(M)` rồi dùng `T['tên']` trong góc máy; hàm góc máy tạo bằng xưởng mà cần `T` thì bọc: `def g(t,a,b): return MaHien('gao',T['nguoc'],T['mo'])(t,a,b)`.

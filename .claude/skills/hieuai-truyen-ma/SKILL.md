@@ -17,6 +17,7 @@ Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: 
 | Cần gì | Đọc |
 |---|---|
 | Ý tưởng, dàn ý, kịch bản, câu rào, mô tả YouTube | `references/viet-truyen.md` |
+| Kênh khác đang làm gì, điểm hay, đề tài đụng hàng | `references/nghien-cuu-kenh.md` (đọc trước khi gợi ý) |
 | Tập đã làm, ý đã gợi, điều phải tránh trùng | `references/so-tap.md` (đọc trước khi gợi ý, ghi lại sau khi chọn) |
 | Nhân vật, nền, màu, ánh sáng; vẽ thêm người/cảnh | `references/hinh.md` + xem `assets/nhan-vat/*.png`, `assets/bang-nen.png` |
 | Góc máy, hiệu ứng, nhịp cắt, mặt ma, phụ đề | `references/dung-phim.md` |
@@ -81,7 +82,7 @@ Cả tập: `tm.py dung-het "<tập>"` (chạy nền; đoạn chưa sửa thì g
 `tm.py ghep "<thư mục tập>"` nối các đoạn, chỉnh âm lượng một lần cho cả phim, ra `2. Video/`. Soi theo `tu-kiem.md`. **Chỉ giao bản 1080p, không sinh bản 720p** (luật người dùng đặt). File quá nặng để gửi trong app thì `tm.py gui "<tập>"` (nén 2 lượt, vẫn 1920×1080; mặc định 380 MB). Giao video + mô tả YouTube + ảnh bìa + bảng nhân vật; nói thẳng chỗ chưa ổn và chỗ cần tai người nghe.
 
 ### 6b. Bộ đăng YouTube và ảnh bìa
-Viết `2. Video/mo-ta-youtube.md` (3 tiêu đề, mô tả có câu rào và mốc thời gian theo độ dài thật của từng đoạn, không lộ kết, thẻ, lưu ý khi đăng, bảng nhân vật – giọng). Ảnh bìa **vẽ bằng chính hình của tập** (chép `anh_bia.py` của tập trước vào `3. Dựng/` rồi đổi bố cục): 2 bản A/B, 1920×1080, dưới 2 MB, chữ chính tối đa 2 từ, chữ không che mặt ma hay đồ vật chính. Vẽ xong phải mở ảnh xem.
+Viết `2. Video/mo-ta-youtube.md` (3 tiêu đề, mô tả có câu rào và mốc thời gian theo độ dài thật của từng đoạn, không lộ kết, thẻ, lưu ý khi đăng, bảng nhân vật – giọng). Ảnh bìa **vẽ bằng chính hình của tập** (chép `anh_bia.py` của tập trước vào `3. Dựng/` rồi đổi bố cục): 2 bản A/B, 1920×1080, dưới 2 MB, chữ chính bản A tối đa 2 từ, bản B 2–5 từ (`viet-truyen.md`, mục 2), chữ không che mặt ma hay đồ vật chính. Vẽ xong phải mở ảnh xem.
 
 ### 7. Làm giàu kho
 Nhân vật, nền, đồ vật mới dùng được cho tập khác thì chuyển vào `engine/` (nhanvat.py, canh.py, nen.py), vẽ lại bảng bằng `python engine/bang.py`, ghi vào `so-tap.md`. Sửa engine xong phải dựng lại thử `templates/vi-du-mien-bac` (chép ra chỗ khác, giọng nháp) để chắc không hỏng tập cũ. Người dùng chê điều gì thì ghi luật mới vào đúng file references để tập sau không lặp lại.
