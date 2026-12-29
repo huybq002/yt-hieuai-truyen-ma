@@ -143,7 +143,15 @@ K[100]=[B('lan',F('dem',N('sang',1180,1020,1.6,'thuong',dang='quy',flip=True,voi
 def bun_keo(t,u):
     s=ln('M0,0 C220,30 420,-60 640,-150 C760,-200 860,-190 960,-230',c='#1A1008',w=120,e='opacity=".92"')+ln('M20,-18 C240,0 430,-90 650,-176',c='#4A3018',w=22)
     return s+''.join(el(x,y,20,14,'#1A1008',0) for x,y in((150,80),(330,-90),(520,-20),(690,-230),(780,-120)))
-K[101]=[B('lan',F('som',I(lambda:p('M-260,-30 C-160,-90 40,-20 190,-70 L260,50 C100,90 -120,40 -250,80Z','#5A4A52',10)+p('M-90,-20 l60,10 l-20,40Z','#1A1014',5),x=620,y=920,s=1.1),O(bun_keo,780,930,1.0)),lambda t,u:toi_(.05),loc='som',z=(1.04,1.2),at=(820,800),to=(1180,720),amb='rung_ngay')]
+def chan_trong(t,u):
+    s=p('M330,880 C460,800 620,860 760,830 C880,810 960,900 900,980 C760,1020 620,960 500,1010 C400,1030 300,970 330,880Z','#6A5466',11)
+    s+=ln('M390,900 q150,40 300,-10 t200,40 M420,970 q120,-30 260,0',c='#4A3A4A',w=12)+p('M560,880 l80,6 l-30,60 l-26,-30Z M760,930 l60,-20 l0,50Z','#120A10',5)
+    s+=ln('M880,940 C1100,920 1200,860 1340,780 C1420,730 1500,700 1640,640',c='#2A1C12',w=70,e='opacity=".75"')
+    for i in range(int(2+6*kep(u/2.5))):
+        k=i/7; x=1000+640*k; y=920-270*k+(44 if i%2 else -44)
+        s+=V_.g(x,y,.42*(1-.45*k),V_.dau_chan(False,'#140C08'),62)
+    return s
+K[101]=[B('lan',F('som',chan_trong),lambda t,u:toi_(.05),loc='som',z=(1.04,1.2),at=(820,800),to=(1180,720),amb='rung_ngay')]
 def vac(n,x,y,s=1.5,bieu='so',di=None,dur=4.0,nghieng=16):
     def f(t,u):
         X=x if not di else di[0]+(di[1]-di[0])*kep(u/dur)
@@ -185,7 +193,7 @@ def nam_chong(n,x=820,y=760,s=2.3,bieu='nham',chop_=False):
     return (F('lua',I(lambda:p('M-640,60 H700 V130 H-640Z','#6E5832',10)+''.join(p(f'M{a},130 h70 v200 h-70Z','#35200F',9) for a in(-580,560)),x=960,y=790,loc=False)),
             M(n,bieu,x=x-260,y=y-70,s=s*.95,rot=-78,than=False,chop_=chop_),
             O(lambda t,u:p(f'M-300,-70 C-120,{-150-10*math.sin(t*1.8):.0f} 180,-90 560,-40 L580,60 H-300Z','#4E3E52',11)+ln('M-240,-20 q300,-50 760,30',c='#3A2E40',w=12),x+120,y+40,1.0))
-K[115]=[B('nha',*nam_chong('sang'),hu_o(400,650,.95,.7),z=(1.02,1.2),at=(880,640))]
+K[115]=[B('nha',*nam_chong('sang'),hu_o(215,800,.62,.7),z=(1.02,1.2),at=(880,640))]
 K[116]=[B('rung_dem',mo_mong(N('dac',960,1070,1.55,'buon','DAC',nghieng=18,o=.95),mua_(.5,220)),z=(1.0,1.18),at=(960,560),amb='mua_')]
 K[117]=[B('rung_dem',mo_mong(M('dac','hon',x=960,y=430,s=3.4,chop_=False,xanh=0),lambda t,u:''.join(el(960+sx*118,410,44,30,'#8CFFC0',0,f'opacity="{.7*em((u-.5)/.6):.2f}" filter="url(#r_mo9)"')+el(960+sx*118,408,13,13,'#F0FFF8',0,f'opacity="{em((u-.5)/.6):.2f}"') for sx in(-1,1))),
          O(lambda t,u:el(0,0,44+40*em((u-.8)/.7),30+80*em((u-.8)/.7),'#030102',8),958,610,1.0),mua_(.4,180),sam_((.3,.6)),z=(1.02,1.3),at=(960,500),amb='mua_')]

@@ -36,7 +36,7 @@ K[122]=[B('cong_lang',dan_lang((230,480,1460,1710),vo=True),gia(1000,1050,1.75,'
 K[123]=[B('cong_lang',M('man','khoc',x=760,y=560,s=2.5,rot=20),mgia(x=1100,y=380,s=2.9,liec=14),O(lambda t,u:p('M-300,-1100 h90 v2200 h-90Z','#1A120A',9),300,540,1.0),z=(1.0,1.2),at=(1000,440),to=(1080,400))]
 # ---- đoạn 28 ----
 K[124]=[B('san_chieu',gia(760,1050,1.75,'cuoi','GIA',dang='quy',voi_phai=(1030,840),voi_trai=(960,900)),N('bong',1340,1020,1.75,'so'),z=(1.04,1.14),at=(1000,680))]
-K[125]=[B('san_chieu',N('bong',900,1150,2.6,'so','BONG',liec=0),F('am',O(lambda t,u:p('M-190,-640 C-240,-200 -200,200 -230,600 L170,600 C140,200 200,-200 150,-640Z',NV['man']['ao'],13)+ln('M-30,-500 q40,500 0,1000',c=NV['man']['ao2'],w=18),1010,640,1.0)),z=(1.06,1.2),at=(900,640))]
+K[125]=[B('san_chieu',N('bong',900,1150,2.6,'so','BONG',liec=0),N('man',1190,1330,4.1,'so',bong=False),z=(1.06,1.2),at=(920,600))]
 K[126]=[B('san_chieu',dan_lang((260,520,1500,1760),vo=False,s=1.35),gia(960,1060,1.9,'thuong'),z=(1.0,1.12),at=(960,560)),('Nó thì không',B('san_chieu',mgia(bieu='thuong',liec=0),lambda t,u:toi_(.3*em(u/1.5)),z=(1.06,1.3),at=(960,420)))]
 # ---- đoạn 29 ----
 def ngoeo(y=640,hit=0.0):
@@ -118,7 +118,12 @@ K[149]=[B('gieng',O(lambda t,u:p(f'M-420,-80 C-200,{-190+20*math.sin(t*6):.0f} 2
          O(lambda t,u:V_.ban_tay(NV['man']['da'],NV['man']['ao'],cong=.9),760,760,.95,r=132,run=7),O(lambda t,u:V_.ban_tay(NV['man']['da'],NV['man']['ao'],cong=.9),1180,760,.95,r=-132,run=7),z=(1.04,1.18),at=(960,700)),
        ('Đêm anh ấy không',B('nha',*nam_chong('man',y=800,chop_=False),mgia(x=1120,y=420,s=2.2,bieu='nham',rot=-24),z=(1.04,1.18),at=(860,580),amb='dem_lang'))]
 K[150]=[B('gieng',M('man','khoc','MAN',x=960,y=440,s=3.3,liec=10),suong(900,.2),z=(1.03,1.18),at=(960,440))]
-K[151]=[B('gieng',M('sang','buon',x=1100,y=470,s=2.8,liec=14,rot=12),O(lambda t,u:p(f'M-90,-240 C-30,-80 -130,80 -60,260 L90,250 C20,80 120,-80 70,-240Z',NV['dacgia']['ao'],11)+''.join(el(((i*31)%60)-30,260+300*((u+i*.23)%1),8,14,'#BFD8E8',3) for i in range(5)),420,520,1.0,r=14,run=4),z=(1.02,1.12))]
+def vat_ao(t,u):
+    w=8*math.sin(u*4)
+    s=p(f'M620,{860+w} C720,790 800,930 900,{855-w} C1000,790 1090,930 1180,{850+w} L1200,{940+w} C1090,1010 1000,880 900,{945-w} C800,1010 720,880 610,{945+w}Z',NV['dacgia']['ao'],12)
+    s+=ln(f'M700,{840+w} q60,60 -10,100 M860,{850-w} q70,50 0,100 M1040,{850-w} q70,50 0,100',c='#1C2A24',w=13)
+    return s+''.join(el(760+i*78+((i*31)%40),960+120*((u*1.3+i*.29)%1),7,13,'#BFD8E8',3) for i in range(5))
+K[151]=[B('gieng',M('sang','buon',x=960,y=380,s=2.5,liec=16,rot=12),F('am',vat_ao,O(lambda t,u:V_.ban_tay(NV['sang']['da'],NV['sang']['ao'],cong=.9),600,900,.72,r=98,run=4),O(lambda t,u:V_.ban_tay(NV['sang']['da'],NV['sang']['ao'],cong=.9),1215,900,.72,r=-98,run=4)),z=(1.02,1.12),at=(940,640))]
 # ---- đoạn 35: gà nhà Mận ----
 def long_ga(u_off=0.0,n=40,roi_=True):
     def f(t,u):

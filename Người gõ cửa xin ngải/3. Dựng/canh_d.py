@@ -1,5 +1,6 @@
 """Cảnh 179–249 (đoạn 41–55): tiếng gõ, con thú, mười ngón tay, ông Tư, làng vây."""
 from kit import *
+from canh_b import nam_chong
 from canh_c import cho_,gia,mgia,dan_lang,khe,long_ga,mep_gao,mat_nguoc,nuoc_
 from canh_cau import _go
 K={}
@@ -33,7 +34,7 @@ K[184]=[B('san_toi',vung_lua,z=(1.04,1.16),at=(900,640),rung=.45),('Cút về r�
 def mat_thu_to(cx=960,cy=470,sc=1.6,mo=1.0):
     return O(lambda t,u:H.mat_thu(t,0,0) if mo else '',cx,cy,sc)
 K[185]=[B('san_toi',TH(900,780,1.3,quay=.2,q1=1.0,di=(900,620),dur=2.6),suong(880,.2),lambda t,u:toi_(.55*kep((u-2.0)/1.2)),z=(1.04,1.18),at=(800,680)),
-        ('ngoái nhìn tôi',B('toi',O(lambda t,u:V_.mat_to(liec=-14,c='#4A2408',trang='#C8BCA8'),960,540,1.45,loc=False),lambda t,u:''.join(ln(f'M{x},{y} q30,{60 if y<300 else -60} {70},{130 if y<300 else -130}',c='#0C0C12',w=38) for y in(40,1040) for x in range(100,1900,70)),mo_(1.0,2.2),z=(1.0,1.14),amb='dem_lang'))]
+        ('ngoái nhìn tôi',B('toi',O(lambda t,u:V_.mat_to(liec=-14,c='#4A2408',trang='#C8BCA8'),960,540,1.45,loc=False),lambda t,u:''.join(ln(f'M{x},{y} q30,{60 if y<300 else -60} {70},{130 if y<300 else -130}',c='#0C0C12',w=38) for y in(40,1040) for x in range(100,1900,70)),z=(1.0,1.14),amb='dem_lang'))]
 # ---- đoạn 42: mẹ mở cửa ----
 def then_go(k=0.0): return O(lambda t,u:p('M-330,-34 H330 V34 H-330Z','#8A5E32',11)+ln('M-300,-6 H300',c='#6A4420',w=9)+p('M-190,-60 h80 v120 h-80Z M120,-60 h80 v120 h-80Z','#4A3018',9),960,560,1.0)
 K[186]=[CUA(cua(rung=(.15,.6)),N('me',1350,1060,2.0,'nham',flip=True,voi_phai=(1010,660),di=None,nghieng=12),z=(1.02,1.14),at=(1060,620)),
@@ -115,13 +116,13 @@ K[214]=[B('nha',cua_so_toang(1360,420),O(chieu_lom,820,850,1.0),den(360,720,1.1)
 # ---- đoạn 48: ông Tư ----
 def tu_nam(vai=None,bieu='nham',x=900,y=740):
     return (M('tu',bieu,vai,x=x-300,y=y-40,s=2.1,rot=-72,than=False,chop_=False),O(lambda t,u:p(f'M-300,-60 C-120,{-130-14*math.sin(t*2.6):.0f} 180,-80 520,-30 L540,80 H-300Z','#4A4038',11),x+100,y+40,1.0))
-K[215]=[B('nha_tu',*tu_nam(),den(1500,900,.8,.6),N('sang',1420,1050,1.6,'so',dang='quy',flip=True,voi_phai=(1150,760)),khoi_(520,620,.5,'#C8D0D0',3,.4),z=(1.02,1.16),at=(900,660))]
+K[215]=[B('nha_tu',*nam_chong('tu',y=800),den(1500,900,.8,.6),N('sang',1420,1050,1.6,'so',dang='quy',flip=True,voi_phai=(1150,760)),khoi_(520,620,.5,'#C8D0D0',3,.4),z=(1.02,1.16),at=(900,660))]
 def nam_co_tay(n1,n2,cong=.8):
     return [O(lambda t,u:H.canh_tay((-700,260),(-360,0),(0,0),NV[n2]['da'],NV[n2]['ao'],5.0),900,620,1.0),
             O(lambda t,u:ln('M0,0 L220,-30',c=C_,w=100)+ln('M0,0 L220,-30',c=NV[n2]['da'],w=80),900,620,1.0),
             O(lambda t,u:H.canh_tay((720,-300),(420,-10),(0,0),NV[n1]['da'],NV[n1]['ao'],4.6),1040,640,1.0),
             *[O(lambda t,u:ln('M40,-90 Q-40,-20 -6,90',c=C_,w=56)+ln('M40,-90 Q-40,-20 -6,90',c=NV[n1]['da'],w=40)+V_.mong(-4,108,104,64,24,'#C0A04A'),920+i*66,615-i*8,1.0) for i in range(3)]]
-K[216]=[B('nha_tu',M('tu','sung','TU',x=1240,y=400,s=2.5,rot=-14,chop_=False),*nam_co_tay('tu','sang'),z=(1.04,1.16),at=(960,560),rung=.1),
+K[216]=[B('nha_tu',M('tu','sung','TU',x=520,y=380,s=2.5,rot=14,chop_=False),*nam_co_tay('tu','sang'),z=(1.04,1.16),at=(960,560),rung=.1),
         ('ta cũng thấy',B('nha_tu',M('tu','thuong','TU',x=960,y=440,s=3.4,liec=6),lambda t,u:toi_(.2),z=(1.04,1.18)))]
 def ke_bong(**k): return lambda t,u:V_.g(960,1080,1.5,V_.ke_gay(t,**k))
 K[217]=[B('vach_toi',bong(ke_bong(mat=0),o=.82),den(230,900,1.0),z=(1.02,1.18),at=(960,480),amb='bep_dem')]

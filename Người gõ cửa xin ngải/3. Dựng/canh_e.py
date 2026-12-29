@@ -69,7 +69,8 @@ def lung_ao(t,u): return p('M-520,520 C-560,0 -340,-420 0,-440 C340,-420 560,0 5
 def tay_truot(t,u):
     k=em((u-1.2)/2.2)
     return V_.g(-80,-160+420*k,1.0,V_.ban_tay(NV['dac']['da'],NV['dac']['ao'],ut=False,cong=.75-.45*k),22)+''.join(ln(f'M{-190+i*70},{-260} q6,{200*k:.0f} 0,{360*k:.0f}',c='#241A14',w=14) for i in range(4) if k>0)
-K[265]=[B('lan',F('dem',O(lung_ao,1000,620,1.05),O(tay_truot,960,620,1.0)),mua_(.25,120),z=(1.04,1.2),at=(940,600),amb='mua_')]
+def dau_sau(t,u): return el(960,150,215,200,NV['sang']['toc'],12)+ln('M800,100 q160,-90 320,0 M780,180 q70,90 40,150 M1120,170 q-60,100 -20,160',c='#000',w=9)
+K[265]=[B('lan',F('dem',O(lung_ao,1000,620,1.05),dau_sau,O(tay_truot,960,620,1.0)),mua_(.25,120),z=(1.04,1.2),at=(940,600),amb='mua_')]
 # ---- đoạn 60: bàn tay trong đêm ----
 def man_mua(t,u): return mua(t,.75,240)+mua(t+3,.4,160)
 K[266]=[B('rung_dem',man_mua,O(lambda t,u:V_.tay_dai(t,u,ngai_=False),700,760,1.15,di=(2000,330,860,720),dur=2.4),lambda t,u:'<path d="M-40,-40 H1960 V150 L1500,230 L960,120 L420,240 L-40,160Z" fill="#141E0C"/>',z=(1.02,1.16),at=(960,620),amb='mua_')]
@@ -89,8 +90,8 @@ K[269]=[B('rung_dem',man_mua,O(nuot,960,1150,1.6),sam_((.15,.3,2.35)),z=(1.04,1.
 def chay_(x,y,s,di,dur,bieu='so',tram_=True,nga=0.0):
     def f(t,u):
         X=di[0]+(di[1]-di[0])*kep(u/dur); h=abs(math.sin(t*8))*24
-        r=N('sang',X,y-h,s,bieu,nghieng=26+nga,tt=(60*math.sin(t*8),-20),tp=(-60*math.sin(t*8),20))(t,u)
-        if tram_: r+=F(LS[0],lambda t2,u2:V_.g(X+20*s,y-330*s-h,.36*s,V_.tram(t2,0),22))(t,u)
+        r=F(LS[0],lambda t2,u2:V_.g(X-10*s,y-245*s-h,.42*s,V_.tram(t2,0),22))(t,u) if tram_ else ''
+        r+=N('sang',X,y-h,s,bieu,nghieng=26+nga,tt=(60*math.sin(t*8),-20),tp=(-60*math.sin(t*8),20))(t,u)
         return r
     return f
 K[270]=[B('lan',M('sang','sung',x=960,y=440,s=3.2,chop_=False,run=3),mua_(.4,160),z=(1.02,1.2),amb='mua_'),

@@ -86,7 +86,10 @@ def co_gan(t,u):
     s+=''.join(ln(f'M{x},-190 q{x*.14+r:.0f},200 {x*.4:.0f},440',c='#7A2A22',w=10+26*k) for x in(-160,-60,70,170))+''.join(ln(f'M{x},-60 q{40},40 {20},130',c='#5A2A5A',w=8*k) for x in(-190,-20,120))
     s+=p(f'M-190,{-440+r:.0f} C-60,{-500-50*k:.0f} 60,{-500-50*k:.0f} 190,{-440-r:.0f} C60,{-400+40*k:.0f} -60,{-400+40*k:.0f} -190,{-440+r:.0f}Z','#5A1A18',12)
     return s
-K[332]=[ru(O(co_gan,960,640,1.0),lambda t,u:toi_(.14),z=(1.04,1.24),at=(960,500),amb='dem_lang',rung=.0),('Nó không nín',ru(*bit_mieng(s=4.0,y=420,run=10),z=(1.04,1.2),rung=.0,amb='dem_lang'))]
+def co_noi_gan(t,u):
+    k=em(u/1.6); r=4*math.sin(t*33)
+    return mgia(x=960,y=330,s=3.4,bieu='nham')(t,u)+''.join(ln(f'M{x+r:.0f},690 q{(x-960)*.12:.0f},150 {(x-960)*.4:.0f},330',c='#7A2A22',w=8+18*k) for x in(840,915,1010,1085))+''.join(ln(f'M{x},760 q30,40 14,120',c='#5A2A5A',w=7*k) for x in(790,955,1140))
+K[332]=[ru(co_noi_gan,lambda t,u:toi_(.14),z=(1.04,1.24),at=(960,500),amb='dem_lang',rung=.0),('Nó không nín',ru(*bit_mieng(s=4.0,y=420,run=10),z=(1.04,1.2),rung=.0,amb='dem_lang'))]
 def nguc_ngang(t,u):
     k=em(u/.5)
     return mgia(x=960,y=470-60*k,s=3.3,bieu='nham')(t,u)+V_.g(960,610-60*k,.5+.3*k,V_.mieng_ngai(t,.2+.9*k,dom=2,rang=True,hong=False))
@@ -167,7 +170,7 @@ def khep_ham(t,u):
     k=em((u-.2)/1.5)
     return ham_(lambda u_:1.0-.92*k,1060,520,1.25)(t,u)
 K[346]=[nen_thu(O(lambda t,u:V_.ban_tay(NV['sang']['da'],NV['sang']['ao'],cong=.6),700,720,1.05,r=66),khep_ham,mo_(2.2,4.2),z=(1.04,1.16),rung=1.55)]
-K[347]=[B('toi',M('sang','sung',x=960,y=450,s=3.6,chop_=False,o=.42,run=1.5),lambda t,u:toi_(.45+.2*abs(math.sin(t*1.6))),z=(1.0,1.12),amb='dem_lang'),
+K[347]=[B('toi',M('sang','sung',x=960,y=450,s=3.6,chop_=False,o=.8,run=1.5),lambda t,u:toi_(.2+.2*abs(math.sin(t*1.6))),z=(1.0,1.12),amb='dem_lang'),
         ('hàm nó mở ra',nen_thu(ham_(lambda u:.1+.9*em(u/1.2),1060),O(lambda t,u:V_.ban_tay(NV['sang']['da'],NV['sang']['ao'],cong=.7),700,720,1.05,r=66,di=(700,720,460,820),dur=1.4),lambda t,u:toi_(.6*(1-em(u/1.0)))))]
 # ---- đoạn 77: đừng thưa ----
 def om_nam(*lop,z=(1.02,1.14),at=(960,700),toi__=.3,to=None):
@@ -201,7 +204,8 @@ K[354]=[B('san_toi',F('dem',lambda t,u:V_.g(900+1400*em(u/2.6),1090,1.5,f'<g tra
 # ---- đoạn 78: gần sáng ----
 def san_sang(*lop,z=(1.02,1.14),at=(960,700),to=None,bg='san_ngay',toi__=.16): return B(bg,*lop,lambda t,u:toi_(toi__,'#2A2A4A'),troi_hung(.5,.9,3.0),z=z,at=at,to=to,amb='ban_ngay')
 def chan_dap(x,y,s=1.0): return F('am',O(lambda t,u:p(f'M-420,30 C-300,{-130-12*math.sin(t*2.6):.0f} 60,-90 430,20 C440,90 200,130 -20,120 C-260,130 -440,100 -420,30Z','#6A5A64',11)+ln('M-280,20 q200,-50 500,10 M-200,80 q200,-20 420,0',c='#4A3E46',w=11),x,y,s))
-def dac_nam(vai=None,bieu='nham',x=620,y=800,s=1.9): return (M('dac_om',bieu,vai,x=x,y=y,s=s,rot=-74,than=False,chop_=False),chan_dap(x+560,y+70,1.0))
+def vai_nam(x,y,s): return F('am',O(lambda t,u:p('M-40,-70 C60,-110 260,-90 360,-20 L360,110 C240,140 40,140 -40,100 Z',NV['dac_om']['ao'],11),x,y,s/1.9))
+def dac_nam(vai=None,bieu='nham',x=620,y=800,s=1.9): return (vai_nam(x+40*s,y+20*s,s),M('dac_om',bieu,vai,x=x,y=y,s=s,rot=-74,than=False,chop_=False),chan_dap(x+560,y+70,1.0))
 K[355]=[san_sang(*dac_nam(),N('sang',1540,1060,1.75,'so',dang='quy',flip=True),z=(1.0,1.18),at=(860,740),to=(760,780))]
 K[356]=[san_sang(M('dac_om','thuong',x=960,y=440,s=3.2,rot=-22,chop_=True),lambda t,u:''.join(ln(f'M{800+i*46},{170+(i*31)%60} q{-60+i*11},90 {-90+i*22},{200+(i*47)%90}',c='#241C1C',w=8) for i in range(8)),chan_dap(960,900,1.7),z=(1.02,1.2),at=(960,450),toi__=.06)]
 K[357]=[san_sang(chan_dap(520,780,1.6),F('am',O(lambda t,u:V_.ban_tay(NV['dac_om']['da'],NV['dac_om']['ao'],ut=False,cong=.12),1100,660,1.45,r=84,di=(840,700,1100,660),dur=1.2)),

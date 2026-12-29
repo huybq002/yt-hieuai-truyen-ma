@@ -12,8 +12,8 @@
 - [x] 2. Dàn ý + bảng điềm + bảng kiểm chứng
 - [x] 3. Kịch bản (84 đoạn, người dùng đã duyệt 28/12)
 - [x] 4. Bộ sản xuất (câu rào, nhân vật, bối cảnh, mô tả, tag)
-- [ ] 5. Đoạn thử (đoạn 1, giọng thật VieNeu) đã gửi 29/12 → chờ người dùng duyệt
-- [ ] 6. Giọng thật (đã chốt 7 vai + người kể; mới đọc đoạn 1)
+- [x] 5. Đoạn thử (đoạn 1, giọng thật VieNeu) gửi 29/12, người dùng đã duyệt
+- [ ] 6. Giọng thật (đã chốt 7 vai + người kể; đang đọc 84 đoạn)
 - [ ] 7. Dựng từng đoạn
 - [ ] 8. Ghép, tự soi, giao
 
