@@ -121,3 +121,18 @@ TIENG[1]=[
  ('Trả đi',-.3,'tre_ket',.1,0),('Trả đi',.55,'mong',.13,0),('Trả đi',.7,'giat',.13,0),
  ('quay lưng ra cửa',1.6,'go_khe',.12,0),('quay lưng ra cửa',2.1,'go_khe',.14,0),
 ]
+
+# ================= ĐOẠN 2–84: khai theo số cảnh trong canh_a…f =================
+import importlib,os as _os
+from dao_dien import doc_doan
+_K={}
+for _m in ('canh_a','canh_b','canh_c','canh_d','canh_e','canh_g'):
+    if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),_m+'.py')): _K.update(importlib.import_module(_m).K)
+THIEU=[]
+for _so in range(2,85):
+    _ds=[]
+    for _n in dict.fromkeys(doc_doan(_so)[1]):
+        _g=_K.get(_n)
+        if not _g: THIEU.append(_n); continue
+        _ds.append((_n,_g[0])); _ds+=_g[1:]
+    if _ds: CAU[_so]=_ds

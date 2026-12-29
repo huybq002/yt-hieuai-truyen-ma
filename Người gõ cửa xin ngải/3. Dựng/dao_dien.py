@@ -52,14 +52,18 @@ def doc_doan(n,toi=None):
 # ================= ÁNH SÁNG =================
 def _mt(i,v): return f'<filter id="{i}" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feColorMatrix values="{v} 0 0 0 1 0"/></filter>'
 LOC=(_mt('f_dem','.54 0 0 0 0  0 .62 0 0 0  0 0 .8 0 .02 ')+_mt('f_lua','.98 0 0 0 .02  0 .8 0 0 0  0 0 .64 0 0 ')+_mt('f_am','1 0 0 0 0  0 .9 0 0 0  0 0 .76 0 0 ')
-    +_mt('f_som','.8 .05 .02 0 0  .03 .78 .05 0 0  .03 .08 .76 0 .01 ')+_mt('f_lanh','.3 .42 .08 0 0  .26 .52 .1 0 .01  .28 .46 .26 0 .04 '))
+    +_mt('f_som','.8 .05 .02 0 0  .03 .78 .05 0 0  .03 .08 .76 0 .01 ')+_mt('f_bong','0 0 0 0 .02  0 0 0 0 .015  0 0 0 0 .025 ')+_mt('f_lanh','.3 .42 .08 0 0  .26 .52 .1 0 .01  .28 .46 .26 0 .04 '))
 def anh_sang(bg):
-    if bg in('giuong','nha','bep','leu'): return 'lua'
-    if bg in('lang','rung_ngay','suoi','cong'): return 'som'
+    if bg in('giuong','nha','bep','nha_dac','vach_toi','nha_tu','mo_vang','toi_do'): return 'lua'
+    if bg in('lang','ruong','bui_tre','cho','san_ngay','san_chieu','hang_rao_ngay','nha_ngay'): return 'am'
+    if bg in('rung_ngay','suoi','lan_cu','khe_tram','cay_gio','gieng','nui_ngay','cong_lang','nha_tu_sang'): return 'som'
     return 'dem'
-AMB_BG=dict(cua_lip='dem_lang',giuong='dem_lang',san_dem='dem_lang',chieu='dem_lang',toi='dem_lang',lang='ban_ngay')
+AMB_BG=dict(lang='ban_ngay',ruong='ban_ngay',bui_tre='ban_ngay',cho='ban_ngay',san_ngay='ban_ngay',san_chieu='ban_ngay',hang_rao_ngay='ban_ngay',nha_ngay='ban_ngay',nui_ngay='ban_ngay',cong_lang='ban_ngay',gieng='ban_ngay',
+    rung_ngay='rung_ngay',suoi='suoi_',lan_cu='rung_ngay',khe_tram='rung_ngay',cay_gio='rung_ngay',nha_tu_sang='ban_ngay',
+    rung_dem='rung_khuya',lan='rung_khuya',nui_trang='rung_khuya',bep='bep_dem',nha_tu='bep_dem',vach_toi='bep_dem',nha_dac='bep_dem')
 def AMB_CUA(bg): return AMB_BG.get(bg,'dem_lang')
-AMB_THEM={'dem_lang':dict(de=-12,gio=-14),'ban_ngay':dict(chim=-10,gio=-14)}
+AMB_THEM={'dem_lang':dict(de=-12,gio=-14),'ban_ngay':dict(chim=-10,gio=-14),'rung_ngay':dict(chim=-6,gio=-12),'suoi_':dict(chim=-10,nuoc=-6),
+          'rung_khuya':dict(de=-6,gio=-10),'bep_dem':dict(lua=-9,de=-18),'mua_':dict(mua=-10,de=-20)}
 F=ron.DEFS+LOC
 
 # ================= KHUNG GÓC MÁY =================
@@ -193,7 +197,7 @@ def _theo_cau(M,ds,SC,NH,LOI,dau_):
     return out
 # tiếng động theo nhãn [SFX] của kịch bản: (tệp, to, lệch trái/phải, giây so với đầu câu)
 SFX_={'mèo gào':[('meo_gao',.15,-.2,-1.35)],'ngoáy trầu cạch cạch':[('ngoay_trau',.17,0,-1.1),('ngoay_trau',.14,0,.9)],'ngoáy trầu':[('ngoay_trau',.17,0,-1.1)],
- 'vật kim loại lăn':[('thau',.07,.3,-.9),('thau',.04,.4,-.5)],'cuốc đất':[('cuoc',.15,-.1,-1.4),('cuoc',.13,-.1,-.6)],'mèo gừ':[('meo_gu',.11,0,-1.2)],
+ 'vật kim loại lăn':[('go_khe',.09,.1,-.9),('go_khe',.05,.3,-.6)],'gỗ gõ hai tiếng':[('go_khe',.15,0,-1.2),('go_khe',.15,0,-.7)],'cuốc đất':[('cuoc',.15,-.1,-1.4),('cuoc',.13,-.1,-.6)],'mèo gừ':[('meo_gu',.11,0,-1.2)],
  'gỗ giường kẽo kẹt':[('ket',.13,-.2,-1.0)],'vỏ trứng nứt':[('nut_co',.14,0,-.5)],'chó tru':[('cho',.09,.5,-1.5)],'cào vải sột soạt':[('sot',.13,.2,-1.0),('sot',.11,.2,-.4)],
  'hơi thở':[('tho_so',.09,.3,-1.3)],'móng cào vách':[('mong',.13,-.7,-1.5),('mong',.13,0,-.9),('mong',.13,.7,-.3)],'tim đập':[('tim',.17,0,-1.4),('tim',.19,0,-.7)],
  'gõ chiếu':[('go',.08,0,-.7),('go',.08,0,-.3)],'hít hơi dài':[('hit',.17,0,-1.3)],'gậy gõ cửa':[('go',.15,0,-1.4),('go',.15,0,-1.0),('go',.15,0,-.6)],
@@ -220,7 +224,7 @@ def lam(so,toi=None):
     def tieng(M):
         r=[]
         from canh_cau import TIENG
-        if so not in (1,2):   # đoạn 1-2 khai tiếng tay; các đoạn sau lấy theo nhãn [SFX]
+        if so!=1:   # đoạn 1 khai tiếng tay; các đoạn sau lấy theo nhãn [SFX]
             d=_dau(M)
             for k,ds in SFX:
                 for ten_sfx in ds:

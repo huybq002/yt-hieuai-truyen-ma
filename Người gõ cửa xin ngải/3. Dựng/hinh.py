@@ -255,3 +255,7 @@ def ong_tay(W,d,sc,da,ao=None,tu=None,khuyu=None,w=52,vien=6.4):
     duong=f'M{P0[0]:.1f},{P0[1]:.1f} C{P1[0]:.1f},{P1[1]:.1f} {P2[0]:.1f},{P2[1]:.1f} {P3[0]:.1f},{P3[1]:.1f}'
     v=max(9,vien*sc+3)
     return (ron._ong(duong,2*r+2*v*.75,K)+ron._ong(duong,2*r,ao)+ron._ong('M'+' L'.join(toi),r*.6,'#000',.16)+ron._ong('M'+' L'.join(sang),r*.24,'#FFF',.2))
+def canh_tay(S,E,W_,da='#D9A67E',ao='#4C3B2C',k=1.0,dau_=19.0,co=13.0):
+    """một cánh tay liền khối (tay_mem) vẽ ở cỡ lớn k lần; S,E,W_ theo toạ độ khung"""
+    q=lambda v:(v[0]/k,v[1]/k)
+    return f'<g transform="scale({k})">'+ron.tay_mem(q(S),q(E),q(W_),da,ao,dau_,co)+'</g>'

@@ -578,8 +578,8 @@
 [CẢNH 203 | 14:37] Sang lùi ra cổng, sau lưng "Đắc" là buồng tối nơi Mận đang ru con.
 [KỂ] Cái thứ ấy đang ngồi trong sân nhà bạn tôi, cạnh vợ con bạn tôi.
 [CẢNH 204 | 14:43] Đêm, con thú nằm co trong mưa bên ngoài hàng rào, nhìn vào khung cửa sáng đèn.
-[KỂ] Còn thằng Đắc thật nằm ngoài mưa, nhìn vào nhà mình.
 [SFX] mưa rơi
+[KỂ] Còn thằng Đắc thật nằm ngoài mưa, nhìn vào nhà mình.
 
 ## Đoạn 46 – Hũ trống
 [NHẠC] căng
@@ -681,8 +681,8 @@
 [CẢNH 240 | 17:30] "Đắc" cười, lần đầu tiên há hết miệng, hai hàng răng dài và nhọn.
 [THOẠI | Đắc giả | giọng: nam, trẻ, chậm, lạnh] Tao đứng ngay ngoài lán. Tao thấy mày ngủ giả.
 [CẢNH 241 | 17:34] Sang giật tay ra, ngã ngửa, bò lùi ra cửa.
-[KỂ] Tôi giật được tay ra, bò về nhà, đóng then, ngồi run đến sáng.
 [SFX] then gỗ kéo
+[KỂ] Tôi giật được tay ra, bò về nhà, đóng then, ngồi run đến sáng.
 
 ## Đoạn 54 – Nửa nhỏ hơn
 [NHẠC] drone trầm
