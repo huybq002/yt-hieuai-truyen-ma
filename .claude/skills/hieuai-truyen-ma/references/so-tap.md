@@ -13,6 +13,10 @@
 - **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
 - **Ghế đầu bàn** – bản Mông · cha con · thứ ngồi vào ghế cha, ăn đủ bảy bữa thì thành cha. (Cũng đếm bảy bữa như tập 3: đổi luật nếu làm.)
 
+- **Gian nhà thứ tư** – bùa Lỗ Ban · làng mộc Bắc Bộ, mùa rét · thầy trò · nhà ba gian mọc gian thứ tư mỗi lần món nợ công bị chối bỏ; người kể trả lại danh dự cho thầy. Luật hư cấu. Nền dân gian: https://tuoitre.vn/plo/chuyen-xua-chuyen-nay-bua-lo-ban-mua-riu-qua-mat-tho-10960740.htm
+- **Ngọn lửa dưới chân bà** – ma trơi · làng ven đồng Bắc Trung Bộ, mùa gặt · bà cháu · ngọn lửa tìm lối tới ngôi mộ vô danh bị lấp, bà phải nhận lỗi và trả lại lối đi. Luật hư cấu. Nền dân gian: https://cand.vn/doi-song-van-hoa/ma-troi-lap-loe-nhay-mua-trong-van-hoa--i789502/
+- **Cái bóng trên khăn tang** – thần trùng · làng ven sông Nam Bộ, mùa nước lên · chị em dâu · bóng đen lớn dần mỗi lần một người trong họ bị đổ lỗi cho tang sự; người kể minh oan cho chị dâu. Luật hư cấu. Nền dân gian: https://beta.tapchinghiencuuphathoc.vn/trung-tang-giai-trung-tang-trong-doi-song-van-hoa-ton-giao-cua-nguoi-viet.html
+
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
 - *Ma da* của họ: ông Sáu lái đò, hình nhân thế mạng, dấu tay ở cổ chân, em chết đuối gọi anh, người kể hoá ra là ma da, motif "lạnh".
