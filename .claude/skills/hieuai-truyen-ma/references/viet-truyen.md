@@ -130,13 +130,7 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 - Con ma có lý do. Từ sợ chuyển sang thương. Kết bằng tha thứ, đặt tên, trả ơn, không phải tiêu diệt.
 - Nhân vật không làm chuyện ngu ngốc chỉ để có cảnh sợ. Ít hù bằng tiếng to: khán giả nghe lúc khuya.
 
-**Kỹ thuật kể (rút từ một truyện audio 2 triệu lượt xem, 29/12/2026)**
-- **Ma hiện ra như người thường** trước; sự thật lộ bằng một câu đời thường giữa bữa cơm.
-- **Vật chứng:** một chi tiết chỉ người đã ở đó mới biết (hoa thêu, vệt bùn). Cài sớm, lấy ra đúng lúc lật.
-- **Bình yên giả:** cho một lời giải thích rất có lý, người nghe thở ra, rồi một bằng chứng phá nó.
-- **Báo động giả hóa ra thật:** chỉ là cái áo phơi… nhưng nhà này không ai có cái áo ấy.
-- **Móc không được hé đáp án:** hỏi “ai đang ở ngoài cửa?”, đừng cho thấy ngay đó không phải người.
-- Chỉ học cách kể, không lấy cốt, tên, cảnh. Không học đoạn bạo hành tình dục (YouTube hạn chế).
+**Kỹ thuật kể** (người dùng đặt, 29/12/2026: lấy điểm hay của truyện audio mẫu cho mọi tập sau): xem mục 3, “Bảng giữ người nghe”.
 
 **Câu chữ**
 - Câu người kể 6–16 chữ, mỗi câu một hình. Đặt chữ báo hiệu ("cất tiếng", "quay lại", "mở mắt") ngay trước lúc ma hiện để hình bám vào.
@@ -149,6 +143,24 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 Mỗi ý tưởng: tên video, chữ ảnh bìa (≤ 2 từ), tóm tắt 2 câu, bối cảnh, người kể là ai, tình cảm chính, luật của ma (3–4 dòng, đánh dấu), thế khó, cú lật, bảng 3 điềm (cài → trả), kết. Viết gọn, cả ba ý khoảng 700–900 chữ: người dùng đọc để chọn, chi tiết để dành cho dàn ý. Ở bước này tra nhẹ, mỗi tục xương sống một nguồn là đủ để đánh dấu ✔; hai nguồn và đọc cả bài để tới dàn ý. Cuối cùng bảng so nhanh: độ sợ, độ xúc động, tục lệ có nguồn, độ khó vẽ; nói rõ mình nghiêng về ý nào và vì sao. Tự hỏi trước khi đưa: có trùng `so-tap.md` hay tập nổi tiếng nào không?
 
 Dàn ý 35 phút ≈ 6.600 chữ, ~125 cảnh kể, mỗi cảnh 3–4 góc máy. Bảng: phút | sự kiện | cảm xúc | điềm | số cảnh. Kèm bảng điềm (cài phút nào, trả phút nào; điềm nào cài mà không trả thì bỏ), bảng nhân vật, bảng kiểm chứng. Hai đỉnh sợ trước phút 16, một bước ngoặt do chính người kể gây ra, sự thật ở khoảng 65–70%, cao trào có hy sinh, 2–3 phút cuối hạ nhiệt.
+
+### Bảng giữ người nghe (bắt buộc từ tập 9)
+Lập ngay ở bước dàn ý, điền câu thật khi viết xong kịch bản, để trong `00-dan-y.md` (tập mới có sẵn khung). Soát: `tm.py soat-truyen "<tập>"`; `dung-het` cũng tự soát và không dựng nếu còn lỗi. % là vị trí trong lời kể.
+
+| Hàng | Câu cài → câu trả | Vị trí | Ví dụ (viết mới mỗi tập, đừng chép) |
+|---|---|---|---|
+| Móc chưa lộ đáp án * | Câu hỏi trái lẽ → lúc người nghe biết sự thật | cài ≤ 3%, trả ≥ 15% | “Thằng Đắc đang ở nhà nó. Vậy ai đang gõ cửa?” |
+| Vật chứng * | Chi tiết nhỏ → lấy ra đúng lúc lật | cài ≤ 45%, trả ≥ 50%, cách ≥ 20% | Vạt áo dính bùn cất đáy hòm, đến lúc thú tội mới đặt ra |
+| Sự thật về người kể * | Dấu hé người kể giấu gì → thú ra: chuyện ma là chuyện của chính mình | cài ≤ 45%, trả 50–80% | “Đó là câu tôi kể cho cả làng nghe.” → “Tôi nhắm mắt.” |
+| Ma như người thường | Nó làm việc đời thường, ai cũng tin → một câu đời thường lật nó | cài trước trả | Vợ kể giữa bữa cơm một chuyện người thật không thể quên |
+| Bình yên giả | Lời giải thích rất có lý, người nghe thở ra → bằng chứng phá nó | cách ≤ 12% | “Đêm qua tao say” → bàn tay đủ năm ngón |
+| Báo động giả hóa thật | “Chỉ là cái áo phơi” → “nhà tôi không ai có áo ấy” | cách ≤ 6% | |
+| Người kể bị dồn | Người thân tin thứ kia, không tin người kể → lúc người thân quay lại | cài 20–80% | Vợ bạn đóng cổng → mở cổng |
+
+\* không được bỏ. Hàng khác bỏ tối đa 2, có lý do.
+- **Móc:** vẫn theo luật hook (hình rợn nhất ở khung đầu, cú lật trong 10 giây) nhưng **chưa cho thấy trọn con ma** và chưa nói nó là gì: chỉ bóng, tay, móng, giọng.
+- **Chỉ học cách kể**, không lấy cốt, tên, cảnh của ai. Không dùng đánh thuốc mê, cưỡng hiếp, quay lén để tạo cú sốc (YouTube hạn chế).
+- Không bắt chước chỗ dở của truyện audio: mở đầu chào hỏi, giải thích dài và lặp. Video có hình, mỗi câu phải có việc để vẽ.
 
 ## 4. Từ kịch bản sang đoạn dựng
 Kịch bản cho người đọc giữ đúng định dạng [CẢNH]/[KỂ]/[THOẠI]/[SFX]/[NHẠC], lưu `1. Truyện/Kịch bản phần N.md`. Khi dựng:

@@ -31,3 +31,5 @@
 
 **Báo cho người dùng** ngắn và thật: đã làm gì, tốn bao nhiêu credit, chỗ chưa ổn, chỗ cần tai người nghe. Những giới hạn đã biết: môi chỉ đóng/mở theo độ to; cử động đơn giản; giọng máy khó khóc nấc; một số chữ dễ nghe nhầm (chôn, gốc gáo, giàn).
 Ảnh so với video mẫu chỉ để xem riêng, không đăng, không đưa vào skill.
+
+- Lời kể không tự chỏi nhau: “câu dối đầu tiên”, “lần thứ hai”, “chưa bao giờ”, số ngày đêm còn lại. `soat-truyen` liệt kê các câu có chữ ấy, phải đọc lại. (Tập 8 lọt lỗi này.)

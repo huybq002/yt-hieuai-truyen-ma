@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Lệnh duy nhất để làm một tập. Chạy:  $PY tm.py <lệnh> <thư mục đoạn> …
   moi  <nơi lưu> "<Tên truyện>"   tạo thư mục tập mới
+  soat-truyen <thư mục tập>        soát bảng giữ người nghe trong dàn ý (dung-het tự chạy)
   them <thư mục đoạn mới>          thêm đoạn kế tiếp (chép khuôn trống)
   dem  <đoạn>                      đếm chữ, thời lượng, credit theo từng vai (chưa tạo gì)
   loi  <đoạn>                      ghi lời sạch từng vai để dán vào ancavn (khối ≤ 4.000 ký tự)
@@ -87,7 +88,8 @@ def main():
         g=os.path.join(os.path.abspath(a[0]),re.sub(r'\s+',' ',re.sub(r'[\\/:*?"<>|]',' ',a[1])).strip(' .'))   # bỏ ký tự Windows không cho đặt tên
         if os.path.exists(g): sys.exit('Đã có thư mục này: '+g)
         for x in('1. Truyện','2. Video'): os.makedirs(f'{g}/{x}')
-        shutil.copytree(SK+'/templates/tap-trong',g+'/3. Dựng'); f=g+'/3. Dựng/tap.py'; s=open(f).read().replace("'__TEN__'",repr(a[1])); open(f,'w').write(s); shutil.move(g+'/3. Dựng/TIEN-DO.md',g+'/TIEN-DO.md'); return print(g)
+        shutil.copytree(SK+'/templates/tap-trong',g+'/3. Dựng'); shutil.move(g+'/3. Dựng/00-dan-y.md',g+'/1. Truyện/00-dan-y.md'); f=g+'/3. Dựng/tap.py'; s=open(f).read().replace("'__TEN__'",repr(a[1])); open(f,'w').write(s); shutil.move(g+'/3. Dựng/TIEN-DO.md',g+'/TIEN-DO.md'); return print(g)
+    if l=='soat-truyen': sys.exit(subprocess.run([PY,HERE+'/soat_truyen.py',os.path.abspath(a[0])]).returncode)
     if l=='them':
         d=os.path.abspath(a[0]); 
         if os.path.exists(d): sys.exit('Đã có: '+d)
@@ -105,6 +107,7 @@ def main():
     if l=='dung-het':
         g=os.path.abspath(a[0])+'/3. Dựng'; D=sorted(glob.glob(glob.escape(g)+'/doan-*')); loi=[]
         if not D: sys.exit('Không có đoạn nào trong '+g)
+        if subprocess.run([PY,HERE+'/soat_truyen.py',os.path.dirname(g)]).returncode==1: sys.exit('Chưa dựng: sửa bảng giữ người nghe hoặc kịch bản trước.')   # 2 = tập cũ chưa có bảng, vẫn dựng
         if os.path.exists(g+'/nen_tap.py'): ch([PY,__file__,'nen',D[0]])
         chung=glob.glob(glob.escape(g)+'/*.py')
         for d in D:

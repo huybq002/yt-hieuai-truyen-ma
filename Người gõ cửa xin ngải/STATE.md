@@ -9,6 +9,7 @@
 - Dựng lại ở máy mới: `dung-het` → `bash "3. Dựng/lam_sang.sh"` (nâng góc tối) → `ghep` → `gui`.
 - Việc tiếp: chờ người dùng xem, sửa theo phản hồi.
 - Người dùng gửi video mẫu nhờ nâng cấp kịch bản: đã viết `1. Truyện/kich-ban-nang-cap.md` (sửa 12 đoạn, thêm 4). **Chưa sửa `kich-ban.md`, chưa dựng lại; chờ duyệt.**
+- 29/12/2026: người dùng nhờ đưa điểm hay vào công cụ cho tập sau → đã thêm “Bảng giữ người nghe” và bước soát `soat-truyen` vào skill. Tập 8 không dựng lại trừ khi được yêu cầu.
 
 ## Bài học chờ ghi
 - Tiếng sấm, móng cào gần to bằng lời kể → đã sửa ở bộ trộn chung (mọi tiếng phụ tự hạ khi có lời).

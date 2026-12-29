@@ -55,6 +55,7 @@ Thiếu một trong ba thứ thì tự chọn và nói mình đã chọn gì. Th
 
 ### 1. Truyện → lưu vào `1. Truyện/`
 Theo `viet-truyen.md`: ý tưởng → dàn ý từng phút + bảng điềm + bảng kiểm chứng (tra mạng thật, ghi nguồn) → kịch bản từng phần ~5 phút → bộ sản xuất. Ghi ý đã chọn và các ý bỏ lại vào `so-tap.md`.
+**Bảng giữ người nghe** (`viet-truyen.md`, mục 3; người dùng đặt) điền vào `00-dan-y.md`, rồi `tm.py soat-truyen "<tập>"` phải đạt trước khi gửi kịch bản cho người dùng duyệt.
 
 ### 2. Chuyển kịch bản thành đoạn dựng
 Mỗi đoạn 1–5 phút là một thư mục `3. Dựng/doan-NN/` (`tm.py them` để thêm). Trong `doan.py` khai báo: lời → mốc → góc máy → danh sách cảnh → con ma → tiếng động. `tap.py` giữ vai và nhân vật dùng chung. Chép cách làm từ `templates/vi-du-mien-bac/` (30 giây, giếng làng; chép ra thư mục làm việc rồi chạy `nhap` để có giọng).
