@@ -136,3 +136,12 @@ for _so in range(2,85):
         if not _g: THIEU.append(_n); continue
         _ds.append((_n,_g[0])); _ds+=_g[1:]
     if _ds: CAU[_so]=_ds
+
+# tiếng riêng gắn theo cụm chữ (con thú, ông trên rừng)
+TIENG.update({
+    13:[('đi ngang lán',-.2,'gam_gu',.08,-.3)],
+    41:[('mượn giọng bạn',.2,'gam_gu',.06,.2),('một tiếng đau đớn',.1,'thu_ren',.11,.2)],
+    65:[('gầy trơ xương',.3,'thu_ren',.07,-.2)],
+    66:[('quên tiếng người',.2,'thu_ren',.07,.1)],
+    76:[('nhe răng gừ',-.3,'gam_gu',.12,0)],
+})

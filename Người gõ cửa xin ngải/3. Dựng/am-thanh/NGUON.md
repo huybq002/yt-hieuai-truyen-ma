@@ -25,3 +25,12 @@
 | mong.ogg | https://freesound.org/s/104008/ | Wood_Scraping_Close_1.aif (CC0) | RutgerMuller | 0,15–1,3 giây, móng cào liếp |
 
 Nhạc nền, tiếng tim (tim.ogg): tự tổng hợp.
+
+## Thêm cho tập 8 (CC0, FSD50K)
+
+| tệp | đoạn gốc | tên | người đăng | cắt |
+|---|---|---|---|---|
+| go_cua.ogg | https://freesound.org/s/342551/ | Door knock (Slow) | Terry93D | 0–1,5 giây |
+| tru.ogg | https://freesound.org/s/380156/ | Howl_Echo.wav | taure | 2,4–7,0 giây |
+| thu_ren.ogg | https://freesound.org/s/118967/ | Dog Whine 2.wav | esperri | 0,2–3,4 giây |
+| gam_gu.ogg | https://freesound.org/s/341178/ | Growling Beast | pnthr | 0,3–3,2 giây |

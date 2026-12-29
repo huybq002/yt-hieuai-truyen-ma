@@ -55,8 +55,8 @@ for d in sys.argv[1:]:
             ws=re.findall(r'\w+',txt.replace('|',' ')); k=np.array([len(w)+1 for w in ws],float); q=np.concatenate([[0],np.cumsum(k)/k.sum()])*len(y)/SR
             W+=[(w,round(t+q[i],3),round(t+q[i+1],3),1.0) for i,w in enumerate(ws)]
             x+=[y,np.zeros(int(.7*SR),np.float32)]; t+=len(y)/SR+.7
-        x=np.concatenate(x); f=ra/f'{v}.mp3'; sf.write('/tmp/_vai.wav',x,SR)
-        subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/_vai.wav','-b:a','192k',str(f)],check=True)
+        x=np.concatenate(x); f=ra/f'{v}.mp3'; tam=f'/tmp/_vai_{os.getpid()}.wav'; sf.write(tam,x,SR)
+        subprocess.run(['ffmpeg','-y','-v','error','-i',tam,'-b:a','192k',str(f)],check=True)
         if len(x)/SR<2.5:   # file quá ngắn: whisper hay bịa chữ → giữ giờ chia đều
             j=str(f)+'.chu.json'; json.dump(W,open(j,'w'),ensure_ascii=False); u=os.path.getmtime(f)+5; os.utime(j,(u,u))
         print(d.name,v,f'{len(x)/SR:.1f}s')

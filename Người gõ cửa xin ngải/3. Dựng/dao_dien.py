@@ -198,9 +198,9 @@ def _theo_cau(M,ds,SC,NH,LOI,dau_):
 # tiếng động theo nhãn [SFX] của kịch bản: (tệp, to, lệch trái/phải, giây so với đầu câu)
 SFX_={'mèo gào':[('meo_gao',.15,-.2,-1.35)],'ngoáy trầu cạch cạch':[('ngoay_trau',.17,0,-1.1),('ngoay_trau',.14,0,.9)],'ngoáy trầu':[('ngoay_trau',.17,0,-1.1)],
  'vật kim loại lăn':[('go_khe',.09,.1,-.9),('go_khe',.05,.3,-.6)],'gỗ gõ hai tiếng':[('go_khe',.15,0,-1.2),('go_khe',.15,0,-.7)],'cuốc đất':[('cuoc',.15,-.1,-1.4),('cuoc',.13,-.1,-.6)],'mèo gừ':[('meo_gu',.11,0,-1.2)],
- 'gỗ giường kẽo kẹt':[('ket',.13,-.2,-1.0)],'vỏ trứng nứt':[('nut_co',.14,0,-.5)],'chó tru':[('cho',.09,.5,-1.5)],'cào vải sột soạt':[('sot',.13,.2,-1.0),('sot',.11,.2,-.4)],
+ 'gỗ giường kẽo kẹt':[('ket',.13,-.2,-1.0)],'vỏ trứng nứt':[('nut_co',.14,0,-.5)],'chó tru':[('tru',.08,.5,-2.4)],'cào vải sột soạt':[('sot',.13,.2,-1.0),('sot',.11,.2,-.4)],
  'hơi thở':[('tho_so',.09,.3,-1.3)],'móng cào vách':[('mong',.13,-.7,-1.5),('mong',.13,0,-.9),('mong',.13,.7,-.3)],'tim đập':[('tim',.17,0,-1.4),('tim',.19,0,-.7)],
- 'gõ chiếu':[('go',.08,0,-.7),('go',.08,0,-.3)],'hít hơi dài':[('hit',.17,0,-1.3)],'gậy gõ cửa':[('go',.15,0,-1.4),('go',.15,0,-1.0),('go',.15,0,-.6)],
+ 'gõ chiếu':[('go',.08,0,-.7),('go',.08,0,-.3)],'hít hơi dài':[('hit',.17,0,-1.3)],'gậy gõ cửa':[('go_cua',.15,0,-1.6)],
  'trống mõ xa':[('mo',.08,.4,-1.3),('mo',.08,.4,-.8),('mo',.08,.4,-.3)],'vỗ hai cái':[('go_khe',.14,0,-.9),('go_khe',.14,0,-.45)],'ngáy khẽ':[('ngay',.11,0,-1.3),('ngay',.09,0,2.6)],
  'gỗ gãy':[('tre_ket',.19,.2,-1.0),('nut_co',.16,.2,-.45)],'sấm':[('sam',.2,.2,-1.2)],'lược sừng chải tóc':[('sot',.11,0,-1.1),('sot',.09,0,-.5)],'then gỗ kéo':[('tre_ket',.16,0,-1.3)],
  'gõ chậu thau dồn':[('thau',.17,0,-1.5),('thau',.17,0,-1.15),('thau',.18,0,-.8),('thau',.18,0,-.45),('thau',.19,0,-.12)],'vải quật':[('vai',.18,0,-.8)],
@@ -210,7 +210,7 @@ SFX_={'mèo gào':[('meo_gao',.15,-.2,-1.35)],'ngoáy trầu cạch cạch':[('n
  'đập thình thình':[('tum',.17,0,-1.3),('tum',.17,0,-.8),('tum',.18,0,-.3)],'gõ quan tài':[('go_khe',.16,0,-1.5),('go_khe',.16,0,-1.1)],'ho sặc':[('ho',.15,.2,-1.2)],
  'cối đá đặt xuống':[('tum',.2,0,-.9)],'im bặt':[],'trống đám ma chậm':[('trong_ma',.11,0,-1.6),('trong_ma',.09,0,2.6)],'mưa rơi':[('mua_hien',.09,0,-1.4)],'then gỗ':[('tre_ket',.14,0,-1.0)],
  'hơi thở lạnh':[('tho_so',.11,-.3,-1.3)],'móng cào gỗ':[('mong',.14,0,-1.4),('mong',.11,0,-.6)],'vỡ lớp niêm':[('nut_co',.17,0,-.8)],
- 'gõ nan tre':[('go_khe',.13,0,-.9),('sot',.1,0,-.4)],'tiếng guốc':[('buoc',.1,.4,-1.3),('buoc',.1,.4,-.7)],'gà gáy xa':[('ga',.06,.5,-1.3)]}
+ 'gõ nan tre':[('go_cua',.14,0,-1.6),('sot',.08,0,-.5)],'tiếng guốc':[('buoc',.1,.4,-1.3),('buoc',.1,.4,-.7)],'gà gáy xa':[('ga',.06,.5,-1.3)]}
 def lam(so,toi=None):
     LOI,SC,NH,SFX,cuoi=doc_doan(so,toi)
     def _dau(M):
