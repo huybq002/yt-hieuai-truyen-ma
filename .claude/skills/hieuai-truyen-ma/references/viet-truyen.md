@@ -141,6 +141,8 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 - Không học: chuyển lời truyện dịch của nước ngoài.
 - **Ý tưởng phải là của mình (người dùng dặn 29/12/2026: “không muốn ăn cắp ý tưởng của họ”):** học cách kể, không lấy đề tài hay cốt của kênh khác. Đi từ nghề, đồ vật, lệ làng; dò tên video trên YouTube trước khi đưa, đề tài đã nhiều người làm thì bỏ, và nói rõ là mới dò tên.
 
+**Quy định YouTube (người dùng đặt 29/12/2026):** kịch bản không được vi phạm. Viết xong phần nào soát phần đó theo `an-toan-youtube.md`, mục “Luật khi viết kịch bản”, điền bảng trong dàn ý, chạy `tm.py soat-truyen` rồi mới gửi duyệt.
+
 **Câu chữ**
 - Câu người kể 6–16 chữ, mỗi câu một hình. Đặt chữ báo hiệu ("cất tiếng", "quay lại", "mở mắt") ngay trước lúc ma hiện để hình bám vào.
 - Tránh chữ máy dễ nghe nhầm hoặc khó nghe khi mất hình (chôn/trôn, gốc/góc) ở câu then chốt; nếu cần thì thêm chữ đỡ: "chôn cất", "gốc cây gáo".

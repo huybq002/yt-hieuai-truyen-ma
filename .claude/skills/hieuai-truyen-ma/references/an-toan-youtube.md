@@ -4,6 +4,25 @@ Luật người dùng đặt (25/12/2026): làm rợn, chi tiết theo lời k�
 Nguồn: trang Trợ giúp YouTube (đọc qua phần trích của kết quả tìm kiếm ngày 25/12/2026, chưa mở được trang gốc từ máy này). Quy định hay đổi: trước mỗi tập mới, tra lại.
 - Hình bạo lực, đồ họa: support.google.com/youtube/answer/2802008 · giới hạn tuổi: …/2802167 · quảng cáo: …/6162278 · trẻ em: …/2801999 · ảnh bìa: …/9229980
 
+## Luật khi viết kịch bản (người dùng đặt 29/12/2026)
+“Lên kịch bản thì không vi phạm quy định của YouTube.” Soát **ngay khi viết**, trước khi gửi duyệt, không đợi tới lúc dựng. Lời kể, lời thoại, tên video, mô tả đều tính.
+
+1. **Máu me:** không tả nội tạng, chặt chém, hành xác, xác phân hủy để gây ghê tởm. Chết thì nói gọn.
+2. **Tự tử, tự làm hại:** không tả cách làm, vết thương, khoảnh khắc; không lấy làm đỉnh truyện.
+3. **Trẻ em:** không để trẻ bị đánh, bị thương, bị hành hạ, không đánh nhau giữa trẻ con, dù là truyện diễn lại.
+4. **Tình dục, khỏa thân:** không có.
+5. **Làm theo được thì nguy hiểm:** không viết cách pha thuốc, làm bùa hại người; câu nói với người xem không xúi thử gọi hồn, ra sông, nhịn ăn.
+6. **Thật và hư:** không nói “có thật 100%”; không người thật, địa chỉ thật; không gán ma quỷ cho một dân tộc, không chế giễu phong tục.
+7. **Mở đầu (15 giây đầu), tên video, ảnh bìa:** không máu, vết thương, bạo lực rõ.
+8. **Khác hẳn các tập trước:** YouTube không cho kiếm tiền với kênh đăng truyện đọc chỉ khác nhau bề ngoài. Mỗi tập khác ở cốt, câu mở, kiểu lật, bối cảnh; không lấy khuôn tập cũ rồi đổi tên. Bảng giữ người nghe là khung nhịp, không phải khuôn câu chữ.
+9. **Của mình:** không chép hay chế lại truyện, lời kể của người khác.
+
+Ghi kết quả vào mục “Soát quy định YouTube” trong `00-dan-y.md`, mỗi hàng `đạt` hoặc `đã sửa: …`. `tm.py soat-truyen` báo hàng còn trống và liệt kê câu có chữ nhạy cảm để đọc lại (máy chỉ bắt chữ, không hiểu ý). Chưa đạt thì `dung-het` không chạy.
+
+**Lúc đăng:** ghi trong mô tả “truyện hư cấu, giọng đọc và hình do máy tạo”. Hoạt hình rõ ràng thường không bắt buộc bật khai báo nội dung tổng hợp; giọng đọc máy thì chưa rõ, nên bật cho chắc.
+
+Nguồn (đọc qua đoạn trích tìm kiếm ngày 29/12/2026, chưa mở được trang gốc; quy định hay đổi, tra lại trước khi đăng): support.google.com/youtube/answer/1311392 (kiếm tiền) · 6162278 (quảng cáo) · 2802008 (bạo lực) · 2802245 (tự làm hại) · 2801999 (trẻ em) · 14328491 (nội dung do máy tạo).
+
 ## Nguyên tắc
 Sợ bằng **gợi** (bóng, mắt, tay, tiếng, chờ đợi), không bằng **máu me**. Hoạt hình hư cấu được nới hơn cảnh người thật, nhưng hình đẫm máu để gây sốc vẫn bị giới hạn tuổi, cắt quảng cáo hoặc gỡ.
 

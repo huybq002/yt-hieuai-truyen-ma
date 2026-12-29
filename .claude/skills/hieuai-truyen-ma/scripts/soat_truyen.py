@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Soát "Bảng giữ người nghe" của một tập:  python soat_truyen.py "<thư mục tập>"
+"""Soát "Bảng giữ người nghe" và "Soát quy định YouTube" của một tập:  python soat_truyen.py "<thư mục tập>"
 Bảng nằm trong 1. Truyện/00-dan-y.md. Câu chép trong bảng phải có thật trong lời kể, đúng thứ tự, đúng chỗ.
 Thoát 0: đạt. 1: còn lỗi. 2: tập chưa có bảng (tập làm trước khi có luật này)."""
 import sys, os, re, glob, unicodedata
@@ -20,6 +20,38 @@ LUAT = {
     'Câu cuối cho người xem': (False, (0, 15), (95, 100), 0,  100),
 }
 BO_TOI_DA = 3
+
+TIEU_DE_YT = '## Soát quy định YouTube'
+HANG_YT = ['Máu me, hành xác', 'Tự tử, tự làm hại', 'Trẻ em', 'Tình dục, khỏa thân', 'Làm theo được thì nguy hiểm',
+           'Thật và hư, người thật, dân tộc', 'Mở đầu, tên video, ảnh bìa', 'Khác hẳn các tập trước', 'Cốt và lời là của mình']
+# chữ phải đọc lại (không phải cấm): máy chỉ bắt chữ, người viết tự xét câu đó tả tới mức nào
+NHAY_CAM = re.compile(r'\b(máu|ruột|nội tạng|óc (?:văng|vỡ|người)|chặt (?:đầu|tay|chân|cổ|xác|đứt|phăng)|chém|đâm|rạch|mổ|phân h[ủu]ỷ|phân h[uủ]y|thối rữa|tự tử|tự sát|treo cổ|thắt cổ|bóp cổ|'
+                      r'cắt cổ|cắt tay|thuốc độc|thuốc sâu|bỏ thuốc|hiếp|khỏa thân|lõa thể|trần truồng|đánh đập|tra tấn)\b', re.I)
+CAM = re.compile(r'(có thật\s*(100\s*%|trăm phần trăm))|(100\s*%\s*có thật)', re.I)
+
+
+def bang(van, tieu_de, ten_hang):
+    """Các hàng của một bảng trong dàn ý: {tên hàng: [các ô còn lại]}."""
+    hang = {}
+    for d in van.split(tieu_de, 1)[1].split('\n## ')[0].split('\n'):
+        o = [x.strip() for x in d.strip().strip('|').split('|')]
+        if d.strip().startswith('|') and o[0] in ten_hang:
+            hang[o[0]] = o[1:]
+    return hang
+
+
+def soat_youtube(van):
+    if TIEU_DE_YT not in van:
+        return [f'Thiếu mục "{TIEU_DE_YT[3:]}" trong 00-dan-y.md (xem references/an-toan-youtube.md).']
+    hang = bang(van, TIEU_DE_YT, HANG_YT)
+    loi = []
+    for ten in HANG_YT:
+        o = (hang.get(ten) or [''])[0].strip()
+        if not re.match(r'(đạt|đã sửa)\b', o, re.I):
+            loi.append(f'YouTube – {ten}: chưa ghi "đạt" hoặc "đã sửa: …".')
+        elif ten == 'Khác hẳn các tập trước' and len(o) < 25:
+            loi.append(f'YouTube – {ten}: ghi rõ khác ở đâu, dạng "đạt: …".')
+    return loi
 
 
 def gon(s):
@@ -42,21 +74,23 @@ def main(tap):
     truyen = os.path.join(tap, '1. Truyện')
     dan_y = os.path.join(truyen, '00-dan-y.md')
     van = unicodedata.normalize('NFC', open(dan_y, encoding='utf-8-sig').read()) if os.path.exists(dan_y) else ''
+    cau = loi_ke(truyen)
+    hop = [c for c in cau if NHAY_CAM.search(c)]
+    if hop:
+        print('Câu có chữ nhạy cảm, đọc lại xem có tả quá không (references/an-toan-youtube.md):')
+        for c in dict.fromkeys(hop):
+            print('   -', c)
     if TIEU_DE not in van:
         print(f'Chưa có mục "{TIEU_DE[3:]}" trong 1. Truyện/00-dan-y.md (xem references/viet-truyen.md, mục 3).')
         return 2
-    hang = {}
-    for d in van.split(TIEU_DE, 1)[1].split('\n## ')[0].split('\n'):
-        o = [x.strip() for x in d.strip().strip('|').split('|')]
-        if d.strip().startswith('|') and o[0] in LUAT:
-            hang[o[0]] = (o + ['', ''])[1:3]
-    cau = loi_ke(truyen)
+    hang = {k: (o + ['', ''])[:2] for k, o in bang(van, TIEU_DE, LUAT).items()}
     ca = gon(' '.join(cau))
     if not ca:
         print('Chưa thấy dòng [KỂ] hay [THOẠI] nào trong 1. Truyện/.')
         return 1
     ca = f' {ca} '
-    loi, bo = [], []
+    loi, bo = soat_youtube(van), []
+    loi += [f'YouTube – câu khẳng định có thật: “{c}”' for c in cau if CAM.search(c)]
     for ten, (bat_buoc, k_cai, k_tra, it, nhieu) in LUAT.items():
         cai, tra = (x.strip(' "“”') for x in hang.get(ten, ['', '']))
         if cai.lower().startswith('không dùng'):
@@ -98,7 +132,7 @@ def main(tap):
         for x in loi:
             print('  !', x)
         return 1
-    print('Bảng giữ người nghe: đạt.')
+    print('Bảng giữ người nghe và soát YouTube: đạt.')
     return 0
 
 

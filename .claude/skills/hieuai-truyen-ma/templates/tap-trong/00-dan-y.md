@@ -17,3 +17,18 @@ Hàng không bắt buộc mà bỏ thì ghi ở cột “Câu cài”: `không d
 | Người kể bị dồn |  |  |
 | Kết giả rồi dồn chứng |  |  |
 | Câu cuối cho người xem |  |  |
+
+## Soát quy định YouTube
+Đọc `references/an-toan-youtube.md`, mục “Luật khi viết kịch bản”. Mỗi hàng ghi `đạt` hoặc `đã sửa: …`; hàng “Khác hẳn các tập trước” ghi rõ khác ở đâu.
+
+| Mục | Kết quả |
+|---|---|
+| Máu me, hành xác |  |
+| Tự tử, tự làm hại |  |
+| Trẻ em |  |
+| Tình dục, khỏa thân |  |
+| Làm theo được thì nguy hiểm |  |
+| Thật và hư, người thật, dân tộc |  |
+| Mở đầu, tên video, ảnh bìa |  |
+| Khác hẳn các tập trước |  |
+| Cốt và lời là của mình |  |

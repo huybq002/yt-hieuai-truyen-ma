@@ -24,7 +24,7 @@ Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: 
 | Giọng từng vai, tạo giọng trên ancavn, credit | `references/giong-ancavn.md` |
 | Nhạc, tiếng động, âm lượng | `references/am-thanh.md` |
 | Soi lỗi trước khi giao | `references/tu-kiem.md` |
-| Rợn mà vẫn đúng nguyên tắc cộng đồng YouTube (đọc khi viết, vẽ, đăng) | `references/an-toan-youtube.md` |
+| Rợn mà vẫn đúng quy định YouTube (đọc khi **viết kịch bản**, vẽ, đăng; kịch bản phải soát đạt mới gửi duyệt) | `references/an-toan-youtube.md` |
 | Lỗi kỹ thuật đã gặp (đọc trước khi dựng cả tập) | `references/pitfalls.md` |
 
 Thiếu Python/Playwright: nói rõ thiếu gì và **hỏi trước** rồi mới chạy bộ cài: Mac `bash SK/setup.sh`, Windows `powershell -ExecutionPolicy Bypass -File SK\setup.ps1` (chỉ lấy từ npm, PyPI chính thức).
