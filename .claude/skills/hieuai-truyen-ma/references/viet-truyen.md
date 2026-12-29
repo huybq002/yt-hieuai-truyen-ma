@@ -139,6 +139,7 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 - Ảnh bìa: bản A giữ chữ tối đa 2 từ; bản B được 2–5 từ to, trắng và đỏ, có thể nói thẳng với người xem. Cả hai có **một thứ “sai” nhìn ra ngay** (người không mặt giữa đám tang).
 - Trước khi gợi ý, đọc mục “đụng hàng” trong `nghien-cuu-kenh.md`; đề tài kênh khác đã làm nổi thì đổi hẳn góc.
 - Không học: chuyển lời truyện dịch của nước ngoài.
+- **Ý tưởng phải là của mình (người dùng dặn 29/12/2026: “không muốn ăn cắp ý tưởng của họ”):** học cách kể, không lấy đề tài hay cốt của kênh khác. Đi từ nghề, đồ vật, lệ làng; dò tên video trên YouTube trước khi đưa, đề tài đã nhiều người làm thì bỏ, và nói rõ là mới dò tên.
 
 **Câu chữ**
 - Câu người kể 6–16 chữ, mỗi câu một hình. Đặt chữ báo hiệu ("cất tiếng", "quay lại", "mở mắt") ngay trước lúc ma hiện để hình bám vào.

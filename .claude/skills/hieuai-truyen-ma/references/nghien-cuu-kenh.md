@@ -75,37 +75,5 @@ Cách kể: ba nhân vật, không kể tuổi thơ, không giảng phong tục 
 ## 6. Chỗ đụng hàng cần tránh
 Dạ Hành Dị Tạp đã làm: thần trùng đếm khăn, heo năm móng, bùa Lỗ Ban trên xà, thiên linh cái, rồng rắn lên mây. Ba ý ta đang để dành (**Bà đếm trong chum, Heo năm móng, hình nhân trên xà**) phải đổi mạnh mới làm.
 
-## 7. Ba ý cho tập mới (chưa chọn)
-Luật trong truyện là tự đặt; phong tục nền chưa tra nguồn, sẽ tra khi làm dàn ý.
-
-### A. Đừng Tắt Đèn Khi Mẹ Bảo · chữ bìa “ĐÈN ĐỒNG”
-Ma trơi · làng đồng chiêm Bắc Bộ, đời nay, mùa gặt · nàng dâu kể, chồng đi làm xa.
-- **Mở:** “Đêm đầu tôi về, mẹ chồng dặn: thấy đèn ngoài đồng thì tắt đèn nhà. Đến đêm thứ bảy tôi mới biết người dặn tôi không phải mẹ.”
-- **Đếm:** ngọn đèn mỗi đêm gần thêm một thửa ruộng, còn bảy thửa.
-- **Khó:** để đèn thì sợ nó vào; tắt đèn thì người lạc mất đường.
-- **Lật:** ngọn đèn ngoài đồng là mẹ chồng thật đang tìm về.
-- **Tình:** mẹ chồng nàng dâu, từ ghét sang thương.
-
-### B. Đừng Nghe Loa Lúc Ba Giờ Sáng · chữ bìa “CÁO PHÓ”
-Người đã khuất báo trước · làng trung du, đời nay · con trai đi làm công nhân mới về kể.
-- **Mở:** “Loa làng tôi đọc cáo phó lúc năm rưỡi. Đêm ấy nó đọc lúc ba giờ, đọc tên tôi, bằng giọng ông đọc loa chết từ năm ngoái.”
-- **Đếm:** mỗi đêm thêm một dòng: tên, tuổi, ngày, giờ.
-- **Khó:** cắt loa thì không biết giờ để tránh; để loa thì nghe đủ là đi.
-- **Lật:** đêm thứ ba tên đổi thành tên mẹ: mẹ đã xin đổi.
-- **Tình:** mẹ con.
-
-### C. Đừng Nằm Giường Gỗ Đa · chữ bìa “GỖ ĐA”
-Mộc tinh · làng mộc Bắc Bộ · chú rể kể.
-- **Mở:** “Đêm tân hôn, vợ tôi hỏi: anh nằm bên trái, thế ai đang nằm bên phải em?”
-- **Đếm:** mỗi sáng vân gỗ hiện thêm mắt, mũi, miệng; đủ mặt là nó dậy.
-- **Khó:** đốt giường thì người cha mang lời hứa với cây phải trả bằng mình.
-- **Lật:** cha từng hứa gửi con trai cho cây để được đứa con ấy; cha chặt đa để quỵt lời.
-- **Tình:** cha con trai.
-
-| | Độ sợ | Xúc động | Đời nay | Dễ vẽ | Nhiều người hiểu ngay |
-|---|---|---|---|---|---|
-| A | cao | cao | có | dễ | cao |
-| B | rất cao | cao | có | dễ | rất cao |
-| C | cao | vừa | không rõ | vừa | cao |
-
-Nghiêng về **B**: câu mở ai ở làng cũng hình dung được, đếm ngược rõ, ít đụng hàng trong những gì đã thấy, vẽ ít cảnh khó.
+## 7. Ý tưởng
+Người dùng không muốn lấy ý của kênh khác. Báo cáo này chỉ để học **cách kể**; ý tưởng tìm riêng (ba ý hiện tại ở “Tập 9 - ý tưởng”).
