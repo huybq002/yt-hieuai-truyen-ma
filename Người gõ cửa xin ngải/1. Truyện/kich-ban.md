@@ -5,7 +5,7 @@
 [NHẠC] im lặng
 [CẢNH 001 | 00:00] Màn tối. Cánh cửa liếp nhìn từ trong nhà, phần dưới cửa rung lên theo tiếng gõ ngang đầu gối, móng cào một vệt dài.
 [SFX] móng cào gỗ
-[THOẠI | Con thú | giọng: nam, trẻ, khàn, nghẹn] Sang ơi. Cho tao xin cái ngải.
+[THOẠI | Con thú | giọng: nam, trẻ, khàn, nghẹn] Sang ơi. Cho tao xin cái ngải đi.
 [CẢNH 002 | 00:02] Khe cửa sát đất: một con mắt người, ướt, nằm ngang tầm nền nhà, nhìn thẳng vào.
 [KỂ] Đó là giọng thằng Đắc, bạn tôi.
 [CẢNH 003 | 00:05] Qua vách, bên nhà hàng xóm, một người đàn ông nằm ngủ cạnh vợ, mắt nhắm, miệng mím chặt.
@@ -516,7 +516,7 @@
 [SFX] gõ nan tre
 [KỂ] Tiếng gõ thấp lắm. Ngang đầu gối.
 [CẢNH 181 | 13:03] Sang cầm que củi đang cháy dở, đứng sau cửa, nhìn xuống.
-[THOẠI | Con thú | giọng: nam, trẻ, khàn, nghẹn] Sang ơi. Cho tao xin cái ngải.
+[THOẠI | Con thú | giọng: nam, trẻ, khàn, nghẹn] Sang ơi. Cho tao xin cái ngải đi.
 [CẢNH 182 | 13:06] Cận mặt Sang trắng bệch, con ngươi co lại.
 [KỂ] Giọng thằng Đắc. Khàn, nghẹn, như người nói trong lúc nuốt.
 [CẢNH 183 | 13:10] Qua khe cửa, một khối lông đen nằm bẹp trên nền đất, lưng phập phồng.
