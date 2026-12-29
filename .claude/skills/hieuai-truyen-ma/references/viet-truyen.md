@@ -130,6 +130,14 @@ Kiểm chứng phong tục: mỗi chỗ [CẦN KIỂM CHỨNG], tra Wikipedia ti
 - Con ma có lý do. Từ sợ chuyển sang thương. Kết bằng tha thứ, đặt tên, trả ơn, không phải tiêu diệt.
 - Nhân vật không làm chuyện ngu ngốc chỉ để có cảnh sợ. Ít hù bằng tiếng to: khán giả nghe lúc khuya.
 
+**Kỹ thuật kể (rút từ một truyện audio 2 triệu lượt xem, 29/12/2026)**
+- **Ma hiện ra như người thường** trước; sự thật lộ bằng một câu đời thường giữa bữa cơm.
+- **Vật chứng:** một chi tiết chỉ người đã ở đó mới biết (hoa thêu, vệt bùn). Cài sớm, lấy ra đúng lúc lật.
+- **Bình yên giả:** cho một lời giải thích rất có lý, người nghe thở ra, rồi một bằng chứng phá nó.
+- **Báo động giả hóa ra thật:** chỉ là cái áo phơi… nhưng nhà này không ai có cái áo ấy.
+- **Móc không được hé đáp án:** hỏi “ai đang ở ngoài cửa?”, đừng cho thấy ngay đó không phải người.
+- Chỉ học cách kể, không lấy cốt, tên, cảnh. Không học đoạn bạo hành tình dục (YouTube hạn chế).
+
 **Câu chữ**
 - Câu người kể 6–16 chữ, mỗi câu một hình. Đặt chữ báo hiệu ("cất tiếng", "quay lại", "mở mắt") ngay trước lúc ma hiện để hình bám vào.
 - Tránh chữ máy dễ nghe nhầm hoặc khó nghe khi mất hình (chôn/trôn, gốc/góc) ở câu then chốt; nếu cần thì thêm chữ đỡ: "chôn cất", "gốc cây gáo".

@@ -8,6 +8,7 @@
 - Đủ 84 đoạn, ảnh bìa A/B, mô tả YouTube có mốc thời gian.
 - Dựng lại ở máy mới: `dung-het` → `bash "3. Dựng/lam_sang.sh"` (nâng góc tối) → `ghep` → `gui`.
 - Việc tiếp: chờ người dùng xem, sửa theo phản hồi.
+- Người dùng gửi video mẫu nhờ nâng cấp kịch bản: đã viết `1. Truyện/kich-ban-nang-cap.md` (sửa 12 đoạn, thêm 4). **Chưa sửa `kich-ban.md`, chưa dựng lại; chờ duyệt.**
 
 ## Bài học chờ ghi
 - Tiếng sấm, móng cào gần to bằng lời kể → đã sửa ở bộ trộn chung (mọi tiếng phụ tự hạ khi có lời).
