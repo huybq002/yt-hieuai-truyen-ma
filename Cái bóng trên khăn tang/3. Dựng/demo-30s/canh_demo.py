@@ -162,7 +162,7 @@ def subtitle(t):
     s=rect(0,845,1920,235,'url(#subfade)')
     if t<6:
         s+=f'<g opacity="{min(1,(6-t)/.65):.2f}" fill="#F0E6D2" font-size="24" text-anchor="middle" font-weight="500" stroke="#151016" stroke-width="4" paint-order="stroke"><text x="960" y="94">Truyện hư cấu, sáng tác để giải trí.</text><text x="960" y="127">Nhân vật, sự việc và luật của cái bóng không có thật.</text></g>'
-    s+='<text x="61" y="50" fill="#D5C4A8" font-weight="700" font-size="24" letter-spacing="3">HIEUAI TRUYỆN MA</text>'
+    s+='<text x="61" y="50" fill="#D5C4A8" font-weight="700" font-size="24" letter-spacing="3">Truyện Ma</text>'
     if q:
         txt=q[2];words=txt.split();lines=[]
         while words:

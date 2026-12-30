@@ -4,3 +4,5 @@
 - 30/12/2026: người dùng cần đồ họa và âm thanh tốt hơn, nghiên cứu SFX mã nguồn mở, chuyển động thật 30 FPS. Demo V2 có 11 góc máy, bản thu CC0 mới, phối stereo và 900 khung riêng.
 - Bài học chờ: 30 FPS phải tính từ khung render, không dùng bản 15 FPS nhân đôi. Tăng chi tiết nền, chuyển động chính/phụ theo lời, dùng SFX thu thực có giấy phép CC0 và ghi nguồn; giọng giữ ở tiền cảnh, tránh cue âm thanh quá đột ngột.
 - Việc tiếp theo: người dùng duyệt V2; kiểm tra phát âm và cảm xúc bằng tai; chốt mức độ chi tiết/hiệu ứng rồi mới dựng từng đoạn.
+
+- 30/12/2026: người dùng yêu cầu đổi tiêu đề góc trái thành “Truyện Ma” và đọc bản repo mới. Demo đã sửa tên; lần dựng tiếp dùng AGENTS.md tại main 9bf9b50, mẫu Người gõ cửa xin ngải, khớp từng cụm lời, cận cảnh liền cổ/vai/thân, tay mềm và ma không mặt đúng mẫu, kiểm mưa/tiếng phụ theo từng nửa giây. V2 chỉ sửa tiêu đề, không tuyên bố đã dựng lại hình theo toàn bộ quy chuẩn mới.

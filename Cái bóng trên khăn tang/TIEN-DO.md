@@ -27,3 +27,5 @@ Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo
 - Nâng cấp đồ họa/giữ phong cách 2D kiểu rợn, 11 góc máy, render thật 30 FPS.
 - Đã nghiên cứu, tải và dùng thêm CC0 từ Freesound: sàn gỗ cọt kẹt, vải sột soạt, mưa trên mái; giữ nguồn và tác giả. Tăng lớp nước, gió, sấm, cào gỗ, nhịp tim; mix stereo, xử lý giọng và cân động.
 - Giữ nguyên giọng nháp Sound đã được duyệt dùng; không tạo giọng thật, chưa dựng 35 phút. Chờ phản hồi demo V2.
+
+- 30/12/2026: đổi tiêu đề góc trái demo thành “Truyện Ma”; giữ 30 giây/1080p/30 FPS và âm thanh V2. Đã đọc hướng dẫn main 9bf9b50, chưa dựng lại toàn bộ hình theo mẫu mới.
