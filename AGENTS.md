@@ -21,6 +21,7 @@ Nói tiếng Việt, **không rành kỹ thuật**: trả lời đơn giản, kh
 - Giọng **VieNeu** (miễn phí); người kể giữ giọng “Thiện Minh”, chậm rãi, có cảm xúc.
 - Trước khi dựng: đọc kịch bản và **tìm nhạc nền, hiệu ứng mã nguồn mở hợp truyện** (`am-thanh.md`), không có thì dùng tiếng sẵn; ghi giấy phép ở `NGUON.md`.
 - **Tiếng mưa, tiếng nền không được lấn giọng kể.**
+- Bản 1080p **chuyển động thật 30 FPS** (đặt 30/12/2026, `dung-phim.md`, mục “Chuẩn chuyển động”).
 
 ## Phải dừng hỏi người dùng
 - Chọn ý tưởng tập mới; duyệt kịch bản; duyệt đoạn thử 30 giây trước khi dựng cả tập.
@@ -59,7 +60,7 @@ Bị ngắt giữa chừng thì chạy lại, đoạn đã xong được giữ. 
 
 Mẫu để chép: tập **“Người gõ cửa xin ngải”** (mới nhất) và `SK/templates/`.
 
-## Các tập (tính đến 29/12/2026)
+## Các tập (tính đến 30/12/2026)
 | Tập | Tình trạng |
 |---|---|
 | Đứa em cõng về | đã dựng và giao, chờ người dùng xem |
@@ -69,6 +70,7 @@ Mẫu để chép: tập **“Người gõ cửa xin ngải”** (mới nhất) 
 | Ai thả con mèo vào | xong |
 | Người gõ cửa xin ngải | đã dựng và giao; `1. Truyện/kich-ban-nang-cap.md` là bản viết lại **chưa dựng** |
 | Thả thang cho cha | tạm gác |
+| Cái bóng trên khăn tang (Tập 4) | xong kịch bản, có demo 30 giây (V2) **chờ duyệt**; chưa có giọng thật; demo dựng bằng mã riêng trong `3. Dựng/demo-30s` |
 | Tập 9 | chưa chọn ý: ba ý ở `Tập 9 - ý tưởng/y-tuong.md` |
 
 `TIEN-DO.md` của vài tập cũ còn ô chưa đánh dấu; theo bảng này và `STATE.md`.
