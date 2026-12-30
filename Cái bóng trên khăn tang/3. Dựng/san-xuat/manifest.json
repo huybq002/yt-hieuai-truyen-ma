@@ -1,0 +1,4479 @@
+{
+  "tieu_de": "Cái bóng trên khăn tang",
+  "fps": 30,
+  "rong": 1920,
+  "cao": 1080,
+  "thoi_luong_du_kien": 2100,
+  "doan": [
+    {
+      "doan": 1,
+      "phan": 1,
+      "bd_du_kien": 0,
+      "kt_du_kien": 37,
+      "canh": [
+        1,
+        2,
+        3
+      ],
+      "loi": 8,
+      "vai": {
+        "KE": 7,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 2,
+      "phan": 1,
+      "bd_du_kien": 37,
+      "kt_du_kien": 79,
+      "canh": [
+        4,
+        5
+      ],
+      "loi": 8,
+      "vai": {
+        "KE": 6,
+        "HANH": 1,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 3,
+      "phan": 1,
+      "bd_du_kien": 79,
+      "kt_du_kien": 140,
+      "canh": [
+        6,
+        7,
+        8
+      ],
+      "loi": 13,
+      "vai": {
+        "KE": 8,
+        "HANH": 3,
+        "TIA": 2
+      }
+    },
+    {
+      "doan": 4,
+      "phan": 1,
+      "bd_du_kien": 140,
+      "kt_du_kien": 193,
+      "canh": [
+        9,
+        10,
+        11
+      ],
+      "loi": 10,
+      "vai": {
+        "KE": 8,
+        "LANH": 1,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 5,
+      "phan": 1,
+      "bd_du_kien": 193,
+      "kt_du_kien": 244,
+      "canh": [
+        12,
+        13,
+        14
+      ],
+      "loi": 12,
+      "vai": {
+        "KE": 6,
+        "MA": 1,
+        "HANH": 1,
+        "THANH": 1,
+        "LANH": 2,
+        "DI": 1
+      }
+    },
+    {
+      "doan": 6,
+      "phan": 1,
+      "bd_du_kien": 244,
+      "kt_du_kien": 300,
+      "canh": [
+        15,
+        16,
+        17
+      ],
+      "loi": 11,
+      "vai": {
+        "DI": 1,
+        "LANH": 1,
+        "KE": 9
+      }
+    },
+    {
+      "doan": 7,
+      "phan": 2,
+      "bd_du_kien": 300,
+      "kt_du_kien": 356,
+      "canh": [
+        18,
+        19,
+        20
+      ],
+      "loi": 11,
+      "vai": {
+        "MA": 1,
+        "DI": 3,
+        "KE": 6,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 8,
+      "phan": 2,
+      "bd_du_kien": 356,
+      "kt_du_kien": 406,
+      "canh": [
+        21,
+        22,
+        23
+      ],
+      "loi": 11,
+      "vai": {
+        "LANH": 2,
+        "HANH": 2,
+        "KE": 7
+      }
+    },
+    {
+      "doan": 9,
+      "phan": 2,
+      "bd_du_kien": 406,
+      "kt_du_kien": 457,
+      "canh": [
+        24,
+        25,
+        26
+      ],
+      "loi": 13,
+      "vai": {
+        "THANH": 2,
+        "DUOC": 4,
+        "KE": 5,
+        "HANH": 2
+      }
+    },
+    {
+      "doan": 10,
+      "phan": 2,
+      "bd_du_kien": 457,
+      "kt_du_kien": 507,
+      "canh": [
+        27,
+        28,
+        29
+      ],
+      "loi": 11,
+      "vai": {
+        "KE": 8,
+        "HANH": 2,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 11,
+      "phan": 2,
+      "bd_du_kien": 507,
+      "kt_du_kien": 557,
+      "canh": [
+        30,
+        31,
+        32
+      ],
+      "loi": 13,
+      "vai": {
+        "MA": 2,
+        "HANH": 2,
+        "KE": 8,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 12,
+      "phan": 2,
+      "bd_du_kien": 557,
+      "kt_du_kien": 600,
+      "canh": [
+        33,
+        34,
+        35
+      ],
+      "loi": 12,
+      "vai": {
+        "LANH": 2,
+        "KE": 9,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 13,
+      "phan": 3,
+      "bd_du_kien": 600,
+      "kt_du_kien": 648,
+      "canh": [
+        36,
+        37,
+        38
+      ],
+      "loi": 11,
+      "vai": {
+        "HANH": 2,
+        "KE": 8,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 14,
+      "phan": 3,
+      "bd_du_kien": 648,
+      "kt_du_kien": 703,
+      "canh": [
+        39,
+        40,
+        41
+      ],
+      "loi": 13,
+      "vai": {
+        "DI": 1,
+        "KE": 9,
+        "LANH": 2,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 15,
+      "phan": 3,
+      "bd_du_kien": 703,
+      "kt_du_kien": 753,
+      "canh": [
+        42,
+        43,
+        44
+      ],
+      "loi": 12,
+      "vai": {
+        "KE": 9,
+        "LANH": 2,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 16,
+      "phan": 3,
+      "bd_du_kien": 753,
+      "kt_du_kien": 810,
+      "canh": [
+        45,
+        46,
+        47
+      ],
+      "loi": 12,
+      "vai": {
+        "KE": 11,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 17,
+      "phan": 3,
+      "bd_du_kien": 810,
+      "kt_du_kien": 867,
+      "canh": [
+        48,
+        49,
+        50
+      ],
+      "loi": 11,
+      "vai": {
+        "KE": 10,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 18,
+      "phan": 3,
+      "bd_du_kien": 867,
+      "kt_du_kien": 900,
+      "canh": [
+        51,
+        52,
+        53
+      ],
+      "loi": 8,
+      "vai": {
+        "DUOC": 1,
+        "LANH": 1,
+        "KE": 5,
+        "DI": 1
+      }
+    },
+    {
+      "doan": 19,
+      "phan": 4,
+      "bd_du_kien": 900,
+      "kt_du_kien": 949,
+      "canh": [
+        54,
+        55,
+        56
+      ],
+      "loi": 10,
+      "vai": {
+        "MA": 1,
+        "DI": 1,
+        "KE": 6,
+        "HANH": 1,
+        "THANH": 1
+      }
+    },
+    {
+      "doan": 20,
+      "phan": 4,
+      "bd_du_kien": 949,
+      "kt_du_kien": 1006,
+      "canh": [
+        57,
+        58,
+        59
+      ],
+      "loi": 12,
+      "vai": {
+        "HANH": 1,
+        "DI": 1,
+        "KE": 8,
+        "MA": 1,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 21,
+      "phan": 4,
+      "bd_du_kien": 1006,
+      "kt_du_kien": 1061,
+      "canh": [
+        60,
+        61,
+        62
+      ],
+      "loi": 12,
+      "vai": {
+        "KE": 8,
+        "MA": 1,
+        "THANH": 1,
+        "DUOC": 1,
+        "DI": 1
+      }
+    },
+    {
+      "doan": 22,
+      "phan": 4,
+      "bd_du_kien": 1061,
+      "kt_du_kien": 1120,
+      "canh": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "loi": 15,
+      "vai": {
+        "HANH": 2,
+        "KE": 7,
+        "LANH": 2,
+        "DUOC": 2,
+        "SAU": 2
+      }
+    },
+    {
+      "doan": 23,
+      "phan": 4,
+      "bd_du_kien": 1120,
+      "kt_du_kien": 1179,
+      "canh": [
+        67,
+        68,
+        69
+      ],
+      "loi": 12,
+      "vai": {
+        "SAU": 1,
+        "KE": 10,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 24,
+      "phan": 4,
+      "bd_du_kien": 1179,
+      "kt_du_kien": 1200,
+      "canh": [
+        70,
+        71
+      ],
+      "loi": 5,
+      "vai": {
+        "HANH": 1,
+        "LANH": 1,
+        "KE": 3
+      }
+    },
+    {
+      "doan": 25,
+      "phan": 5,
+      "bd_du_kien": 1200,
+      "kt_du_kien": 1258,
+      "canh": [
+        72,
+        73,
+        74
+      ],
+      "loi": 11,
+      "vai": {
+        "KE": 6,
+        "HANH": 2,
+        "LANH": 2,
+        "THANH": 1
+      }
+    },
+    {
+      "doan": 26,
+      "phan": 5,
+      "bd_du_kien": 1258,
+      "kt_du_kien": 1315,
+      "canh": [
+        75,
+        76,
+        77
+      ],
+      "loi": 12,
+      "vai": {
+        "KE": 10,
+        "LANH": 1,
+        "MA": 1
+      }
+    },
+    {
+      "doan": 27,
+      "phan": 5,
+      "bd_du_kien": 1315,
+      "kt_du_kien": 1363,
+      "canh": [
+        78,
+        79,
+        80
+      ],
+      "loi": 11,
+      "vai": {
+        "KE": 8,
+        "MA": 2,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 28,
+      "phan": 5,
+      "bd_du_kien": 1363,
+      "kt_du_kien": 1423,
+      "canh": [
+        81,
+        82,
+        83
+      ],
+      "loi": 12,
+      "vai": {
+        "LANH": 1,
+        "HANH": 2,
+        "KE": 9
+      }
+    },
+    {
+      "doan": 29,
+      "phan": 5,
+      "bd_du_kien": 1423,
+      "kt_du_kien": 1484,
+      "canh": [
+        84,
+        85,
+        86,
+        87
+      ],
+      "loi": 14,
+      "vai": {
+        "LANH": 3,
+        "KE": 8,
+        "MA": 2,
+        "THANH": 1
+      }
+    },
+    {
+      "doan": 30,
+      "phan": 5,
+      "bd_du_kien": 1484,
+      "kt_du_kien": 1500,
+      "canh": [
+        88,
+        89
+      ],
+      "loi": 4,
+      "vai": {
+        "KE": 3,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 31,
+      "phan": 6,
+      "bd_du_kien": 1500,
+      "kt_du_kien": 1559,
+      "canh": [
+        90,
+        91,
+        92
+      ],
+      "loi": 12,
+      "vai": {
+        "LANH": 1,
+        "DUOC": 2,
+        "KE": 9
+      }
+    },
+    {
+      "doan": 32,
+      "phan": 6,
+      "bd_du_kien": 1559,
+      "kt_du_kien": 1617,
+      "canh": [
+        93,
+        94,
+        95
+      ],
+      "loi": 12,
+      "vai": {
+        "LANH": 2,
+        "KE": 8,
+        "DUOC": 1,
+        "MA": 1
+      }
+    },
+    {
+      "doan": 33,
+      "phan": 6,
+      "bd_du_kien": 1617,
+      "kt_du_kien": 1669,
+      "canh": [
+        96,
+        97,
+        98
+      ],
+      "loi": 10,
+      "vai": {
+        "KE": 9,
+        "MA": 1
+      }
+    },
+    {
+      "doan": 34,
+      "phan": 6,
+      "bd_du_kien": 1669,
+      "kt_du_kien": 1719,
+      "canh": [
+        99,
+        100,
+        101
+      ],
+      "loi": 11,
+      "vai": {
+        "LANH": 2,
+        "KE": 8,
+        "DI": 1
+      }
+    },
+    {
+      "doan": 35,
+      "phan": 6,
+      "bd_du_kien": 1719,
+      "kt_du_kien": 1776,
+      "canh": [
+        102,
+        103,
+        104
+      ],
+      "loi": 10,
+      "vai": {
+        "LANH": 1,
+        "KE": 5,
+        "SAU": 2,
+        "DI": 1,
+        "DUOC": 1
+      }
+    },
+    {
+      "doan": 36,
+      "phan": 6,
+      "bd_du_kien": 1776,
+      "kt_du_kien": 1800,
+      "canh": [
+        105,
+        106
+      ],
+      "loi": 5,
+      "vai": {
+        "HANH": 1,
+        "KE": 4
+      }
+    },
+    {
+      "doan": 37,
+      "phan": 7,
+      "bd_du_kien": 1800,
+      "kt_du_kien": 1854,
+      "canh": [
+        107,
+        108,
+        109
+      ],
+      "loi": 11,
+      "vai": {
+        "THANH": 1,
+        "KE": 6,
+        "LANH": 4
+      }
+    },
+    {
+      "doan": 38,
+      "phan": 7,
+      "bd_du_kien": 1854,
+      "kt_du_kien": 1913,
+      "canh": [
+        110,
+        111,
+        112,
+        113
+      ],
+      "loi": 14,
+      "vai": {
+        "THANH": 2,
+        "KE": 8,
+        "MA": 2,
+        "DUOC": 2
+      }
+    },
+    {
+      "doan": 39,
+      "phan": 7,
+      "bd_du_kien": 1913,
+      "kt_du_kien": 1967,
+      "canh": [
+        114,
+        115,
+        116
+      ],
+      "loi": 12,
+      "vai": {
+        "HANH": 3,
+        "KE": 9
+      }
+    },
+    {
+      "doan": 40,
+      "phan": 7,
+      "bd_du_kien": 1967,
+      "kt_du_kien": 2012,
+      "canh": [
+        117,
+        118,
+        119
+      ],
+      "loi": 12,
+      "vai": {
+        "KE": 10,
+        "LANH": 1,
+        "HANH": 1
+      }
+    },
+    {
+      "doan": 41,
+      "phan": 7,
+      "bd_du_kien": 2012,
+      "kt_du_kien": 2063,
+      "canh": [
+        120,
+        121,
+        122
+      ],
+      "loi": 10,
+      "vai": {
+        "KE": 7,
+        "THANH": 1,
+        "HANH": 1,
+        "LANH": 1
+      }
+    },
+    {
+      "doan": 42,
+      "phan": 7,
+      "bd_du_kien": 2063,
+      "kt_du_kien": 2100,
+      "canh": [
+        123,
+        124,
+        125
+      ],
+      "loi": 9,
+      "vai": {
+        "KE": 9
+      }
+    }
+  ],
+  "canh": [
+    {
+      "id": 1,
+      "p": 1,
+      "t": 0,
+      "hinh": "Đêm, gian nhà gỗ nhìn từ hiên. Nước lũ ngoài sân hắt ánh trăng, trong nhà chỉ một đèn dầu.",
+      "nhac": "im lặng",
+      "sfx": [
+        "tiếng vải kéo sột soạt"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Đêm đó, trong nhà tôi có năm người.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng trên vách lại có sáu cái bóng.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 8
+    },
+    {
+      "id": 2,
+      "p": 1,
+      "t": 8,
+      "hinh": "Cận vách, năm bóng người đứng im, bóng thứ sáu từ từ nghiêng đầu.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai. Đừng nhúc nhích.",
+          "sac_thai": "nữ, trẻ, Nam, thì thào"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nghe lời tôi, đứng yên như tượng. Cái bóng sau lưng chị vẫn cúi xuống.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Rồi nó đưa một bàn tay lên, chụp lấy chiếc khăn tang trên đầu chị.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 21
+    },
+    {
+      "id": 3,
+      "p": 1,
+      "t": 21,
+      "hinh": "Cận mắt Lành, ánh lửa rung. Chuyển đột ngột sang rạch nước ban ngày.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Mấy chục năm qua, tôi vẫn nhớ bàn tay đó. Không phải vì nó dài tới tận sàn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mà vì chính miệng tôi đã giúp nó mọc ra.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chuyện bắt đầu vào mùa nước lớn năm ấy, ở một xóm nhỏ ven rạch miền Tây.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 37
+    },
+    {
+      "id": 4,
+      "p": 1,
+      "t": 37,
+      "hinh": "Xuồng gỗ lướt dưới hàng dừa nước; nhà mái lá san sát ven bờ, ánh sớm mù.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng mái chèo, chim ngoài đồng"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Nước sông đục như nước vo gạo. Bờ đất trước nhà tôi mỗi sáng lại mất thêm một lóng tay.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi mới về làm dâu hơn một năm. Chồng tôi là Thành, thứ tư trong nhà.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Còn chị Hai Hạnh đã sống ở đó gần chục năm.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 54
+    },
+    {
+      "id": 5,
+      "p": 1,
+      "t": 54,
+      "hinh": "Bến rạch, Hạnh ngồi trên ván, nắn lại chiếc dép đứt quai cho Lành.",
+      "nhac": "ấm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Đưa đây, em. Đi chân không trên bờ trơn lắm.",
+          "sac_thai": "nữ, Nam, dịu"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Chị làm cái gì cũng lẹ hết trơn.",
+          "sac_thai": "nữ, Nam, vui"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị cười, dùng dây lạt buộc quai dép cho tôi. Rồi chị xắn quần, gánh hai thùng nước lên nhà.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Có chị, tôi ít khi phải lo việc nặng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị biết tôi nhớ nhà, lâu lâu lại chèo xuồng chở tôi qua bên ngoại. Mỗi lần về, chị dúi thêm nải chuối vào giỏ. Chị không kể với ai.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 79
+    },
+    {
+      "id": 6,
+      "p": 1,
+      "t": 79,
+      "hinh": "Gian bếp sáng, Lành làm rơi một cái chén, Hạnh đưa tay đỡ.",
+      "nhac": "ấm",
+      "sfx": [
+        "chén chạm thớt"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Hồi mới về, tôi vụng về đến nỗi nấu cơm cũng khê.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má Bảy nghe mùi khét, đã bước tới cửa bếp.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Con để lửa lớn quá, má. Con cạo nồi cho.",
+          "sac_thai": "nữ, Nam, tự nhiên"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nhận là mình làm. Má đi rồi, chị mới dạy tôi canh lửa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Đừng để lửa ăn hết củi. Nồi cơm cũng như mình, nóng quá là mau hư.",
+          "sac_thai": "nữ, Nam, đùa"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi bật cười. Từ bữa đó tôi gọi chị bằng tiếng chị Hai, nghe thân hơn cả lúc mới về.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 108
+    },
+    {
+      "id": 7,
+      "p": 1,
+      "t": 108,
+      "hinh": "Tía Bảy ngồi tựa cột, tay cầm một đèn dầu chụp kính nứt; Lành đem trà.",
+      "nhac": "ấm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tía chồng tôi hay đau yếu. Mỗi chiều, tía ngồi bên cửa chờ hai con trai đánh lưới về.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Có cái đèn dầu tía quý lắm. Chụp kính nứt một đường, nhưng thay cái mới tía không chịu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "TIA",
+          "chu": "Còn sáng thì còn xài. Bỏ uổng.",
+          "sac_thai": "nam, già, Nam, cười nhẹ"
+        }
+      ],
+      "kt_du_kien": 123
+    },
+    {
+      "id": 8,
+      "p": 1,
+      "t": 123,
+      "hinh": "Tía trao đèn cho hai chị em; ánh sáng chiếu hai bóng trên vách.",
+      "nhac": "ấm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "TIA",
+          "chu": "Hai đứa ở nhà coi chừng nhau. Nước lớn rồi.",
+          "sac_thai": "nam, già, Nam, đằm"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai nhấc đèn lên. Bóng chị và bóng tôi in cạnh nhau trên vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một cái cao, một cái thấp. Chị gõ nhẹ lên bóng tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Đi đâu cũng có em kế bên, đỡ buồn.",
+          "sac_thai": "nữ, Nam, đùa"
+        }
+      ],
+      "kt_du_kien": 140
+    },
+    {
+      "id": 9,
+      "p": 1,
+      "t": 140,
+      "hinh": "Đêm mưa, mái lá dột, Tía nằm trên bộ ván; Hạnh ngồi sát bên.",
+      "nhac": "trầm",
+      "sfx": [
+        "mưa lộp bộp trên mái"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tía mất vào đợt mưa kéo dài ấy. Trước đó, sức tía đã yếu lâu rồi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hôm tía trở bệnh, chị Hai cùng ông Sáu đưa tía ra trạm xá. Tôi ở nhà với má.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Gần sáng, anh Hai trở về báo tin. Tôi chỉ nhớ má ngồi thụp xuống, không nói được câu nào.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 159
+    },
+    {
+      "id": 10,
+      "p": 1,
+      "t": 159,
+      "hinh": "Sân nhà phủ bạt, bà con tới viếng; cận nhang trên bàn, không quay thi thể.",
+      "nhac": "trầm",
+      "sfx": [
+        "mưa xa, tiếng người thì thầm"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Bà con sang giúp việc tang. Người thì nấu nước, người dọn bàn, người an ủi má.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhà có tang, con cháu mặc đồ trắng. Màu vải thô ấy nhìn giữa căn nhà tối, buồn lắm.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai cắt thêm vải, may lại những chỗ bị xổ chỉ.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 176
+    },
+    {
+      "id": 11,
+      "p": 1,
+      "t": 176,
+      "hinh": "Hạnh ngồi trên chiếu, kim xuyên qua góc khăn tang bị rách; hai đường chỉ trắng bắt chéo.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Khăn chị rách rồi. Lấy cái của em đi.",
+          "sac_thai": "nữ, Nam, khẽ"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Khỏi. Chị vá chút là được.",
+          "sac_thai": "nữ, Nam, hiền"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị khâu hai đường chỉ chéo lên chỗ rách. Nhỏ bằng đầu móng tay.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn mãi hai đường chỉ đó, vì tay chị run quá, phải xỏ kim đến ba lần.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 193
+    },
+    {
+      "id": 12,
+      "p": 1,
+      "t": 193,
+      "hinh": "Má ngồi trước bàn thờ, Hạnh kéo ghế lại, đắp khăn lên vai má.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Khi mọi người mỏi chân, chị vẫn ngồi cạnh má. Má khóc, chị rót nước.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Từ rày ai ngồi đợi tụi bây ngoài cửa nữa, con?",
+          "sac_thai": "nữ, già, Nam, nấc"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Còn con với mấy đứa ở đây, má.",
+          "sac_thai": "nữ, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má ngả đầu lên vai chị. Lúc ấy, tôi tưởng không có gì chia được hai người.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 211
+    },
+    {
+      "id": 13,
+      "p": 1,
+      "t": 211,
+      "hinh": "Thành bước vào bếp, đặt bó dây lưới cạnh chiếc chìa khóa đồng móp trên vách.",
+      "nhac": "trầm",
+      "sfx": [
+        "chìa đồng va nhẹ vào đinh"
+      ],
+      "loi": [
+        {
+          "vai": "THANH",
+          "chu": "Chìa khóa ổ xuồng đâu rồi em?",
+          "sac_thai": "nam, Nam, mệt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi lấy chìa từ túi áo đưa cho chồng. Đầu chìa móp một góc, do lần trước chồng tôi làm rớt.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Em giữ giùm. Anh treo lại đó đi.",
+          "sac_thai": "nữ, Nam, lảng"
+        },
+        {
+          "vai": "KE",
+          "chu": "Thành không hỏi thêm. Tôi thở ra.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 227
+    },
+    {
+      "id": 14,
+      "p": 1,
+      "t": 227,
+      "hinh": "Dì Năm đứng ngoài bếp, đôi mắt nhìn về phía Hạnh, nón lá còn đọng nước.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DI",
+          "chu": "Bữa tía con trở bệnh, con Hạnh có ở nhà hông?",
+          "sac_thai": "nữ, Nam, nhỏ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi giật mình. Dì Năm là em của má, từ xóm dưới mới lên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Dạ. Rồi chị đi ra bến mất một hồi.",
+          "sac_thai": "nữ, Nam, ngập ngừng"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi chưa nói hết câu. Mà cũng không muốn nói hết.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 244
+    },
+    {
+      "id": 15,
+      "p": 1,
+      "t": 244,
+      "hinh": "Dì quay nhìn chiếc tủ gỗ, bên trên có hộp kim chỉ.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DI",
+          "chu": "Tía bây có để dành chút tiền. Bữa nay má bây kiếm hoài hổng ra. Mày biết để đâu hông?",
+          "sac_thai": "nữ, Nam, nghi ngờ"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Dạ, con hổng biết.",
+          "sac_thai": "nữ, Nam, thấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Đó là sự thật. Tôi không biết tiền nằm ở đâu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng câu trước của tôi thì chưa phải là sự thật trọn vẹn.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 261
+    },
+    {
+      "id": 16,
+      "p": 1,
+      "t": 261,
+      "hinh": "Hạnh ngồi một mình gần bàn thờ, cúi đầu. Dì Năm ghé tai má ở xa.",
+      "nhac": "trầm",
+      "sfx": [
+        "tiếng thì thầm mơ hồ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Dì đi thẳng lên nhà trên. Tôi nghe dì hỏi má về tiền tía.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai không nghe thấy. Chị đang sửa lại cái đèn dầu, lau muội đen bám chụp kính.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị ngẩng mặt nhìn tôi, cười một cái rất mệt.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 276
+    },
+    {
+      "id": 17,
+      "p": 1,
+      "t": 276,
+      "hinh": "Cận khăn trắng trên đầu Hạnh, sau nút buộc xuất hiện vệt đen mảnh.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi định chạy lại giúp chị. Bỗng thấy trên khăn có một vệt đen bằng hạt lúa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị không chạm vào muội đèn. Vệt ấy nằm ở phía sau đầu, tận chỗ chị không với tới.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi bước qua phía cửa để xem kỹ. Nắng ngoài hiên không chiếu tới chỗ ấy, vậy mà vệt đen rõ như vừa được vẽ lên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nghĩ bụng, lát nữa lấy nước lau là xong.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 300
+    },
+    {
+      "id": 18,
+      "p": 2,
+      "t": 300,
+      "hinh": "Trưa xám, trong nhà, Má Bảy mở từng ngăn tủ; Dì Năm cầm hộp gỗ rỗng.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "gỗ kéo cọt kẹt"
+      ],
+      "loi": [
+        {
+          "vai": "MA",
+          "chu": "Tía bây nói để tiền đây mà. Sao hổng còn đồng nào?",
+          "sac_thai": "nữ, già, Nam, lo"
+        },
+        {
+          "vai": "DI",
+          "chu": "Chị hỏi con Hạnh thử coi. Nó ở gần ảnh nhứt.",
+          "sac_thai": "nữ, Nam, nghi"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má đặt cái hộp xuống. Má không trả lời dì. Ngoài nhà, người đến viếng đang đứng nói chuyện.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 315
+    },
+    {
+      "id": 19,
+      "p": 2,
+      "t": 315,
+      "hinh": "Hạnh bưng mâm trà đi qua, dì Năm chặn lại.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DI",
+          "chu": "Bà con đang hùn tiền lo đám. Con biết phong bì của tía ở đâu hông?",
+          "sac_thai": "nữ, Nam, dò xét"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Tía có dặn con cất chỗ kín. Con để nguyên chớ đâu có xài. Để con nhớ coi.",
+          "sac_thai": "nữ, Nam, ngạc nhiên"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị đưa mắt nhìn xuống bếp. Một người gọi chị bưng nước, chị vội đi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị còn quay lại, hỏi má có muốn chị kiếm ngay không. Má lắc đầu, nói để khách về rồi kiếm. Dì Năm thì vẫn đứng tựa cột.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 340
+    },
+    {
+      "id": 20,
+      "p": 2,
+      "t": 340,
+      "hinh": "Dì ghé tai một bà khách. Sau lưng, vệt đen trên khăn Hạnh nhích dài.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Dì Năm nhìn theo, lắc đầu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "DI",
+          "chu": "Nó biết chỗ tiền mà ngập ngừng như vậy, ai mà yên bụng.",
+          "sac_thai": "nữ, Nam, nửa tin nửa ngờ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Người khách nhìn chị Hai từ đầu tới chân. Bà nói nhỏ với người bên cạnh.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn thấy vệt đen trên khăn dài thêm một chút.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 356
+    },
+    {
+      "id": 21,
+      "p": 2,
+      "t": 356,
+      "hinh": "Ngoài hiên, Lành kéo Hạnh lại, lấy khăn tay chấm nước.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị đứng yên, để em lau vết dơ sau đầu.",
+          "sac_thai": "nữ, Nam, bình thường"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Chắc dính khói đèn đó em.",
+          "sac_thai": "nữ, Nam, mệt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi thấm khăn tay vào nước. Chà lần đầu, không sạch. Chà lần nữa, vết đen chẳng nhạt đi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mà cái khăn trong tay tôi vẫn trắng.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 371
+    },
+    {
+      "id": 22,
+      "p": 2,
+      "t": 371,
+      "hinh": "Cận vải trắng; vết đen có hình ngón tay, hơi co lại.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "nước rơi từng giọt"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi ghé mắt sát hơn. Vải chỗ ấy không hề bẩn. Từng sợi trắng vẫn hiện dưới một lớp đen mỏng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Giống như bóng của một ngón tay ai đó đang đè lên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn ra phía sau, tưởng có người đứng chắn nắng. Hiên nhà trống trơn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai, cái này kỳ quá.",
+          "sac_thai": "nữ, Nam, bất an"
+        }
+      ],
+      "kt_du_kien": 390
+    },
+    {
+      "id": 23,
+      "p": 2,
+      "t": 390,
+      "hinh": "Hạnh tháo khăn, giơ ra trước ánh sáng xám ngoài sân.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Thôi em, đừng bận lòng. Chị còn đi lo cho má.",
+          "sac_thai": "nữ, Nam, dịu"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị buộc khăn lại. Tôi muốn giữ chị thêm, nhưng phía bếp có tiếng má gọi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi không ngờ chỉ một buổi chiều, cái ngón tay nhỏ đó đã có thêm hai ngón khác.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 406
+    },
+    {
+      "id": 24,
+      "p": 2,
+      "t": 406,
+      "hinh": "Bến rạch, anh Hai Được buộc mái chèo, Thành đến nói nhỏ.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "nước vỗ mạn xuồng"
+      ],
+      "loi": [
+        {
+          "vai": "THANH",
+          "chu": "Anh Hai, má với dì đang kiếm tiền của tía.",
+          "sac_thai": "nam, Nam, khó xử"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Tiền để đâu thì tìm. Giờ tía mất rồi, nhắc chi cho rối thêm.",
+          "sac_thai": "nam, Nam, mỏi"
+        },
+        {
+          "vai": "THANH",
+          "chu": "Dì nói chỉ có chị Hai biết chỗ.",
+          "sac_thai": "nam, Nam, nói khẽ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai ngừng quấn dây. Anh nhìn lên nhà.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 421
+    },
+    {
+      "id": 25,
+      "p": 2,
+      "t": 421,
+      "hinh": "Hạnh mang nước xuống bến cho chồng. Anh giữ ca nước nhưng không uống.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DUOC",
+          "chu": "Em cất tiền tía ở đâu?",
+          "sac_thai": "nam, Nam, cộc"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Em nhớ để dưới một cái hộp. Lát em vô kiếm. Tía dặn em giữ để má xài.",
+          "sac_thai": "nữ, Nam, ngập ngừng"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Vậy có lấy ra đồng nào hông?",
+          "sac_thai": "nam, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Câu hỏi làm chị khựng lại.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 435
+    },
+    {
+      "id": 26,
+      "p": 2,
+      "t": 435,
+      "hinh": "Hạnh nhìn anh, đôi mắt đỏ, bàn tay giữ quai ca nước.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Anh nghĩ em lấy tiền của tía thiệt sao?",
+          "sac_thai": "nữ, Nam, buồn"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Anh hỏi vậy thôi.",
+          "sac_thai": "nam, Nam, tránh mắt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh đặt ca nước xuống mép ván. Chị quay đi. Nước trong ca còn đầy.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đứng ở đầu bếp, nghe hết. Tôi ước lúc đó mình đã bước ra.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn bàn tay anh Hai. Hồi trước mỗi lần chị bưng nước xuống, anh thường đỡ ngay. Bữa đó anh để chị đứng chờ.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 457
+    },
+    {
+      "id": 27,
+      "p": 2,
+      "t": 457,
+      "hinh": "Cận khăn Hạnh, một dấu tay đen có ba ngón đè lên miếng vải phía sau.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng vải sột soạt, rất gần"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Khi chị lên tới bậc cửa, tôi nhìn ngay cái khăn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ba ngón. Rõ ràng là ba ngón.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một ngón dài, hai ngón nhỏ hơn. Chúng vắt qua sợi chỉ vá như bàn tay đang nắm đầu chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Lần này tôi không còn dám đụng vào.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 474
+    },
+    {
+      "id": 28,
+      "p": 2,
+      "t": 474,
+      "hinh": "Đêm, bàn thờ và đèn dầu sáng; Hạnh ngồi xếp áo của tía.",
+      "nhac": "trầm",
+      "sfx": [
+        "dế và nước rỉ dưới mái"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tối ấy, khách thưa dần. Mưa đã nhẹ hột.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai lấy mấy cái áo cũ của tía, xếp từng cái một. Tôi ngồi xếp chung.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Cái áo này tía thích. Bữa đi trạm xá, tía còn hỏi chị có đem theo hông.",
+          "sac_thai": "nữ, Nam, buồn"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Dạ.",
+          "sac_thai": "nữ, Nam, nhỏ"
+        }
+      ],
+      "kt_du_kien": 490
+    },
+    {
+      "id": 29,
+      "p": 2,
+      "t": 490,
+      "hinh": "Hạnh mở chiếc hộp kim, lấy chỉ may lại lai áo rách, đặt hộp trên tủ.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Chị nhìn một chỗ sờn nơi cổ áo. Rồi chị lấy hộp kim chỉ, sửa lại cái lai.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Hồi sống tía cứ đòi chị để đó, đừng mất công.",
+          "sac_thai": "nữ, Nam, chậm"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn cái hộp, nhìn tay chị. Chị gấp áo xong, đặt hộp trở lại tủ. Không nhìn dưới hộp.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 507
+    },
+    {
+      "id": 30,
+      "p": 2,
+      "t": 507,
+      "hinh": "Má vào phòng, cầm chiếc áo tía; Hạnh chìa hộp kim.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "MA",
+          "chu": "Để đó. Má tự làm.",
+          "sac_thai": "nữ, già, Nam, lạnh"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Má mệt rồi, để con.",
+          "sac_thai": "nữ, Nam, hụt hẫng"
+        },
+        {
+          "vai": "MA",
+          "chu": "Má nói để đó.",
+          "sac_thai": "nữ, già, Nam, dằn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị rụt bàn tay về. Má ôm áo đi ra. Chị ngồi một mình, nhìn xuống hai đầu gối.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nghe chị hít một hơi thật sâu. Chị không khóc trước mặt má. Chị chỉ gập từng mép áo cho ngay ngắn, dù áo đã xếp xong.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 527
+    },
+    {
+      "id": 31,
+      "p": 2,
+      "t": 527,
+      "hinh": "Đèn dầu đặt trên ván, Lành kéo đèn sát Hạnh.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi kiếm chuyện nói cho chị vui. Tôi nhắc bữa hai chị em làm cháy nồi cơm.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị mỉm cười mà mắt ươn ướt.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Má buồn nên vậy thôi chị. Đừng để bụng.",
+          "sac_thai": "nữ, Nam, an ủi"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Ừ. Chị biết mà.",
+          "sac_thai": "nữ, Nam, nhẹ"
+        }
+      ],
+      "kt_du_kien": 541
+    },
+    {
+      "id": 32,
+      "p": 2,
+      "t": 541,
+      "hinh": "Lành nâng đèn; hai bóng người chạy sang phải, riêng vệt đen kéo sang trái.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi nhấc đèn lên, tính đi lấy nước. Bóng tôi trên vách trượt theo ánh sáng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bóng chị cũng trượt.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng ở ngay chân tóc chị, một dải đen kéo ngược về phía đèn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đưa đèn qua phải. Dải đen lại kéo qua trái.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 557
+    },
+    {
+      "id": 33,
+      "p": 2,
+      "t": 557,
+      "hinh": "Góc nhìn chính diện vách, dải đen dài dần, lộ khớp cổ tay.",
+      "nhac": "im lặng",
+      "sfx": [
+        "một tiếng gỗ nứt khô"
+      ],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai, chị qua bên em ngồi đi.",
+          "sac_thai": "nữ, Nam, hoảng"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nhích qua. Tôi giơ đèn lên cao.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Dải đen cuộn lại. Trong một nhịp thở, nó biến thành một cái cổ tay, quặp chặt lấy bóng đầu chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi buông tiếng kêu. Dầu suýt đổ khỏi đèn.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 574
+    },
+    {
+      "id": 34,
+      "p": 2,
+      "t": 574,
+      "hinh": "Hạnh kéo tay Lành lại; vách trở về bình thường.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Lành, em bị sao vậy? Đưa đèn chị cầm.",
+          "sac_thai": "nữ, Nam, lo"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đưa đèn cho chị. Trên vách không còn gì lạ.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nhìn tôi, rồi cúi xuống chiếc khăn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Dấu tay vẫn nằm ở đó.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Chị tháo khăn ra đi. Em xin chị đó.",
+          "sac_thai": "nữ, Nam, run"
+        }
+      ],
+      "kt_du_kien": 590
+    },
+    {
+      "id": 35,
+      "p": 2,
+      "t": 590,
+      "hinh": "Hạnh từ tốn tháo khăn; màn tối khi vải rời đầu.",
+      "nhac": "im lặng",
+      "sfx": [
+        "vải bung khỏi nút"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Chị tháo khăn. Và trong một thoáng, tôi thấy cái dấu tay ấy siết lại.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Không phải trên khăn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mà ngay trên bóng cổ chị.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 600
+    },
+    {
+      "id": 36,
+      "p": 3,
+      "t": 600,
+      "hinh": "Hai chị em trước vách, đèn dầu chao; Hạnh đang cầm khăn tang.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Em thấy cái gì, nói thiệt chị nghe.",
+          "sac_thai": "nữ, Nam, lo"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi há miệng mà không nói được. Tôi chỉ tay lên vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nhìn theo. Cái bóng đã thu lại, chỉ còn một hình người bình thường.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Có cái tay. Nó nắm cổ chị.",
+          "sac_thai": "nữ, Nam, hổn hển"
+        }
+      ],
+      "kt_du_kien": 615
+    },
+    {
+      "id": 37,
+      "p": 3,
+      "t": 615,
+      "hinh": "Hạnh nhìn tấm khăn, vuốt góc vá; Lành kéo cửa để không ai thấy.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Đưa chị coi. Hay tại cái chụp đèn nứt?",
+          "sac_thai": "nữ, Nam, bình tĩnh"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị tháo chụp kính, để ngọn lửa sáng rõ. Tôi đứng cạnh chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hai cái bóng lại hiện trên vách, y như ngày tía còn ngồi cửa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Riêng một ngón tay đen vẫn bám trên khăn.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 631
+    },
+    {
+      "id": 38,
+      "p": 3,
+      "t": 631,
+      "hinh": "Sớm hôm sau, bà con đi đưa tang qua lối vườn, mưa bụi; hàng dừa và mộ mới ở xa.",
+      "nhac": "ấm buồn",
+      "sfx": [
+        "bước chân trên đất ướt, mưa xa"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Hôm đưa tía đi, nước vừa rút khỏi lối vườn. Bà con đi sau, áo trắng loang bùn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má đi không nổi, anh Hai dìu má về trước.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hạnh đứng lâu bên mộ. Chị cúi xuống nhặt một nhánh cây nằm chắn lối. Rồi chị khóc.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 648
+    },
+    {
+      "id": 39,
+      "p": 3,
+      "t": 648,
+      "hinh": "Hạnh trở về từ vườn, Dì Năm nhìn chị từ hiên; hai người hàng xóm ngừng nói.",
+      "nhac": "ấm buồn",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DI",
+          "chu": "Coi bộ nó còn tiếc cái gì.",
+          "sac_thai": "nữ, Nam, nhỏ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nghe rõ từng tiếng. Chị Hai cũng nghe.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị không quay lại. Chị bước vào bếp, cởi cái áo ướt ra.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn cái khăn. Dấu tay ấy đã đủ năm ngón.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 663
+    },
+    {
+      "id": 40,
+      "p": 3,
+      "t": 663,
+      "hinh": "Bến rửa sau nhà, chậu nước và khăn trắng. Hạnh quỳ vắt vải, Lành phụ.",
+      "nhac": "ấm buồn",
+      "sfx": [
+        "nước đổ, tiếng cá quẫy"
+      ],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị đưa đây em giặt cho. Đừng có mang lại cái này nữa.",
+          "sac_thai": "nữ, Nam, cố bình tĩnh"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi xả nước qua khăn. Chị xoa một chút xà bông lên góc đen.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Vải nổi bọt trắng. Nước chảy xuống chậu trong veo.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng bàn tay đen vẫn ở nguyên đó.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 680
+    },
+    {
+      "id": 41,
+      "p": 3,
+      "t": 680,
+      "hinh": "Khăn trải trên dây phơi, nắng nhạt sau mây. Dấu tay lặng im.",
+      "nhac": "ấm buồn",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Hay cái khăn bị dính thứ gì lạ hả em?",
+          "sac_thai": "nữ, Nam, lo"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi không biết trả lời sao. Tôi tìm một mảnh vải trắng khác cho chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi cứ nghĩ vải mới sẽ giúp chị yên tâm. Chị nhận lấy, còn dặn đừng nói với má, sợ má đang buồn lại thêm lo.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Đổi khăn đi. Để cái này ngoài đây. Tối em coi lại.",
+          "sac_thai": "nữ, Nam, thuyết phục"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị gật đầu, trở vô nhà.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 703
+    },
+    {
+      "id": 42,
+      "p": 3,
+      "t": 703,
+      "hinh": "Lành đi theo, quay nhìn dây phơi. Khăn cũ trắng dần, khăn mới sau tóc Hạnh xuất hiện ngón tay.",
+      "nhac": "căng nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi vừa bước tới cửa thì nghe tiếng dây phơi bật một cái.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ngoái lại, tôi thấy chiếc khăn cũ trắng tinh. Tôi tưởng hết rồi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cho tới khi chị Hai cúi xuống lấy chén.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Trên chiếc khăn mới, một bàn tay đen đang hiện ra từng ngón một.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 720
+    },
+    {
+      "id": 43,
+      "p": 3,
+      "t": 720,
+      "hinh": "Hạnh và Lành ghé sát nhau trong buồng, ánh sáng lọt qua khe ván.",
+      "nhac": "căng nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị coi đi. Nó theo chị qua đây rồi nè.",
+          "sac_thai": "nữ, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị soi khăn trong miếng gương nhỏ. Lần này chị nhìn thấy.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Môi chị tái đi. Chị đặt khăn xuống, lùi về phía tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Chị có làm gì đâu, Lành.",
+          "sac_thai": "nữ, Nam, run"
+        }
+      ],
+      "kt_du_kien": 735
+    },
+    {
+      "id": 44,
+      "p": 3,
+      "t": 735,
+      "hinh": "Cận mặt Lành, phản chiếu trong gương là dấu tay trên bóng tóc Hạnh.",
+      "nhac": "căng nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Em biết. Chị ở sát em nghen.",
+          "sac_thai": "nữ, Nam, thì thầm"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nói vậy, nhưng lòng tôi đã bắt đầu sợ chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi sợ cái tay kia. Tôi sợ nó bò sang vách, bò qua tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Còn có một điều tôi sợ hơn hết. Là nếu chị kể chuyện bữa đó trước mặt mọi người.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 753
+    },
+    {
+      "id": 45,
+      "p": 3,
+      "t": 753,
+      "hinh": "Chiều, Hạnh ngủ gục trên bộ ván, khăn mới đặt cạnh tay. Lành ngồi canh.",
+      "nhac": "căng nhẹ",
+      "sfx": [
+        "gió luồn qua khe vách"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Chị thức mấy đêm rồi. Tôi bảo chị chợp mắt một chút.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị lại lấy khăn cũ, nói cái mới cứng làm chị nhức đầu. Chị đặt khăn vá cạnh gối, rồi quay mặt vô vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Khi chị ngủ, tôi cầm chiếc khăn lên. Tôi chỉ định thử xem dấu đen có dính sang tay mình không.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cái khăn nhẹ tênh. Vậy mà lúc tôi kéo nó ra, chị bỗng rùng mình.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 777
+    },
+    {
+      "id": 46,
+      "p": 3,
+      "t": 777,
+      "hinh": "Lành đem khăn ra chỗ bếp đất đã tắt, đặt lên miếng gạch cũ.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi nghĩ bụng, thứ gì bám vào vải thì bỏ cái vải đi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bếp còn chút than đỏ. Tôi lấy kẹp, đưa một góc khăn lại gần.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi không muốn chị biết mình làm vậy. Tôi chỉ muốn mọi chuyện hết đi cho rồi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Giờ nghĩ lại, tôi đã lầm.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 794
+    },
+    {
+      "id": 47,
+      "p": 3,
+      "t": 794,
+      "hinh": "Cận góc khăn quăn lại; hạt tro rơi xuống. Vệt đen không cháy.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "vải bén lửa rất nhẹ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Một sợi chỉ cong lên. Mùi vải khét len vào mũi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bàn tay đen chợt dãn ra như nước đổ trên mặt bàn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nó trườn khỏi mép khăn. Bò qua miếng gạch. Rồi chui thẳng xuống dưới bóng cái bếp.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Trời đất!",
+          "sac_thai": "nữ, Nam, thất thanh"
+        }
+      ],
+      "kt_du_kien": 810
+    },
+    {
+      "id": 48,
+      "p": 3,
+      "t": 810,
+      "hinh": "Bếp đất, bóng đen bò ngược lên vách, dài gấp đôi thân người.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng cào nhẹ từ bên trong vách"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi dập góc vải vừa bén. Cái khăn rơi xuống đất.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Trên vách, một cái đầu đen nhú lên khỏi bóng bếp. Nó nghiêng qua một bên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mỗi ngón tay dài bằng một cánh tay người. Chúng mò từng tấm ván như tìm đường.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi lùi tới đâu, bàn tay đen bò tới đó. Không có mắt mà nó vẫn biết đường tránh ánh lửa. Tôi lạnh cả người.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 834
+    },
+    {
+      "id": 49,
+      "p": 3,
+      "t": 834,
+      "hinh": "Lành lùi lại; bóng vươn qua cửa bếp hướng về buồng Hạnh.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi chạy lên nhà gọi chị. Mới tới nửa đường, chị đã bật dậy.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Em làm gì cái khăn của chị?",
+          "sac_thai": "nữ, Nam, hoảng"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị ôm cổ, thở dốc. Tôi chạy tới bên giường.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ngay trên tấm vách phía sau chị, bóng đen ấy đã đuổi kịp tôi.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 850
+    },
+    {
+      "id": 50,
+      "p": 3,
+      "t": 850,
+      "hinh": "Hạnh dựa tường, bóng đen chụp vào bóng thật; Lành cầm đèn áp vào vách.",
+      "nhac": "căng",
+      "sfx": [
+        "ba tiếng cào chậm"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Nó không chạm vào da chị. Nó chụp lấy bóng chị trên vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị quỵ xuống. Tôi chộp lấy cái đèn dầu cạnh giường, đưa sát tấm ván.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bóng chị tan theo ánh sáng. Bóng đen không tan. Nó rút bàn tay về, chui qua khe vách.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 867
+    },
+    {
+      "id": 51,
+      "p": 3,
+      "t": 867,
+      "hinh": "Má Bảy, Được, Thành chạy vào; Hạnh ngồi thở, Lành giữ đèn.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DUOC",
+          "chu": "Gì mà la dữ vậy?",
+          "sac_thai": "nam, Nam, hốt hoảng"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Có cái bóng. Em thấy nó kéo chị.",
+          "sac_thai": "nữ, Nam, lắp bắp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mấy người nhìn vách. Chỉ còn một vết muội cũ.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai đỡ chị dậy. Má đứng im, nhìn vệt đen trên chiếc khăn cháy xém.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 881
+    },
+    {
+      "id": 52,
+      "p": 3,
+      "t": 881,
+      "hinh": "Dì Năm ở cửa, quấn khăn trên vai, mặt trắng bệch.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DI",
+          "chu": "Nhà vừa có tang mà xảy ra chuyện vầy. Hay là trùng rồi?",
+          "sac_thai": "nữ, Nam, thấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má nghe chữ đó, ngồi bệt xuống ghế.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi chưa kịp hỏi dì nói gì, trên tấm vách đã mọc thêm một bàn tay.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 895
+    },
+    {
+      "id": 53,
+      "p": 3,
+      "t": 895,
+      "hinh": "Cận vách; nhiều đầu ngón đen dần vươn từ khe gỗ. Cắt đen.",
+      "nhac": "căng",
+      "sfx": [
+        "tiếng cào dừng đột ngột"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Lần này, không chỉ có mình tôi nhìn thấy.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 900
+    },
+    {
+      "id": 54,
+      "p": 4,
+      "t": 900,
+      "hinh": "Trong buồng, mọi người nhìn vách, bóng tay vụt tắt. Dì Năm kéo Má Bảy ra.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "MA",
+          "chu": "Cái gì vừa chạy trên vách vậy, Năm?",
+          "sac_thai": "nữ, già, Nam, sợ"
+        },
+        {
+          "vai": "DI",
+          "chu": "Em hổng biết. Hồi nhỏ em nghe người ta kể chuyện nhà có người chết rồi còn người khác mất theo. Họ gọi là trùng tang.",
+          "sac_thai": "nữ, Nam, hoang mang"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má nghe vậy, hai bàn tay nắm vào nhau.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 916
+    },
+    {
+      "id": 55,
+      "p": 4,
+      "t": 916,
+      "hinh": "Hạnh đứng một mình cạnh giường, kéo áo kín cổ.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Tía thương tụi con lắm. Tía đâu có làm gì tụi con.",
+          "sac_thai": "nữ, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chẳng ai đáp lời chị. Anh Hai đứng gần đó, nhưng cũng chẳng nắm tay chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi thấy mặt chị lúc ấy. Vừa sợ, vừa như bị ai giật mất chỗ dựa.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 932
+    },
+    {
+      "id": 56,
+      "p": 4,
+      "t": 932,
+      "hinh": "Sáng sớm, Má xuống bến, chân trượt trên bậc gỗ ướt; Lành và Thành đỡ.",
+      "nhac": "căng",
+      "sfx": [
+        "dép trượt, tiếng gọi giật mình"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Sáng hôm sau, má xuống bến rửa mặt. Bậc gỗ ẩm trơn, má trượt chân.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Thành chạy tới đỡ. Má đau quá, không đứng lên được.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "THANH",
+          "chu": "Em lấy áo cho má. Anh đi kêu xuồng, đưa má ra trạm xá.",
+          "sac_thai": "nam, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh không chờ ai nói thêm.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 949
+    },
+    {
+      "id": 57,
+      "p": 4,
+      "t": 949,
+      "hinh": "Xuồng tại bến, Hạnh giữ túi đồ, dì Năm cản chị lại.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Để con đi theo chăm má.",
+          "sac_thai": "nữ, Nam, lo"
+        },
+        {
+          "vai": "DI",
+          "chu": "Con ở nhà đi. Cho má yên bụng chút.",
+          "sac_thai": "nữ, Nam, sợ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai đứng lại. Tay còn chìa ra, cầm cái túi áo.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Trong túi là cái áo sạch chị chuẩn bị cho má. Chị quay vô lấy thêm chai nước, nhưng dì Năm đã mở dây xuồng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi lấy túi từ tay chị, bước lên xuồng với Thành.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 972
+    },
+    {
+      "id": 58,
+      "p": 4,
+      "t": 972,
+      "hinh": "Đường rạch ban ngày, nước đục, xuồng lướt nhanh qua bụi dừa.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Má quay mặt vào lòng tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Con Lành, tía bây mới đi mà má cũng té. Rồi tới ai nữa hả con?",
+          "sac_thai": "nữ, già, Nam, đau"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Bậc gỗ trơn, má. Mình để người ta coi chân má trước đã.",
+          "sac_thai": "nữ, Nam, trấn an"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má gật, nhưng đôi tay vẫn run.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 988
+    },
+    {
+      "id": 59,
+      "p": 4,
+      "t": 988,
+      "hinh": "Chiều, má đã được khám, ngồi trên ván với chân băng nhẹ, dì Năm quạt.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "May má không bị thương nặng. Mọi người đưa má về nghỉ.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Đám người ghé hỏi thăm nghe hết chuyện. Đến tối, từ chuyện má té, họ kể thành chuyện nhà tôi bị trùng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một người nói chị Hai giữ tiền. Người khác nói chị bỏ mặc tía lúc bệnh.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1006
+    },
+    {
+      "id": 60,
+      "p": 4,
+      "t": 1006,
+      "hinh": "Hiên nhà chật người; mỗi lời thì thầm, mép bóng tối trên vách dày hơn.",
+      "nhac": "căng",
+      "sfx": [
+        "nhiều tiếng thì thầm đan nhau, không rõ chữ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Người nói câu trước, người thêm câu sau. Qua miệng vài người, chuyện đã thành chuyện khác hẳn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đứng đó, biết phần họ nói về chị không đầy đủ. Tôi chỉ cần nói thêm vài câu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng Thành đứng bên cạnh tôi. Tôi cúi xuống.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1023
+    },
+    {
+      "id": 61,
+      "p": 4,
+      "t": 1023,
+      "hinh": "Hạnh bưng chén nước tới cho má; má đẩy nhẹ bát ra.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "MA",
+          "chu": "Để con Lành làm, con.",
+          "sac_thai": "nữ, già, Nam, dè chừng"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai đặt chén xuống. Chị vẫn hỏi má có đau hơn không.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má không nhìn chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi thấy một nhúm tóc chị rơi xuống trán. Chị đưa tay sửa, ngón tay lạnh đến tím tái.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1038
+    },
+    {
+      "id": 62,
+      "p": 4,
+      "t": 1038,
+      "hinh": "Được và Thành bàn với nhau cạnh cửa chái sau.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "THANH",
+          "chu": "Hay để chị Hai nghỉ bên chái một đêm. Má đỡ sợ rồi tính.",
+          "sac_thai": "nam, Nam, mệt"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Em à, chị em trong nhà, làm vậy coi sao được.",
+          "sac_thai": "nam, Nam, ngần ngại"
+        },
+        {
+          "vai": "DI",
+          "chu": "Một đêm thôi mà. Bộ để má bây sợ hoài?",
+          "sac_thai": "nữ, Nam, gắt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai không cãi nữa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn qua phía chị. Chị đứng sau tấm màn, nghe rõ hết. Chị rút cái áo đang phơi xuống, gấp lại rất chậm.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1061
+    },
+    {
+      "id": 63,
+      "p": 4,
+      "t": 1061,
+      "hinh": "Hạnh gói đồ vào khăn rằn, mang ra chái; Lành bưng đèn đi theo.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Chị ở đây cũng được. Em vô với má đi.",
+          "sac_thai": "nữ, Nam, buồn nhẹ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chái nằm sát bếp, chỉ có cái chõng tre. Gió tạt qua mấy khe vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đặt đèn xuống.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Em ngồi lại với chị.",
+          "sac_thai": "nữ, Nam, áy náy"
+        }
+      ],
+      "kt_du_kien": 1075
+    },
+    {
+      "id": 64,
+      "p": 4,
+      "t": 1075,
+      "hinh": "Được đứng cửa chái, đặt cái mền xuống rồi lùi.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DUOC",
+          "chu": "Em chịu khó đêm nay. Mai anh tính.",
+          "sac_thai": "nam, Nam, tránh né"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Anh cũng sợ em hả anh?",
+          "sac_thai": "nữ, Nam, nhỏ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Được nhìn xuống sàn. Anh kéo mùng lên, buộc một góc.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Anh sợ má lo thêm.",
+          "sac_thai": "nam, Nam, lí nhí"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị không hỏi nữa.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1089
+    },
+    {
+      "id": 65,
+      "p": 4,
+      "t": 1089,
+      "hinh": "Lành quay lại nhà trên, bắt gặp ông Sáu Chèo ở bến, áo ướt.",
+      "nhac": "căng",
+      "sfx": [
+        "mái chèo gác lên bờ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Đúng lúc ấy, ông Sáu chèo xuồng ghé. Ông sống bên kia rạch, thường đưa người qua trạm xá.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ông nghe chuyện, liền hỏi tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "SAU",
+          "chu": "Ai nói con Hạnh bỏ tía mày? Bữa đó tao đi chung mà.",
+          "sac_thai": "nam, già, Nam, nghiêm"
+        }
+      ],
+      "kt_du_kien": 1104
+    },
+    {
+      "id": 66,
+      "p": 4,
+      "t": 1104,
+      "hinh": "Cận Lành ngó về phía nhà, ông Sáu ngồi ở bến.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Dạ, người ta đồn chị... có lấy tiền của tía.",
+          "sac_thai": "nữ, Nam, lo"
+        },
+        {
+          "vai": "SAU",
+          "chu": "Tiền trong nhà mày sao tao biết. Nhưng chuyến đó, nó trả tiền xuồng bằng tiền nó. Nó đi lo chạy chữa cho ổng. Tao thấy tận mắt.",
+          "sac_thai": "nam, già, Nam, dứt khoát"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nghe mà không dám nhìn ông.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1120
+    },
+    {
+      "id": 67,
+      "p": 4,
+      "t": 1120,
+      "hinh": "Ông Sáu đứng lên, nhìn nhà qua mưa, đưa túi áo ra khỏi vũng nước.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "SAU",
+          "chu": "Nhà mới có người mất, đừng vì đau bụng mà làm đau người khác. Chuyện gì chưa rõ, hỏi cho rõ.",
+          "sac_thai": "nam, già, Nam, trầm"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ông nói tối mai sẽ qua, nếu nhà muốn nghe rõ chuyện chuyến xuồng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ông chống chèo đi. Tôi nhìn theo mãi.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1136
+    },
+    {
+      "id": 68,
+      "p": 4,
+      "t": 1136,
+      "hinh": "Chái tối, Hạnh ngồi trên chõng, Lành bước vào cầm đèn.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi trở lại chái. Chị Hai đang ngồi ôm gối.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Đèn tôi vừa đưa qua cửa, bóng cái chõng hiện lên. Bóng tôi kéo dài xuống sàn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đưa đèn cao hơn, rọi vào người chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ghế, chõng và cái mùng đều có bóng. Riêng chỗ chị ngồi thì không.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1154
+    },
+    {
+      "id": 69,
+      "p": 4,
+      "t": 1154,
+      "hinh": "Cận nền sáng phía sau Hạnh; một bàn tay đen trườn ra từ vách như định ôm bóng người.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai, qua đây. Qua bên em.",
+          "sac_thai": "nữ, Nam, run"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị bước xuống chõng. Khi chị đứng sát tôi, một chút bóng mờ hiện dưới chân chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi dịch ra một bước. Nó lại tắt.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi không dám dịch ra lần nữa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi kéo cái đèn lại gần hai đứa. Ánh sáng rõ hơn, mà bóng chị không khá hơn chút nào. Chỉ khi tôi chạm vào vai chị, nó mới đậm lên.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1179
+    },
+    {
+      "id": 70,
+      "p": 4,
+      "t": 1179,
+      "hinh": "Hai người nắm tay nhau, bóng đen ở giữa vách cuộn lại.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Em hổng sợ chị sao?",
+          "sac_thai": "nữ, Nam, rưng rưng"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Sợ. Mà chị đâu có làm gì em.",
+          "sac_thai": "nữ, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bàn tay chị siết bàn tay tôi. Vết đen trên vách rút lại một khúc.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi bắt đầu hiểu: nó không sợ đèn. Nó sợ chị còn có người đứng cạnh.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1195
+    },
+    {
+      "id": 71,
+      "p": 4,
+      "t": 1195,
+      "hinh": "Cận ngón tay đen vẫn gập xuống gần hai bóng người.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Nhưng chỉ một mình tôi thì không đủ.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1200
+    },
+    {
+      "id": 72,
+      "p": 5,
+      "t": 1200,
+      "hinh": "Đêm sát sáng, chái bếp, Lành trải chiếu sát chõng Hạnh. Hai bóng mờ chồng lên nhau.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Đêm đó tôi không ngủ. Chị Hai nằm trên chõng, tôi nằm dưới chiếu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hễ chị trở mình, cái vách lại phát ra tiếng sột soạt. Tôi nhích tới, nắm lấy tay chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Lành à. Nếu mai chị về bên ngoại ít bữa, em có buồn hông?",
+          "sac_thai": "nữ, Nam, khàn"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Chị đừng đi đâu hết.",
+          "sac_thai": "nữ, Nam, vội"
+        }
+      ],
+      "kt_du_kien": 1217
+    },
+    {
+      "id": 73,
+      "p": 5,
+      "t": 1217,
+      "hinh": "Cận Hạnh nhắm mắt, nước mắt thấm gối. Lành ngồi bật dậy.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Chị ở đây từng đó năm. Chị chưa từng coi cái nhà này là nhà người khác. Bây giờ tự nhiên nghe tiếng dép của mình ngoài hiên cũng sợ người ta khó chịu.",
+          "sac_thai": "nữ, Nam, đau"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi kéo mền lên cho chị. Tôi muốn nói xin lỗi, nhưng rồi lại nuốt xuống.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi sợ mất những thứ chị đang mất.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi sợ má nhìn mình như nhìn chị. Sợ chồng hỏi sao tôi không biết lo cho tía. Càng sợ, tôi càng để chị chịu phần nặng hơn.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1244
+    },
+    {
+      "id": 74,
+      "p": 5,
+      "t": 1244,
+      "hinh": "Trời hửng sáng, Thành vào chái, xách giỏ thức ăn; Hạnh đã thiếp đi.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "gió nhẹ, chim gọi xa"
+      ],
+      "loi": [
+        {
+          "vai": "THANH",
+          "chu": "Em vô nhà ăn chút đi. Anh ngồi đây coi chị cho.",
+          "sac_thai": "nam, Nam, thấp"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Anh đừng có bỏ chị một mình nghen.",
+          "sac_thai": "nữ, Nam, nghiêm"
+        },
+        {
+          "vai": "KE",
+          "chu": "Thành thấy tôi nói lạ, nhưng cũng gật. Tôi đợi anh kéo ghế sát chõng, mới rời khỏi chái.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1258
+    },
+    {
+      "id": 75,
+      "p": 5,
+      "t": 1258,
+      "hinh": "Nhà trên sáng lạnh. Tủ gỗ, hộp đựng tiền, hộp kim chỉ.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Vô nhà, tôi không ăn. Tôi nhớ lời chị tối trước: tía dặn chị để tiền dưới một cái hộp.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn quanh tủ. Chén, chai dầu, mấy cuộn chỉ. Có cái hộp kim bằng thiếc đã tróc màu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cái hộp ấy nhẹ lắm, sao dưới đáy có một miếng gỗ kê dày?",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1275
+    },
+    {
+      "id": 76,
+      "p": 5,
+      "t": 1275,
+      "hinh": "Lành nhấc hộp và miếng gỗ kê. Phong bì màu vàng ố lộ ra phía dưới.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "giấy sột soạt"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi nhấc cái hộp. Nhấc luôn miếng gỗ kê.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Dưới miếng gỗ, một phong bì gấp mép nằm im. Bìa giấy ghi bằng nét chữ xiêu vẹo của tía.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tiền để má xài. Tôi đọc đi đọc lại mấy chữ đó.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mối dán cũ vẫn nguyên. Không có dấu bị mở.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi cầm phong bì mà hai tay lạnh ngắt. Thứ này nằm trong nhà suốt mấy ngày. Mọi người cứ hỏi nhau, trách nhau, nhưng chẳng chịu tìm cho kỹ.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1301
+    },
+    {
+      "id": 77,
+      "p": 5,
+      "t": 1301,
+      "hinh": "Má Bảy ngồi cạnh cửa sổ, Lành đưa phong bì; má cầm kính xem chữ.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Má, tiền nè. Chị Hai cất dưới hộp kim đúng như tía dặn.",
+          "sac_thai": "nữ, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má nhìn dòng chữ. Khóe mắt má đỏ lên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Chữ ổng. Ổng hay viết cái chữ m như vầy.",
+          "sac_thai": "nữ, già, Nam, sững sờ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má mở phong bì trước mặt tôi.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1315
+    },
+    {
+      "id": 78,
+      "p": 5,
+      "t": 1315,
+      "hinh": "Cận phong bì mở, tiền gấp và mảnh giấy ghi số tiền; má đếm, nước mắt rơi.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tờ tiền cuối nằm sát đáy. Số tiền đúng với dòng tía ghi bên trong.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Còn đủ. Tía bây để dành mua thuốc cho má.",
+          "sac_thai": "nữ, già, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má ngồi nhìn cái phong bì. Rồi má hỏi tôi một câu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Sao hồi đó bây không nói cho má hay?",
+          "sac_thai": "nữ, già, Nam, thấp"
+        }
+      ],
+      "kt_du_kien": 1331
+    },
+    {
+      "id": 79,
+      "p": 5,
+      "t": 1331,
+      "hinh": "Lành nhìn xuống chìa khóa đồng móp treo cạnh cửa.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn cái chìa khóa. Tôi nghe cổ họng mình nghẹn lại.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi có thể nói chỉ là dì Năm hiểu lầm. Có thể nói chị Hai không biết mình cất tiền đâu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng một điều khác vẫn còn nguyên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Là chuyện cái chìa khóa đó.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1347
+    },
+    {
+      "id": 80,
+      "p": 5,
+      "t": 1347,
+      "hinh": "Hồi tưởng đêm mưa, Tía nằm trên ván, má ngồi cạnh; Hạnh hối hả chạy vào bếp.",
+      "nhac": "trầm",
+      "sfx": [
+        "mưa, tiếng mái lá đập"
+      ],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Lành, chìa khóa xuồng đâu? Chị nhờ ông Sáu chở tía đi trạm xá.",
+          "sac_thai": "nữ, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bữa đó Thành đi giăng lưới chưa về. Trước khi đi anh dặn tôi coi chừng xuồng. Nước lớn, sợ ai mượn làm hư.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chìa khóa nằm ngay trong túi áo tôi.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1363
+    },
+    {
+      "id": 81,
+      "p": 5,
+      "t": 1363,
+      "hinh": "Cận bàn tay Lành nắm chìa khóa trong túi, Hạnh đưa bàn tay ra chờ.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Hay chị đợi anh Tư về chút. Ảnh dặn em đừng đưa xuồng cho ai.",
+          "sac_thai": "nữ, Nam, ngập ngừng"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Tía mệt lắm rồi. Chị đi kêu ông Sáu, mình đâu tự chèo.",
+          "sac_thai": "nữ, Nam, sốt ruột"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nghe chị nói, vẫn không đưa. Tôi nghĩ chồng về sẽ biết tính sao.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nghĩ mình không có quyền tự quyết.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị còn chỉ ra ngoài bến, nói ông Sáu biết con nước. Tôi vẫn lắc đầu. Chị nhìn cái túi áo của tôi, hình như biết chìa khóa ở trong đó.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1389
+    },
+    {
+      "id": 82,
+      "p": 5,
+      "t": 1389,
+      "hinh": "Hạnh nhìn Lành rất lâu, rồi quay ra sân mưa, chạy về phía bến.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Thôi. Em ở với má. Chị đi kiếm xuồng khác.",
+          "sac_thai": "nữ, Nam, kiên quyết"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị chạy ra mưa. Tôi quay vào nhà, vẫn giữ chìa khóa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một lát sau, nghe tiếng chị gọi ở bến. Ông Sáu kiếm được xuồng. Hai người trở lên đón tía ra trạm xá.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1404
+    },
+    {
+      "id": 83,
+      "p": 5,
+      "t": 1404,
+      "hinh": "Xuồng khác cập bến, ông Sáu đỡ Tía, Hạnh cầm túi áo; Lành đứng cạnh má.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi không biết nếu mình đưa chìa ngay thì mọi việc sẽ khác đi hay không.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Không ai có thể biết chắc điều đó.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chỉ có một chuyện tôi biết rõ: chị đã cố tìm cách đưa tía đi, còn tôi thì giữ chìa lại.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Vậy mà khi dì hỏi, tôi chỉ kể chị bỏ ra bến.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1423
+    },
+    {
+      "id": 84,
+      "p": 5,
+      "t": 1423,
+      "hinh": "Trở lại hiện tại, Lành đứng trước Má Bảy, cúi đầu.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Má, bữa đó chị đi tìm xuồng cho tía. Chị có hỏi chìa. Con hổng đưa liền.",
+          "sac_thai": "nữ, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má không nói. Tôi nghe tiếng nước đập dưới bến.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Con sợ anh Thành la. Sau đó dì hỏi, con không kể hết. Con để dì hiểu lầm chị.",
+          "sac_thai": "nữ, Nam, run"
+        }
+      ],
+      "kt_du_kien": 1438
+    },
+    {
+      "id": 85,
+      "p": 5,
+      "t": 1438,
+      "hinh": "Má đặt phong bì xuống, nhìn Lành rồi nhìn cửa chái, mắt đỏ.",
+      "nhac": "trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "MA",
+          "chu": "Trời ơi, sao con để chị con chịu tiếng dữ vậy?",
+          "sac_thai": "nữ, già, Nam, thảng thốt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi quỳ xuống. Má nắm lấy tay tôi, kéo lên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Thôi đứng dậy. Đi kêu nó vô đây. Má phải nói với nó.",
+          "sac_thai": "nữ, già, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi chạy thẳng ra chái.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1452
+    },
+    {
+      "id": 86,
+      "p": 5,
+      "t": 1452,
+      "hinh": "Cửa chái mở, Thành kéo dây buộc mùng; chõng trống, chiếc khăn vá nằm trên gối.",
+      "nhac": "trầm",
+      "sfx": [
+        "màn tre đập vào vách"
+      ],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai đâu anh?",
+          "sac_thai": "nữ, Nam, hốt hoảng"
+        },
+        {
+          "vai": "THANH",
+          "chu": "Chị nói muốn rửa mặt. Anh đi lấy nước, mới quay vô hổng thấy chị nữa.",
+          "sac_thai": "nam, Nam, bối rối"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn cái khăn trên gối. Chiếc khăn cũ cháy xém mà chị đã nhặt lại từ bếp, còn hai đường chỉ vá.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1467
+    },
+    {
+      "id": 87,
+      "p": 5,
+      "t": 1467,
+      "hinh": "Lành cầm khăn, vải trắng, bóng vách chái sẫm; một vết đen hình người nằm sát sàn.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Cái khăn ấy trắng tinh. Không còn dấu ngón tay nào.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đưa đèn sát vách. Ở góc chái có một hình người lom khom, tóc búi thấp.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hình người ấy cố ngẩng đầu. Tôi nhận ra bóng của chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi gọi chị Hai. Không có tiếng trả lời.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1484
+    },
+    {
+      "id": 88,
+      "p": 5,
+      "t": 1484,
+      "hinh": "Cận bóng Hạnh trên vách, bàn tay đen từ phía trên chụp xuống. Lành chìa tay về phía vách.",
+      "nhac": "căng",
+      "sfx": [
+        "tiếng móng cà lên gỗ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Bỗng một bàn tay to hơn cả đầu chị vươn ra.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nó kéo cái bóng của chị tuột vào đường nứt giữa hai tấm ván.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai!",
+          "sac_thai": "nữ, Nam, hét"
+        }
+      ],
+      "kt_du_kien": 1495
+    },
+    {
+      "id": 89,
+      "p": 5,
+      "t": 1495,
+      "hinh": "Khung hình đen, tiếng sông gầm xa.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi chạy ra khỏi chái. Tôi biết mình phải làm gì rồi.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1500
+    },
+    {
+      "id": 90,
+      "p": 6,
+      "t": 1500,
+      "hinh": "Trời xế, mây đen. Lành băng qua bếp, gọi Thành, Được và Dì Năm.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Anh Hai, chị Hai mất rồi. Chị bị kẹt trong chái!",
+          "sac_thai": "nữ, Nam, gấp"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Mất là mất sao? Có ai thấy nó xuống bến hông?",
+          "sac_thai": "nam, Nam, hoảng"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh chạy vòng nhà, gọi chị. Thành chạy ra bến. Dì Năm soi từng gian buồng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Không đâu có chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai chạy lại với giọng khàn đặc. Anh hỏi tôi sao chị có thể biến mất trong cái chái nhỏ như vậy. Tôi chỉ biết kéo anh vô.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1524
+    },
+    {
+      "id": 91,
+      "p": 6,
+      "t": 1524,
+      "hinh": "Thành cúi tìm dưới mép bến, Được gọi sang nhà bên; Lành soi chái.",
+      "nhac": "căng",
+      "sfx": [
+        "gió, tiếng người gọi xa, nước vỗ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi biết nếu chị có thể tự đi, chị đã không để cái khăn chị quý trên chõng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi lấy đèn, đi trở vô chái. Hướng đèn qua trái, qua phải.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cái bóng nhỏ của chị hiện giữa tấm vách. Nó cuộn tròn, như người ngồi bó gối giữa hai bức tường.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1543
+    },
+    {
+      "id": 92,
+      "p": 6,
+      "t": 1543,
+      "hinh": "Được nhìn bóng trên vách, chụp tay vào vị trí không có người.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DUOC",
+          "chu": "Hạnh! Em đâu rồi?",
+          "sac_thai": "nam, Nam, sững sờ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh quờ tay vào ván. Ván cứng ngắc.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hình chị đưa một bàn tay ra. Bóng đen bên trên lập tức sà xuống.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi lập tức đứng áp vai vào chỗ bóng chị. Hình bàn tay nhỏ rõ dần dưới ánh đèn.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1559
+    },
+    {
+      "id": 93,
+      "p": 6,
+      "t": 1559,
+      "hinh": "Lành giữ bàn tay Hạnh thật vừa thò khỏi khe tối; Hạnh xuất hiện dần bên vách.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai. Có em đây. Chị nắm tay em nghen.",
+          "sac_thai": "nữ, Nam, cương quyết"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bàn tay chị lạnh buốt. Tôi kéo nhẹ, chị bước ra khỏi góc tối, lảo đảo tựa vào tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cứ như chị vừa bị nhốt ở nơi không có ánh sáng. Chị mở mắt, nhưng không nói được.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1576
+    },
+    {
+      "id": 94,
+      "p": 6,
+      "t": 1576,
+      "hinh": "Được đỡ Hạnh, Lành quấn chiếc khăn cũ lên vai chị. Vệt đen vẫn kéo qua mép vách.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Anh Hai mừng đến khóc. Tôi nói anh đứng sát chị, đừng rời ra.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Rồi phải làm sao nữa?",
+          "sac_thai": "nam, Nam, bối rối"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Đưa chị lên nhà. Đèn đâu, lấy theo hết.",
+          "sac_thai": "nữ, Nam, gấp"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhìn cái bóng đen trên vách. Nó tiếp tục kéo dài sau lưng chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mỗi khi anh Hai đi trước vài bước, chị lại khựng lại, như chân bị mắc dưới sàn. Tôi nhắc anh chậm thôi, mình đi cùng nhau.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1600
+    },
+    {
+      "id": 95,
+      "p": 6,
+      "t": 1600,
+      "hinh": "Nhà chính, Má Bảy ngồi cạnh tủ, Thành đem đèn và ghế. Dì chạy ra bến đi gọi ông Sáu.",
+      "nhac": "căng",
+      "sfx": [
+        "gỗ kêu cọt kẹt, mưa bắt đầu"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Chúng tôi đỡ chị ngồi xuống cạnh má. Má rờ trán chị, lấy áo khoác cho chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nhìn má, mắt lạc đi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Con ở đây. Má kiếm ra tiền rồi. Má biết rồi.",
+          "sac_thai": "nữ, già, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một ngón tay đen trên vách bỗng co lại.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1617
+    },
+    {
+      "id": 96,
+      "p": 6,
+      "t": 1617,
+      "hinh": "Lành nhìn thấy ngón tay đen co lại. Má nâng phong bì, đặt cạnh đèn nứt.",
+      "nhac": "căng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi sửng sốt. Tôi xin má nói lại lần nữa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Tiền tía bây còn nguyên. Con Hạnh hổng có lấy đồng nào hết.",
+          "sac_thai": "nữ, già, Nam, rõ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Ngón tay ấy rụt thêm một đoạn. Tôi nhìn quanh nhà.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Phải rồi. Nó lớn lên không phải mỗi khi có mưa, hay có đám tang.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1634
+    },
+    {
+      "id": 97,
+      "p": 6,
+      "t": 1634,
+      "hinh": "Lành hồi tưởng dì Năm nói, anh Hai nghi, má gạt chén nước, bóng mọc thêm tay.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Hễ ai nói một lời oan cho chị, nó lại có thêm một ngón.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi chợt nhớ tới hôm mình đứng trong bếp, thấy cái vệt đen đầu tiên.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nếu lời nói làm nó lớn lên, vậy có lẽ chỉ những người nói ra mới làm nó nhỏ lại được.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1652
+    },
+    {
+      "id": 98,
+      "p": 6,
+      "t": 1652,
+      "hinh": "Được đứng, Lành giữ đèn; Thành bên cửa, Má và Hạnh sau lưng. Năm bóng người trên vách.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi kêu cả nhà đứng gần chị, nhìn thẳng vào vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Trong nhà lúc đó có năm người: má, anh Hai, chị Hai, Thành và tôi. Dì Năm đã xuống bến kêu ông Sáu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cái đèn cũ của tía đặt giữa chúng tôi. Trên vách hiện lên năm bóng người.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1669
+    },
+    {
+      "id": 99,
+      "p": 6,
+      "t": 1669,
+      "hinh": "Bóng thứ sáu nhô lên đột ngột, đầu nghiêng, bàn tay dài quắp vào khăn Hạnh.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng vải kéo sột soạt"
+      ],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Chị Hai. Đừng nhúc nhích.",
+          "sac_thai": "nữ, Nam, thì thào"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị đứng yên. Bóng thứ sáu vẫn cúi xuống.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nó đưa tay, chụp lấy chiếc khăn đang buộc lại trên đầu chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hai đường chỉ trắng trên khăn căng ra. Tôi thấy rõ chỗ chị đã ngồi vá nó.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1686
+    },
+    {
+      "id": 100,
+      "p": 6,
+      "t": 1686,
+      "hinh": "Cận khăn vá trong tay Hạnh; hình khăn giả đen hiện trên vách, vẫy gọi.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Một chiếc khăn khác hiện trong bóng tối. Nó cũng có nút buộc, cũng có góc xém.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng không có hai đường chỉ trắng bắt chéo.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi chộp lấy tay chị, không để chị bước theo chiếc khăn kia.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Cái khăn này mới là của chị. Chị đứng đây với em!",
+          "sac_thai": "nữ, Nam, quyết liệt"
+        }
+      ],
+      "kt_du_kien": 1704
+    },
+    {
+      "id": 101,
+      "p": 6,
+      "t": 1704,
+      "hinh": "Mưa xối ngoài hiên; Dì Năm và ông Sáu cập bến, đi vào nhà.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng chân, nước chảy"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Dì Năm chạy lên trước, ông Sáu theo sau. Thấy cảnh trong nhà, dì chỉ biết lặng người.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "DI",
+          "chu": "Nó còn ở đây hả?",
+          "sac_thai": "nữ, Nam, run"
+        },
+        {
+          "vai": "KE",
+          "chu": "Trên vách, cái bóng giơ một bàn tay khác lên. Tôi nhìn dì, rồi nhìn ông Sáu.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1719
+    },
+    {
+      "id": 102,
+      "p": 6,
+      "t": 1719,
+      "hinh": "Lành đặt phong bì lên bàn, kéo ghế cho dì Năm ngồi, ông Sáu cạnh bàn.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Dì nói với ai chuyện chị Hai lấy tiền, giờ dì nói lại dùm. Tiền đây, má đếm đủ rồi.",
+          "sac_thai": "nữ, Nam, rõ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Dì nhìn phong bì. Dì mở miệng định nói gì, nhưng không thành tiếng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "SAU",
+          "chu": "Năm, coi cho kỹ. Đừng nói theo lời người khác nữa.",
+          "sac_thai": "nam, già, Nam, điềm"
+        }
+      ],
+      "kt_du_kien": 1735
+    },
+    {
+      "id": 103,
+      "p": 6,
+      "t": 1735,
+      "hinh": "Dì Năm nhìn mọi người, cầm phong bì, rưng rưng.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DI",
+          "chu": "Hồi đó dì hổng thấy con lấy. Dì đoán bậy rồi đi nói với má con, nói với mấy bà ngoài xóm. Dì xin lỗi.",
+          "sac_thai": "nữ, Nam, xấu hổ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một ngón tay biến mất ngay trước mắt chúng tôi. Bàn tay đen còn bốn ngón.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Dì nhìn ra sân, nơi mấy người hàng xóm thường ghé qua. Dì nói mai dì sẽ đi tìm từng người, không để lời oan nằm lại ở xóm.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Dì ôm ngực, ngồi lặng.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1760
+    },
+    {
+      "id": 104,
+      "p": 6,
+      "t": 1760,
+      "hinh": "Ông Sáu kéo ghế sát Hạnh, nhắc lại chuyến xuồng trong mưa; hình hồi tưởng thoáng qua.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "SAU",
+          "chu": "Chính tui đưa hai người ra trạm xá. Hạnh chạy tìm xuồng, rồi cùng tui quay lại đón ông Bảy. Nó lo cho ổng, tui làm chứng.",
+          "sac_thai": "nam, già, Nam, chắc"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai nhìn vợ. Tôi thấy anh mím môi rất chặt.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Em... sao em hổng nói anh nghe?",
+          "sac_thai": "nam, Nam, khàn"
+        }
+      ],
+      "kt_du_kien": 1776
+    },
+    {
+      "id": 105,
+      "p": 6,
+      "t": 1776,
+      "hinh": "Hạnh cúi xuống, Được nắm tay vợ; bóng đen giật mạnh làm đèn chao.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Em đã nói rồi mà anh.",
+          "sac_thai": "nữ, Nam, mệt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai cúi đầu. Bàn tay đen trên vách vùng vẫy. Ngọn đèn chao đảo.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Còn một bàn tay khác. Nó không nắm cổ chị. Nó chỉ vào tôi.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1789
+    },
+    {
+      "id": 106,
+      "p": 6,
+      "t": 1789,
+      "hinh": "Cận ngón tay dài chỉ sang Lành; Thành nhìn vợ.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng gõ nhẹ vào gỗ"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi biết nó muốn gì.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tất cả những lời oan đã được gỡ gần hết. Chỉ còn lời đầu tiên tôi chưa dám nói trước mọi người.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1800
+    },
+    {
+      "id": 107,
+      "p": 7,
+      "t": 1800,
+      "hinh": "Lành đứng giữa nhà, đèn dầu trước mặt, cái bóng chỉ vào cô. Thành nhìn cô.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "THANH",
+          "chu": "Lành, nó chỉ em kìa.",
+          "sac_thai": "nam, Nam, lo"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi thấy má nhìn tôi. Anh Hai nhìn tôi. Chị Hai thì ráng ngồi ngay ngắn để khỏi ngã.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi muốn nói riêng với chồng sau. Tôi muốn chạy khỏi căn nhà đó.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi nhớ cái bữa chị đứng ngoài bếp nhận lỗi cháy nồi giùm tôi. Chuyện nhỏ vậy chị còn dám nói. Sao một chuyện lớn như vầy tôi lại để mặc chị?",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng chạy thì người ở lại sẽ là chị.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1824
+    },
+    {
+      "id": 108,
+      "p": 7,
+      "t": 1824,
+      "hinh": "Lành đi tới vách, lấy chìa đồng móp trên đinh, đặt lên bàn.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "tiếng chìa chạm mặt gỗ"
+      ],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Bữa tía bệnh, chị hỏi chìa khóa xuồng. Em giữ trong túi mà không đưa. Em sợ anh Thành la em.",
+          "sac_thai": "nữ, Nam, run"
+        },
+        {
+          "vai": "KE",
+          "chu": "Thành nhìn cái chìa rồi nhìn tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Chị phải đi tìm xuồng khác. Vậy mà em kể với dì là chị bỏ ra bến.",
+          "sac_thai": "nữ, Nam, nức nở"
+        }
+      ],
+      "kt_du_kien": 1839
+    },
+    {
+      "id": 109,
+      "p": 7,
+      "t": 1839,
+      "hinh": "Hạnh nhìn Lành, nước mắt lăn xuống. Má đứng lên dựa cạnh bàn.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Em biết chị đi lo cho tía. Em hổng kể lại cho đúng. Em để mọi người tưởng chị bỏ mặc tía.",
+          "sac_thai": "nữ, Nam, rõ qua nước mắt"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi ngước lên nhìn anh Hai.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Em xin lỗi chị. Em xin lỗi cả nhà. Mai em đi nói lại với từng người nghe em nói.",
+          "sac_thai": "nữ, Nam, hối hận"
+        }
+      ],
+      "kt_du_kien": 1854
+    },
+    {
+      "id": 110,
+      "p": 7,
+      "t": 1854,
+      "hinh": "Bóng trên vách giật mạnh, ngón tay hướng vào Lành phình lên. Thành tiến đến.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "THANH",
+          "chu": "Anh dặn em giữ xuồng. Anh cứ nghĩ giữ được cái xuồng là hay.",
+          "sac_thai": "nam, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh nắm lấy chìa khóa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "THANH",
+          "chu": "Anh cũng có lỗi vì nghe lời đồn rồi nghi chị, không hỏi lại. Chị Hai, em xin lỗi.",
+          "sac_thai": "nam, Nam, chậm"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cái ngón tay trên vách co rút.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1868
+    },
+    {
+      "id": 111,
+      "p": 7,
+      "t": 1868,
+      "hinh": "Má níu tay Lành, nhìn từng người; bóng đen hướng về phía bàn thờ.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "MA",
+          "chu": "Không ai ở đây biết nếu bữa đó đi sớm hơn thì tía bây có còn sống hông. Đừng bắt đứa này gánh tai họa thay đứa kia.",
+          "sac_thai": "nữ, già, Nam, dứt khoát"
+        },
+        {
+          "vai": "KE",
+          "chu": "Má nhìn chị Hai.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "MA",
+          "chu": "Má đau lòng mà làm con đau theo. Má sai rồi.",
+          "sac_thai": "nữ, già, Nam, nghẹn"
+        }
+      ],
+      "kt_du_kien": 1882
+    },
+    {
+      "id": 112,
+      "p": 7,
+      "t": 1882,
+      "hinh": "Được quỳ một gối cạnh vợ, bàn tay mở ra thay vì giữ.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "DUOC",
+          "chu": "Hạnh, anh hổng tin em. Em ở đây chừng đó năm, vậy mà anh để em ra chái nằm một mình.",
+          "sac_thai": "nam, Nam, khàn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai quay mặt đi. Anh không ép chị nhìn mình.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "DUOC",
+          "chu": "Anh xin lỗi. Anh biết nói một câu hổng đủ. Anh sẽ sửa.",
+          "sac_thai": "nam, Nam, nghẹn"
+        }
+      ],
+      "kt_du_kien": 1897
+    },
+    {
+      "id": 113,
+      "p": 7,
+      "t": 1897,
+      "hinh": "Đèn dầu le lói; tất cả bàn tay đen rụt lại, cái đầu bóng cúi thấp.",
+      "nhac": "drone trầm",
+      "sfx": [
+        "gỗ kẽo kẹt, vải chùng"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Cả nhà im phăng phắc. Tôi nhìn lên vách.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mỗi bàn tay đen lần lượt tóp lại. Chúng giống như những bàn chân nhện không còn sức bám.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nhưng cái đầu đen vẫn còn đó. Nó cúi xuống, sát bóng của chị Hai.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi tưởng nó sắp chụp chị lần nữa.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1913
+    },
+    {
+      "id": 114,
+      "p": 7,
+      "t": 1913,
+      "hinh": "Chị Hạnh tự nắm tay Lành; bóng thật dưới chân hiện rõ hơn.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Lành, em đỡ chị dậy.",
+          "sac_thai": "nữ, Nam, yếu nhưng rõ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi dìu chị đứng lên. Chị không quay lưng đi, cũng không giật tay ra khỏi tay tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Chị còn giận em. Nhưng chị biết em nói thiệt rồi.",
+          "sac_thai": "nữ, Nam, nghẹn"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi gật đầu, khóc không ra tiếng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị không nói là tha hết cho tôi. Chị chỉ giữ bàn tay tôi lại. Tôi biết còn nhiều ngày sau mình phải sống cho xứng với cái nắm tay ấy.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1935
+    },
+    {
+      "id": 115,
+      "p": 7,
+      "t": 1935,
+      "hinh": "Hạnh nhìn bàn thờ, ngọn đèn phản chiếu trong mắt; Má tựa vai Được.",
+      "nhac": "drone trầm",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Tía ơi, con nhớ tía. Mà con mệt quá rồi. Con muốn được sống yên với má, với anh em trong nhà.",
+          "sac_thai": "nữ, Nam, rất nhẹ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Không có tiếng nào đáp lời chị. Chỉ có tiếng mưa ngoài mái và tiếng má sụt sùi sau lưng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cái đầu đen trên vách từ từ ngẩng lên.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1951
+    },
+    {
+      "id": 116,
+      "p": 7,
+      "t": 1951,
+      "hinh": "Hình bóng đen không có mặt, vỡ thành những mảng nhỏ rồi lẫn vào bóng mái nhà.",
+      "nhac": "im lặng",
+      "sfx": [
+        "một tiếng thở dài của cả nhà, mưa nhỏ dần"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Bấy giờ tôi mới thấy nó không giống tía chút nào.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nó không có cái lưng hơi còng của tía. Không có đôi vai gầy của tía.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nó chẳng có mặt. Chẳng có mắt.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Nó tan dần, từng vệt đen mỏng như khói đi qua khe ván.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1967
+    },
+    {
+      "id": 117,
+      "p": 7,
+      "t": 1967,
+      "hinh": "Lành nâng đèn nứt, chậm rãi đưa sang trái rồi phải. Bảy bóng thật đổi hướng đúng ánh sáng.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi đưa đèn qua bên trái. Tất cả bóng trên vách trượt sang phải.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Đưa ngược qua bên kia, chúng lại trượt theo ánh đèn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Bảy người trong nhà. Bảy cái bóng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi đếm lại lần nữa.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "LANH",
+          "chu": "Hết rồi, chị Hai.",
+          "sac_thai": "nữ, Nam, thở phào"
+        }
+      ],
+      "kt_du_kien": 1981
+    },
+    {
+      "id": 118,
+      "p": 7,
+      "t": 1981,
+      "hinh": "Hạnh gỡ khăn tang, vuốt miếng vá. Cận vải trắng, chỉ còn góc xém.",
+      "nhac": "im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "HANH",
+          "chu": "Ừ.",
+          "sac_thai": "nữ, Nam, nhỏ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị cởi khăn, đặt vào lòng. Chị vuốt hai đường chỉ chéo, lần lượt vuốt những nếp nhăn.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Góc vải cháy xém vẫn còn. Dấu bàn tay đã biến mất.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị lại buộc khăn lên đầu, lần này không còn run nữa.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 1995
+    },
+    {
+      "id": 119,
+      "p": 7,
+      "t": 1995,
+      "hinh": "Sáng hôm sau, Dì Năm gặp nhóm phụ nữ ở mé bến, cầm nón trong tay. Lành đi bên dì.",
+      "nhac": "ấm nhẹ",
+      "sfx": [
+        "chim sáng, tiếng chèo xa"
+      ],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Sáng ra, dì Năm đi từng nhà đính chính chuyện tiền. Tôi đi với dì.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Có người nhìn tôi ngạc nhiên. Có người trách tôi sao không nói ngay từ đầu.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi chịu nghe. Chị Hai đã chịu tiếng oan từng ấy ngày. Tôi không có quyền trốn sau lưng chị thêm nữa.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 2012
+    },
+    {
+      "id": 120,
+      "p": 7,
+      "t": 2012,
+      "hinh": "Trưa, Được thay bậc gỗ trơn ở bến bằng bậc chắc, Thành cầm chìa đưa cho Hạnh.",
+      "nhac": "ấm nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Anh Hai sửa lại bậc thềm nơi má té. Thành đưa chìa khóa xuồng cho chị.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "THANH",
+          "chu": "Chị giữ chung với em. Có việc gấp thì mình kiếm người giúp, khỏi đợi ai.",
+          "sac_thai": "nam, Nam, chân thành"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị nhận chìa, treo lên chỗ cả nhà đều lấy được. Rồi chị bưng nước cho hai anh em uống.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Anh Hai cũng đưa chị coi cuốn sổ chi tiêu, nói từ nay mọi người cứ hỏi thẳng nhau. Chị gật, kéo ghế mời tôi ngồi chung.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 2035
+    },
+    {
+      "id": 121,
+      "p": 7,
+      "t": 2035,
+      "hinh": "Hai chị em ngồi trên ván bếp, Lành vá góc khăn cháy bằng mảnh vải mới.",
+      "nhac": "ấm nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Tôi xin chị cho vá lại góc khăn. Chị gật.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Hồi đó, chị dạy tôi vá dép, nấu cơm, đủ thứ việc lặt vặt. Bữa ấy, chị dạy tôi một chuyện không thể học bằng kim chỉ.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "HANH",
+          "chu": "Lần sau có chuyện, cứ nói với chị trước nghen em.",
+          "sac_thai": "nữ, Nam, hiền"
+        }
+      ],
+      "kt_du_kien": 2051
+    },
+    {
+      "id": 122,
+      "p": 7,
+      "t": 2051,
+      "hinh": "Lành ngẩng lên, Hạnh kéo ghế lại gần; hai bóng chạm nhau trên vách.",
+      "nhac": "ấm nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "LANH",
+          "chu": "Dạ.",
+          "sac_thai": "nữ, Nam, khẽ"
+        },
+        {
+          "vai": "KE",
+          "chu": "Tôi tưởng chị nói về chuyện cái khăn. Sau này tôi mới hiểu chị nói chuyện chúng tôi với nhau.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị cần người ngồi lại nghe chị, chứ không cần người đứng từ xa thương hại chị.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 2063
+    },
+    {
+      "id": 123,
+      "p": 7,
+      "t": 2063,
+      "hinh": "Một năm sau, trời sáng, vườn sau nhà; hai chị em thắp nhang trước mộ tía, má đứng bên.",
+      "nhac": "ấm nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Đám giỗ đầu của tía, má dắt chúng tôi ra thăm mộ. Hôm đó nước đã xuống, lối vườn ráo chân.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai nắm tay tôi đi trước, má theo sau.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Mấy người trong nhà ngồi lại lâu lắm. Nhắc chuyện tía lúc còn sống, rồi cùng cười.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 2078
+    },
+    {
+      "id": 124,
+      "p": 7,
+      "t": 2078,
+      "hinh": "Hiện tại nhiều năm sau, Lành tóc bạc ngồi bên cửa, đèn dầu cũ trên ván.",
+      "nhac": "ấm nhẹ",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Cái đèn dầu tía để lại, tới giờ vẫn nằm trong nhà tôi.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Chị Hai già rồi, cũng như tôi. Lâu lâu chị sang chơi, hai đứa lại ngồi sát nhau như hồi trẻ.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Có bữa cúp điện, tôi thắp cái đèn cũ lên.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 2092
+    },
+    {
+      "id": 125,
+      "p": 7,
+      "t": 2092,
+      "hinh": "Hai bóng người già song song trên vách, ánh đèn dịu. Tối dần.",
+      "nhac": "ấm rồi im lặng",
+      "sfx": [],
+      "loi": [
+        {
+          "vai": "KE",
+          "chu": "Trên vách, chỉ có hai cái bóng.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Một cái cao, một cái thấp.",
+          "sac_thai": "kể"
+        },
+        {
+          "vai": "KE",
+          "chu": "Cả hai đều còn có nhau.",
+          "sac_thai": "kể"
+        }
+      ],
+      "kt_du_kien": 2100
+    }
+  ]
+}

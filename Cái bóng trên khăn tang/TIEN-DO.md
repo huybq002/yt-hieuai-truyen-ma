@@ -35,3 +35,14 @@ Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo
 - Giữ câu lật năm người/sáu bóng trong 10 giây đầu, 12 góc máy, ma không mặt và chuyển động tay liền khối. Tiêu đề Truyện Ma.
 - Nền/nhạc drone/SFX trong mixer hiện hành, 3 SFX CC0 mưa mái/gỗ/vải đã xác minh ở V2. Cân giọng với tổng nền+nhạc+SFX: trên 13 dB tại các cửa sổ 0,5 giây có RMS giọng trên -32 dBFS (31 cửa sổ).
 - Hai WAV Sound nháp cũ, timing ước lượng, chưa chạy VieNeu và ASR; render fallback librsvg thay Chromium. Sản phẩm demo không lưu git. Xem hướng dẫn tái dựng trong `3. Dựng/doan-01/README.md`.
+
+## Sản xuất toàn tập — V3 đã được duyệt (30/12/2026)
+- [x] Người dùng chốt V3 (phong cách hình, 1080p/30 FPS).
+- [x] Tách kịch bản nguyên văn: 125 cảnh, 7 phần, 42 đoạn, 458 dòng lời, 6005 từ cách trắng.
+- [x] Xác minh 9 preset VieNeu v3 Turbo; tạo giọng thật hai vai đoạn 01.
+- [ ] Thu đủ 42 đoạn (chỉ 01 có đủ giọng; bị chặn telemetry ở đoạn 02).
+- [ ] ASR, soát giọng, xác định thời lượng và cân nhịp; mốc hiện chỉ ước lượng.
+- [ ] Đạo diễn và vẽ từng cụm lời (đã chuẩn bị code mở đầu, chưa soi); render từng đoạn.
+- [ ] Ghép, kiểm 1080p 30 FPS, âm lượng, bộ đăng YouTube và ảnh bìa.
+
+Checkpoint riêng trong `3. Dựng/san-xuat`; demo V3 không thay đổi. Chưa có bản video toàn tập. Cần tiếp tục trên môi trường VieNeu/ONNX được xác nhận an toàn, chặn telemetry; chưa thay giọng hoặc phát hành video.
