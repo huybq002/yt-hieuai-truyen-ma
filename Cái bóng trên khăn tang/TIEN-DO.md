@@ -1,0 +1,29 @@
+# Tiến độ – Cái bóng trên khăn tang
+
+- Tập 4, Thần trùng miền Tây (hư cấu từ quan niệm dân gian về trùng tang).
+- Người kể Tư Lành, tình cảm chị em dâu. Đích 35 phút, 16:9.
+- Chế độ: người dùng đã chốt ý tưởng, chờ duyệt bản kịch bản hoàn chỉnh.
+
+## Việc
+- [x] 1. Ý tưởng – đã chọn
+- [x] 2. Dàn ý, bảng điềm và nguồn kiểm chứng
+- [x] 3. Bản thảo đủ 7 phần, 125 cảnh, 6005 đơn vị lời đọc
+- [x] 4. Bộ sản xuất bản kế hoạch và lời đọc sạch
+- [x] 5. Đoạn thử 30 giây 1080p (giọng nháp Sound, chờ người dùng duyệt)
+- [ ] 6. Giọng thật VieNeu (chưa tạo)
+- [ ] 7. Dựng từng đoạn 1080p
+- [ ] 8. Ghép, tự soi, giao
+
+Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo giọng. Chưa xác minh trang phục tang lịch sử theo từng vai bằng ảnh, chưa tạo âm thanh, hình nền hay ảnh bìa. Chỉ lưu kịch bản và tài liệu chuẩn bị.
+
+## Demo 30 giây
+- Đã xuất đủ 30,000 giây, 1920×1080, H.264/AAC, 30 fps (hình vẽ 15 fps), 900 khung; đo -14,0 LUFS, true peak -1,3 dBFS.
+- Dùng nhân vật kiểu rợn của engine và vẽ nền riêng; 9 góc máy. Giữ lời mở đầu và câu lật.
+- VieNeu chưa có mô hình tại phiên này; người dùng đã đồng ý giọng nháp Sound cho hai vai. Chưa xác nhận phát âm bằng tai, chưa dò chữ tự động.
+- Chromium không chạy được; bản demo raster SVG qua FFmpeg/librsvg. Các script và nguồn âm thanh trong 3. Dựng/demo-30s và 3. Dựng/am-thanh.
+- MP4 giao qua ChatGPT, không đưa vào git theo quy tắc repo. Chưa tạo giọng VieNeu hoặc dựng cả tập.
+
+## Demo V2 – 30/12/2026
+- Nâng cấp đồ họa/giữ phong cách 2D kiểu rợn, 11 góc máy, render thật 30 FPS.
+- Đã nghiên cứu, tải và dùng thêm CC0 từ Freesound: sàn gỗ cọt kẹt, vải sột soạt, mưa trên mái; giữ nguồn và tác giả. Tăng lớp nước, gió, sấm, cào gỗ, nhịp tim; mix stereo, xử lý giọng và cân động.
+- Giữ nguyên giọng nháp Sound đã được duyệt dùng; không tạo giọng thật, chưa dựng 35 phút. Chờ phản hồi demo V2.

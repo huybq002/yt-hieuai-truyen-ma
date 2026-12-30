@@ -13,6 +13,8 @@
 | 7 | Ai thả con mèo vào | Quỷ nhập tràng · làng Bắc Bộ, mưa dầm tháng Chạp, chưa có điện | bà cháu, ân hận | chú cố tình thả mèo để xác chỉ chỗ giấu của; thứ trong xác chưa lúc nào là bà | tai trái điếc, ngoáy trầu cạch cạch, kéo chăn vỗ hai cái, ăn vỏ khoai, đừng thưa, giọt nước mắt, dỡ ngói đón nắng | Đã xong: 1080p (28 phút 40), người dùng chốt 28/12; chê mưa lấn giọng ở vài chỗ (sửa cho các tập sau) |
 | 8 | Người gõ cửa xin ngải | Người ngậm ngải hóa thú, kẻ trong rừng nhặt ngải mượn hình · làng chân Trường Sơn, cuối mùa mưa, giữa thập niên 80 | bạn bè, ân hận | người về nhà là kẻ mượn hình, con thú gõ cửa mới là bạn; người kể đã giả ngủ khi bạn nhờ tìm ngải | củ ngải phát sáng dưới lưỡi, gõ cửa ngang đầu gối, ngón út cụt, "của mày một nửa", ngoéo tay áo đỏ, muối/cà muối, đốt trầm, tru đáp, đừng thưa | Đã dựng xong 1080p (27 phút 39) và gửi 29/12/2026, chờ phản hồi |
 
+| 4 | Cái bóng trên khăn tang | Thần trùng (hư cấu) · Tây Nam Bộ, mùa nước lên | chị em dâu | người kể giấu chuyện chìa khóa, tiếp tay lời oan; giải bằng đính chính | khăn tang, dấu tay đen, đèn dầu nứt, chìa khóa móp, bóng thừa | Xong bản thảo 35 phút mục tiêu, chờ duyệt |
+
 ## Ý còn để dành (đã gợi ý, chưa làm)
 - **Vết chàm ở gót** – con lộn · làng Bắc Bộ · cha con · câu "đừng về" khiến nó không còn chỗ đi. (Cần kiểm chứng thêm.)
 - **Cỗ quan tài trong hang** – người Thái, Mộc Châu · hai người bạn lính · lấy nắp quan tài, nó cho đóng cái mới.
@@ -24,6 +26,9 @@
 - *(Gợi ý 29/12/2026 lần 1: đèn đồng, cáo phó, gỗ đa — người dùng bỏ vì không muốn lấy ý của kênh khác, đừng gợi lại.)*
 - *(Gợi ý 29/12/2026 lần 2, chi tiết ở "Tập 9 - ý tưởng/y-tuong.md")* **Cái mõ không dùi** – cha con · con giấu dùi mõ đêm đê vỡ. **Vại chàm** – mẹ chồng nàng dâu · mẹ chồng giành phần xanh. **Công tơ vẫn quay** – mẹ con, đời nay · đèn giữ thứ mang hình con ngồi yên.
 - Kênh Dạ Hành Dị Tạp đã làm thần trùng đếm khăn, heo năm móng, bùa trên xà: ba ý để dành cùng loại phải đổi mạnh.
+
+- **Gian nhà thứ tư** – bùa Lỗ Ban · làng mộc Bắc Bộ, mùa rét · thầy trò · nhà ba gian mọc gian thứ tư mỗi lần món nợ công bị chối bỏ; người kể trả lại danh dự cho thầy. Luật hư cấu. Nền dân gian: https://tuoitre.vn/plo/chuyen-xua-chuyen-nay-bua-lo-ban-mua-riu-qua-mat-tho-10960740.htm
+- **Ngọn lửa dưới chân bà** – ma trơi · làng ven đồng Bắc Trung Bộ, mùa gặt · bà cháu · ngọn lửa tìm lối tới ngôi mộ vô danh bị lấp, bà phải nhận lỗi và trả lại lối đi. Luật hư cấu. Nền dân gian: https://cand.vn/doi-song-van-hoa/ma-troi-lap-loe-nhay-mua-trong-van-hoa--i789502/
 
 ## Tránh trùng kênh mẫu (Khuất Mặt Kỳ Truyện)
 - *Chiếc khăn Piêu – Bùa Yêu*: khăn piêu, vía về bên bếp, cán nồi nằm ngang, túi bùa trên xà nhà, hạn khuống, ông mo gọi vía, người kể là bạn thân trả ơn cứu mạng.
