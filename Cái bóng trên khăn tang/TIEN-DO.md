@@ -29,3 +29,9 @@ Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo
 - Giữ nguyên giọng nháp Sound đã được duyệt dùng; không tạo giọng thật, chưa dựng 35 phút. Chờ phản hồi demo V2.
 
 - 30/12/2026: đổi tiêu đề góc trái demo thành “Truyện Ma”; giữ 30 giây/1080p/30 FPS và âm thanh V2. Đã đọc hướng dẫn main 9bf9b50, chưa dựng lại toàn bộ hình theo mẫu mới.
+
+## Demo V3 – mẫu dựng Người gõ cửa xin ngải
+- Kết cấu sản xuất mới: `3. Dựng/tap.py`, `nen_tap.py`, `canh_cau.py`, `doan-01/doan.py`; engine moc/khung/am, không dùng lại frame V2.
+- Giữ câu lật năm người/sáu bóng trong 10 giây đầu, 12 góc máy, ma không mặt và chuyển động tay liền khối. Tiêu đề Truyện Ma.
+- Nền/nhạc drone/SFX trong mixer hiện hành, 3 SFX CC0 mưa mái/gỗ/vải đã xác minh ở V2. Cân giọng với tổng nền+nhạc+SFX: trên 13 dB tại các cửa sổ 0,5 giây có RMS giọng trên -32 dBFS (31 cửa sổ).
+- Hai WAV Sound nháp cũ, timing ước lượng, chưa chạy VieNeu và ASR; render fallback librsvg thay Chromium. Sản phẩm demo không lưu git. Xem hướng dẫn tái dựng trong `3. Dựng/doan-01/README.md`.

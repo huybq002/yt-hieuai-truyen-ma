@@ -25,3 +25,6 @@ Dùng thêm của kho repo: gió (135447), dế (134772), sấm (414064), xươn
 - Phần 5/6/7: nước, mưa, tiếng người mơ hồ, vải bung, lửa, gỗ nứt; dùng kho CC0 đã có và thu thêm đúng sự việc khi triển khai. Bản full chưa dựng.
 - Freesound: chọn cụ thể từng file CC0, còn CC BY phải xin duyệt ghi công. Sonniss GDC bundle cho phép đồng bộ thương mại nhưng không phải CC0, không phát tán tệp hiệu ứng độc lập; không đưa vào kho nguồn mở. https://sonniss.com/gdc-bundle-license/
 - Nguồn mở khác đã tìm: https://freesound.org/people/khenshom/sounds/527698/ (Fabric Rustle and Shuffle, CC0) có thể dùng bổ sung; https://freesound.org/people/Erbsland-Music/sounds/428603/ (Strong Rain on Roof from Inside of the Room, CC0) dự phòng. Chưa tải các tệp này.
+
+## Demo V3
+Dùng lại các nguồn CC0 đã kiểm ở V2 (không có bản thu mới): `cloth_cc0.ogg` và `creak_cc0.ogg` là chuyển đổi từ chính hai file MP3 kể trên để mixer mới nạp trực tiếp, không nâng chất lượng nguồn lên WAV gốc. Mưa dùng `rain_cc0.ogg`. Các cue vải/gỗ chạy theo cụm lời trong `canh_cau.py`, nền và nhạc nguyên gốc theo engine/am.py. Giữ hai WAV Sound nháp cũ, không commit WAV riêng.

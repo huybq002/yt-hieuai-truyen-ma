@@ -6,3 +6,5 @@
 - Việc tiếp theo: người dùng duyệt V2; kiểm tra phát âm và cảm xúc bằng tai; chốt mức độ chi tiết/hiệu ứng rồi mới dựng từng đoạn.
 
 - 30/12/2026: người dùng yêu cầu đổi tiêu đề góc trái thành “Truyện Ma” và đọc bản repo mới. Demo đã sửa tên; lần dựng tiếp dùng AGENTS.md tại main 9bf9b50, mẫu Người gõ cửa xin ngải, khớp từng cụm lời, cận cảnh liền cổ/vai/thân, tay mềm và ma không mặt đúng mẫu, kiểm mưa/tiếng phụ theo từng nửa giây. V2 chỉ sửa tiêu đề, không tuyên bố đã dựng lại hình theo toàn bộ quy chuẩn mới.
+
+- Demo V3: dựng lại đoạn 01 theo cấu trúc Người gõ cửa xin ngải và engine tại 9bf9b50. 12 góc máy, tay bóng dài liền khối, bố cục nhân vật/khăn tang rõ, tiêu đề Truyện Ma, cue hình và SFX theo cụm lời. Giọng Sound nháp cũ và mốc chữ ước lượng; VieNeu/ASR/Chromium chưa chạy ở môi trường demo. Chờ duyệt demo rồi mới sản xuất toàn tập.
