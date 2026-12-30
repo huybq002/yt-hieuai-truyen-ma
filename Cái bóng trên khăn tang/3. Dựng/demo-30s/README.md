@@ -13,3 +13,10 @@ Phiên Linux không có Chromium chạy được/VieNeu. Vì vậy dùng thư vi
 - Không lưu MP4 hoặc WAV riêng tư vào git. Dùng bản giao trong ChatGPT để duyệt trước khi dựng cả tập.
 
 Các mốc phụ đề giọng nháp căn theo khoảng âm lượng đo được; chưa có mô hình nhận diện để xác nhận từng chữ. Duyệt bằng tai người dùng trước khi khóa giọng.
+
+## Demo V2 – ngày 30/12/2026
+- 11 góc máy, giữ nhân vật 2D kiểu rợn trong repo, thêm thớ gỗ, vệt mái, nước phản chiếu, mưa/gợn nước, bụi, chớp mắt, nhịp thở, khăn đung nhẹ, bàn tay bóng kéo dài và cận đèn dầu.
+- Vẽ mới toàn bộ 900 khung bằng `python render_v2.py visual.mp4`; 1920×1080, 30 FPS thực (không lặp khung hay nội suy). Nhiễu phim nhẹ khi mã hóa.
+- `python mix_v2.py narration.wav whisper.wav mix.wav`; giữ giọng V1, lọc ù/xì, cân động, 3 tệp SFX CC0 mới và kho dự án, stereo 48 kHz. Chi tiết nguồn/mốc ở ../am-thanh/NGUON.md.
+- Mix đích -14 LUFS, true peak ≤ -1 dBTP; AAC 320 kb/s. Kiểm tra sau khi xuất, không ghi đè demo V1.
+- Giọng nháp chưa dò chữ tự động và chưa có người nghe kiểm tra. Không tạo giọng VieNeu/full tập trước khi duyệt.

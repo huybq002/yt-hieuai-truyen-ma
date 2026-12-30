@@ -40,3 +40,6 @@ Mở đoạn bằng tối dần sáng mất ~0,9 giây: cảnh đầu nên dài 
 
 ## Dựng
 Đoạn 1–5 phút (dài hơn thì file tạm quá lớn). Chạy `dung` ở chế độ nền. Đoạn giữa phim: `MO_DEN=TAT_DEN=False; DUOI=.6`. Cảnh đầu đoạn sau nên khác nền với cảnh cuối đoạn trước để chỗ nối không lộ. Dung lượng ~45 MB mỗi phút: kiểm tra ổ đĩa trước khi dựng phim dài.
+
+## Chuẩn chuyển động (người dùng yêu cầu 30/12/2026)
+Bản 1080p phải render chuyển động thật 30 FPS (30 mẫu thời gian riêng mỗi giây), không vẽ 15 FPS rồi lặp khung. Mỗi cảnh có chuyển động chính đúng lời kể và chuyển động phụ tự nhiên; ưu tiên nền nhiều chi tiết, ánh sáng có chiều sâu và cận cảnh vật quan trọng.

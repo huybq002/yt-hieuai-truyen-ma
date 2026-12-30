@@ -22,3 +22,8 @@ Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo
 - VieNeu chưa có mô hình tại phiên này; người dùng đã đồng ý giọng nháp Sound cho hai vai. Chưa xác nhận phát âm bằng tai, chưa dò chữ tự động.
 - Chromium không chạy được; bản demo raster SVG qua FFmpeg/librsvg. Các script và nguồn âm thanh trong 3. Dựng/demo-30s và 3. Dựng/am-thanh.
 - MP4 giao qua ChatGPT, không đưa vào git theo quy tắc repo. Chưa tạo giọng VieNeu hoặc dựng cả tập.
+
+## Demo V2 – 30/12/2026
+- Nâng cấp đồ họa/giữ phong cách 2D kiểu rợn, 11 góc máy, render thật 30 FPS.
+- Đã nghiên cứu, tải và dùng thêm CC0 từ Freesound: sàn gỗ cọt kẹt, vải sột soạt, mưa trên mái; giữ nguồn và tác giả. Tăng lớp nước, gió, sấm, cào gỗ, nhịp tim; mix stereo, xử lý giọng và cân động.
+- Giữ nguyên giọng nháp Sound đã được duyệt dùng; không tạo giọng thật, chưa dựng 35 phút. Chờ phản hồi demo V2.
