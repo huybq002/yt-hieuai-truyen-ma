@@ -106,3 +106,8 @@ Trạng thái video nằm trong `STATE.md` ở thư mục dự án video: giai �
    - Lỗi kỹ thuật dùng chung mọi thể loại thì ghi vào `references/pitfalls.md`.
    - Commit riêng phần skill nếu thư mục skill nằm trong git.
    - Báo cho người dùng các bài đã ghi. Chỉ sau khi ghi và commit thành công mới bảo người dùng xóa session (`/clear`, hoặc xóa trong app). Không tự xóa file video hay dự án.
+
+## Mở đầu chuẩn kênh (bắt buộc từ 31/12/2026)
+- Khi viết: đặt một câu hỏi dẫn truyện độc lập trước câu kể đầu tiên, không tiết lộ đáp án.
+- Khi dựng: intro kênh 6,4 giây (đếm 3–2–1, tên Truyện Ma – Vùng Núi), hook hỏi bằng VieNeu cùng giọng kể, rồi vào truyện. Không gộp lời kể vào intro.
+- Dùng `references/intro-kenh.md` và `engine/mo_dau_kenh.py` khi xuất bản full; kiểm tổng khung, phụ đề, mốc chương; không chèn lần thứ hai.

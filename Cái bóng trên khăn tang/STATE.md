@@ -14,3 +14,5 @@
 - 31/12/2026: phục hồi checkpoint từ GitHub; máy phiên mới không còn model VieNeu. Giữ nguyên giọng thật đoạn 01, điều chỉnh nhịp kể 193 chữ/phút, 14 góc máy; phối lại theo từng nửa giây, min 15,8 dB. Mốc chữ sơ bộ chưa ASR. Chuẩn bị hình đoạn 02 (12 góc), chưa thu giọng và chưa xuất video đoạn 02. Không thay Sound; chưa dựng toàn tập.
 
 - Đã xuất và lưu bản kiểm đoạn 01 (VieNeu thật): 1920×1080, 30 FPS, 982 khung, 32,733 giây; AAC stereo 48 kHz, -14,0 LUFS, đỉnh -2,0 dBFS. MP4 không đưa vào git. Bản kiểm chưa ASR, chưa thay thế bản duyệt V3 hay bản hoàn chỉnh của tập.
+
+- 31/12/2026: người dùng yêu cầu intro chung kênh Truyện Ma – Vùng Núi, đếm ngược 3–2–1 trước lời kể, sau intro mở bằng một câu hỏi dẫn truyện theo đúng tình tiết. Intro gốc 6,4 giây, giọng hook VieNeu Thiện Minh đã thu offline; thêm engine nối mở đầu không mã hóa lại thân phim.

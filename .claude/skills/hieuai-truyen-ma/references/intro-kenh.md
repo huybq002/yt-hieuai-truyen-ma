@@ -1,0 +1,7 @@
+# Mở đầu cố định – Truyện Ma, Vùng Núi
+- Intro 6,4 giây / 192 khung thật, 1920×1080 30 FPS. Núi/rừng, sương, nhà sàn/ánh đèn, 3–2–1 rồi chữ TRUYỆN MA / VÙNG NÚI, tối dần. Không lời kể, không nội dung tập, không lời mời đăng ký kéo dài.
+- Ngay sau intro là **câu hỏi dẫn truyện riêng mỗi tập**, 5–32 từ, ~3–15 giây; nói đúng giọng VieNeu của tập, đặt sự việc đáng ngờ và hỏi người xem, không tiết lộ đáp án hay thêm tình tiết không có trong kịch bản. Có phụ đề dễ đọc và hình đúng chủ đề.
+- Sau câu hỏi mới có lời kể gốc; tuyệt đối không bỏ/cắt câu kể, không trộn intro với lời kể. Không lặp câu hỏi/intro giữa tập. Cộng thời lượng pre-roll vào mốc chương, phụ đề rời và mô tả.
+- Intro được dựng bằng vector tự tạo và tiếng gió, tiếng gõ CC0 có sẵn trong kho: `gio.ogg` (ciccarelli, https://freesound.org/s/135447/), `go.ogg` (Adam_N, https://freesound.org/s/144943/); âm trầm do mã tự sinh, không nhạc của kênh khác. Xem `assets/am-thanh/NGUON.md`.
+- Tại gốc repo: dựng intro dùng `python .claude/skills/hieuai-truyen-ma/scripts/intro_kenh.py /đường/dẫn/intro.mp4`; lưu intro ngoài git để tái sử dụng. Dựng hook riêng đúng chuẩn video/audio. Ghép thân phim đã duyệt bằng `python .claude/skills/hieuai-truyen-ma/engine/mo_dau_kenh.py intro.mp4 hook.mp4 than-phim.mp4 full.mp4 --question "Câu hỏi?"`. Kiểm bằng ffprobe + xem/nghe quanh hai điểm nối. Engine giữ H.264/AAC gốc bằng stream-copy, không mã hóa lại.
+- Sau xuất full, kiểm đủ intro 192 khung, câu hỏi, số khung của thân phim và không đứt lời. Chỉ giao bản full đã có mở đầu; không đưa video vào git.

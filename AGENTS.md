@@ -16,7 +16,7 @@ Nói tiếng Việt, **không rành kỹ thuật**: trả lời đơn giản, kh
 - **Kịch bản không được vi phạm quy định YouTube** – soát ngay lúc viết (`an-toan-youtube.md`), đạt mới gửi duyệt.
 - **Ý tưởng phải là của mình**: không lấy đề tài hay cốt của kênh khác.
 - Chọn truyện **ghê rợn**; được hư cấu phong tục cho truyện hay hơn. Đồ họa rợn ở cả nhân vật lẫn bối cảnh.
-- **Hook ngay mấy giây đầu.** Viết theo “Bảng giữ người nghe” (`viet-truyen.md`, mục 3).
+- **Mở đầu bắt buộc mọi tập:** intro định danh Truyện Ma – Vùng Núi 6,4 giây (đếm 3–2–1, không lời/tình tiết), tiếp theo **một câu hỏi dẫn truyện bằng giọng VieNeu**, rồi mới vào nội dung chính. Câu hỏi ngắn, gợi tò mò, không lộ lời giải. Xem `SK/references/intro-kenh.md` và engine `mo_dau_kenh.py`.
 - **Hình phải đúng chi tiết lời đang kể.** Cận cảnh người phải liền cổ, vai, thân.
 - Tay vẽ mềm: ống cong, bàn tay tròn mập ngón ngắn, không nét ngang ở khuỷu và cổ tay (`SK/engine/nhanvat.py`, `hinh.md`).
 - Giọng **VieNeu** (miễn phí); người kể giữ giọng “Thiện Minh”, chậm rãi, có cảm xúc.

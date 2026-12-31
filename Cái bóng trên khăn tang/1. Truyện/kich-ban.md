@@ -2,6 +2,10 @@
 
 > Kịch bản hư cấu. Thời lượng đích 35 phút, mốc cảnh là dự kiến (chưa thu giọng). Câu rào hiện 6 giây đầu, không đọc: Đây là tác phẩm hư cấu, sáng tác để giải trí. Nhân vật, sự việc và luật của cái bóng không có thật; phong tục chỉ làm bối cảnh.
 
+## Mở đầu kênh (trước mốc truyện 00:00)
+[INTRO] Truyện Ma – Vùng Núi, đếm 3–2–1, 6,4 giây; không lời kể.
+[HOOK CÂU HỎI | Thiện Minh] Nếu cái bóng trên vách đưa tay chạm vào khăn tang của bạn, liệu bạn có dám quay đầu lại?
+
 ## Phần 1 – Chiếc khăn có bóng (00:00–05:00)
 [NHẠC] im lặng
 [CẢNH 001 | 00:00] Đêm, gian nhà gỗ nhìn từ hiên. Nước lũ ngoài sân hắt ánh trăng, trong nhà chỉ một đèn dầu.
