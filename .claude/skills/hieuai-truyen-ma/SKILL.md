@@ -62,6 +62,7 @@ Theo `viet-truyen.md`: ý tưởng → dàn ý từng phút + bảng điềm + b
 Mỗi đoạn 1–5 phút là một thư mục `3. Dựng/doan-NN/` (`tm.py them` để thêm). Trong `doan.py` khai báo: lời → mốc → góc máy → danh sách cảnh → con ma → tiếng động. `tap.py` giữ vai và nhân vật dùng chung. Chép cách làm từ `templates/vi-du-mien-bac/` (30 giây, giếng làng; chép ra thư mục làm việc rồi chạy `nhap` để có giọng).
 
 ### 2b. Âm thanh theo kịch bản (bắt buộc trước khi dựng bất kỳ video nào, kể cả đoạn thử)
+Đọc thêm skill cùng cấp `../horror-sound-designer/SKILL.md` khi áp dụng phối âm V4.
 Luật người dùng đặt. Đọc hết kịch bản, liệt kê nhạc nền, tiếng nền và hiệu ứng cần có; **tìm nguồn mở hợp với kịch bản đó** cho từng mục; tìm không được thì dùng tiếng sẵn của skill. Làm theo `references/am-thanh.md`, mục “Tìm âm thanh theo kịch bản”.
 
 ### 3. Đoạn thử 30 giây bằng giọng nháp (miễn phí)

@@ -9,6 +9,7 @@ Nói tiếng Việt, **không rành kỹ thuật**: trả lời đơn giản, kh
 1. `.claude/skills/hieuai-truyen-ma/SKILL.md` – quy trình làm một tập. **Đây là hướng dẫn chính**, AI nào cũng làm theo (`SK` = thư mục này).
 2. `SK/references/so-tap.md` – tập đã làm, ý đã gợi (đọc trước khi gợi ý).
 3. File trong `SK/references/` theo việc đang làm (bảng trong `SKILL.md`). Trước khi dựng cả tập: `pitfalls.md`.
+4. Khi thiết kế/phối âm thanh, đọc thêm `.claude/skills/horror-sound-designer/SKILL.md` (V4, giữ hình và giọng).
 
 ## Luật người dùng đã đặt (bắt buộc)
 - Chỉ sinh và giao **1080p**, không làm bản 720p.

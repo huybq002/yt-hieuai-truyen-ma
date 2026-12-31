@@ -7,7 +7,8 @@ from pathlib import Path
 import numpy as np,soundfile as sf
 HERE=Path(__file__).resolve().parent; ROOT=HERE.parents[2]; SK=ROOT/'.claude/skills/hieuai-truyen-ma'
 sys.path[:0]=[str(SK/'scripts'),str(SK/'engine'),str(HERE)]
-from giong_vieneu import mo_hinh,cat_lang
+from giong_vieneu import cat_lang
+from mo_hinh_offline import mo_hinh
 from tap import VAI,DOC
 def doc(s):
     for a,b in DOC.items():s=re.sub(rf'(?<!\w){a}(?!\w)',b,s)

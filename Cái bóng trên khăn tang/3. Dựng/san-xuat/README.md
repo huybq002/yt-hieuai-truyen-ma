@@ -19,4 +19,7 @@ Bộ cài Linux tải Chromium lỗi HTTP 403. VieNeu và model đã cài/tải 
 - Đoạn 02: đã chuẩn bị 12 góc máy và minh họa cảnh 004–005 theo đúng lời đã duyệt; kiểm tra 7 hình cấu trúc đạo cụ, chưa có giọng đủ đoạn, chưa ASR, chưa dựng video. Bộ lời 42 đoạn giữ nguyên.
 - Renderer vẫn là fallback librsvg. Không tuyên bố đã đáp ứng kiểm ASR hay thu giọng cho 41 đoạn còn lại. Muốn tiếp tục cần môi trường VieNeu/ONNX an toàn hoặc tệp giọng VieNeu đã thu được từ máy người dùng.
 
-- Đã xuất và lưu bản kiểm đoạn 01 (VieNeu thật): 1920×1080, 30 FPS, 982 khung, 32,733 giây; AAC stereo 48 kHz, -14,0 LUFS, đỉnh -2,0 dBFS. MP4 không đưa vào git. Bản kiểm chưa ASR, chưa thay thế bản duyệt V3 hay bản hoàn chỉnh của tập.
+## V4 âm thanh và VieNeu offline (31/12/2026)
+Người dùng đã duyệt V4, giữ hình V3 và VieNeu, 1080p30. Đã tải riêng model, xác minh kernel network namespace chỉ có loopback và không có đường ra mạng; inference đọc giọng/dò chữ chỉ chạy qua chay_offline.sh với môi trường sạch. Kiểm thử 01: ASR KE 96,7%, LANH 100%; 02: KE 92,5%, HANH 90%, LANH 87,5% (một từ miền Nam lẹ/lẽ, cần nghe kiểm; chưa duyệt). Dùng bộ phối mới horror-sound-designer; Pedalboard 0.9.22 đã cài và thử trên stem 01, giọng vượt tổng lớp phụ ít nhất 16,5 dB ở 54 cửa sổ có lời. Không đổi nội dung hình V3; không tải nhạc từ bên ngoài. SuperCollider/Audacity chưa cài do máy không có quyền quản trị; bộ tổng hợp gốc là phương án offline đang dùng. Freesound thêm vào danh sách nguồn cần nghe/tải; tệp CC0 hiện có đã ghi nguồn.
+
+Không được coi checkpoint này là bản full, các đoạn chưa có đạo diễn vẫn chờ hoàn thiện; demo V3 đã chốt không bị sửa.

@@ -1,0 +1,12 @@
+# Nguồn CC0 cần nghe chọn (không khẳng định đã tải)
+- Vải: khenshom / 527698 https://freesound.org/people/khenshom/sounds/527698/
+- Vải cotton: khenshom / 481075 https://freesound.org/people/khenshom/sounds/481075/
+- Gỗ: IENBA / 607912 https://freesound.org/people/IENBA/sounds/607912/
+- Dế đêm: OwlStorm / 320145 https://freesound.org/people/OwlStorm/sounds/320145/ (Australia; dùng thận trọng cho miền Tây)
+- Mưa/dế: kamatvardhan / 638200 https://freesound.org/people/kamatvardhan/sounds/638200/
+- Lửa: RyanKingArt / 717579 https://freesound.org/people/RyanKingArt/sounds/717579/
+- Freesound FAQ: https://freesound.org/help/faq/
+- Sonniss: https://sonniss.com/gdc-bundle-license/ (không CC0; chỉ đồng bộ dự án, không phân phối SFX riêng).
+- Pedalboard: https://github.com/spotify/pedalboard (GPLv3 cho code).
+- SuperCollider: https://github.com/supercollider/supercollider (GPLv3 cho code).
+- FFmpeg: https://ffmpeg.org/ffmpeg-filters.html (loudnorm hai lượt).
