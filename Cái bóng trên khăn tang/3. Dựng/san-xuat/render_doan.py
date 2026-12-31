@@ -7,6 +7,9 @@ from concurrent.futures import ThreadPoolExecutor
 HERE=Path(__file__).resolve().parent; SK=HERE.parents[2]/'.claude/skills/hieuai-truyen-ma'
 d=Path(sys.argv[1]).resolve(); out=Path(sys.argv[2]).resolve()
 os.chdir(d);sys.path[:0]=[str(SK/'engine'),str(HERE),str(d)]
+# Approved 35-minute V4: real pauses and 30 source frames, no time-stretch of video.
+if '--preview' not in sys.argv and d.name.startswith('doan-') and int(d.name.split('-')[1])>=13:
+    subprocess.run([sys.executable,str(HERE/'nhip_v4.py'),str(d)],check=True)
 from moc import CAT,J
 from khung import khung
 from nen_tap import N
@@ -27,9 +30,13 @@ with tempfile.TemporaryDirectory(prefix='render-',dir=str(d/'ra')) as tmp:
     p=Path(tmp);ranges=[(i*count//jobs,(i+1)*count//jobs) for i in range(jobs)]
     def render(i):
         a,b=ranges[i]; q=p/str(i);q.mkdir()
-        for j,f in enumerate(range(a,b)):(q/f'{j:05d}.svg').write_text(svg(f/30))
         v=p/f'part{i}.mp4'
-        subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i',str(q/'%05d.svg'),'-vf','format=yuv420p','-c:v','libx264','-threads','1','-preset','fast','-crf','17','-frames:v',str(b-a),str(v)],check=True)
+        if os.environ.get('TM_RENDER_LEGACY')!='1':
+            from render_nhanh import render_range
+            render_range(a,b,v,NENS,khung)
+        else:
+            for j,f in enumerate(range(a,b)):(q/f'{j:05d}.svg').write_text(svg(f/30))
+            subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i',str(q/'%05d.svg'),'-vf','format=yuv420p','-c:v','libx264','-threads','1','-preset','fast','-crf','17','-frames:v',str(b-a),str(v)],check=True)
         print('XONG',i+1,'/',jobs,flush=True);return v
     with ThreadPoolExecutor(max_workers=jobs) as ex:vs=list(ex.map(render,range(jobs)))
     l=p/'concat.txt';l.write_text(''.join(f"file '{v}'\n" for v in vs))
