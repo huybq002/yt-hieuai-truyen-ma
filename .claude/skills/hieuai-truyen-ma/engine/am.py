@@ -90,8 +90,11 @@ elif dung(2,AMB,'lua'):
     lu=lp(nhieu_hong(N),260)*.016*(1+.5*np.sin(2*np.pi*tt*.7)); cr=Z((2,N)); t=0
     while t<TG: n=int(R.uniform(.004,.02)*SR); y=bp(R.standard_normal(n+200),1400,7000)[:n]*np.exp(-np.linspace(0,6,n)); dat_(cr,y*R.uniform(.02,.11),t,1,R.uniform(-.5,.3)); t+=R.exponential(.11)
     NEN+=(np.stack([lu,lu])+cr)*A_('lua')
-if dung(2,AMB,'mua'): NEN+=(np.stack([hp(nhieu_hong(N),1200),hp(nhieu_hong(N),1200)])*.017+np.stack([bp(nhieu_hong(N),200,700),bp(nhieu_hong(N),200,700)])*.010*(1+.5*np.sin(2*np.pi*tt*.17)))*A_('mua')
-if dung(2,AMB,'muato'): NEN+=(np.stack([hp(nhieu_hong(N),700),hp(nhieu_hong(N),700)])*.035+np.stack([lp(nhieu_hong(N),300)]*2)*.021*(1+.4*np.sin(2*np.pi*tt*.11)))*A_('muato')
+MUA_THU=thu('rain_cc0') if lay('AM_V4',False) else None
+if MUA_THU is not None and dung(2,AMB,'mua'): NEN+=vong(MUA_THU,.012)*A_('mua')
+elif dung(2,AMB,'mua'): NEN+=(np.stack([hp(nhieu_hong(N),1200),hp(nhieu_hong(N),1200)])*.017+np.stack([bp(nhieu_hong(N),200,700),bp(nhieu_hong(N),200,700)])*.010*(1+.5*np.sin(2*np.pi*tt*.17)))*A_('mua')
+if MUA_THU is not None and dung(2,AMB,'muato'): NEN+=vong(MUA_THU,.021)*A_('muato')
+elif dung(2,AMB,'muato'): NEN+=(np.stack([hp(nhieu_hong(N),700),hp(nhieu_hong(N),700)])*.035+np.stack([lp(nhieu_hong(N),300)]*2)*.021*(1+.4*np.sin(2*np.pi*tt*.11)))*A_('muato')
 if NEN_THU['gio'] is not None and dung(2,AMB,'gio'): NEN+=vong(NEN_THU['gio'],.012)*A_('gio')
 elif dung(2,AMB,'gio'):
     w=1+.6*np.sin(2*np.pi*tt*.09)+.4*np.sin(2*np.pi*tt*.23+1); NEN+=np.stack([bp(nhieu_hong(N),180,620),bp(nhieu_hong(N),220,700)])*.022*w.clip(.15)*A_('gio')

@@ -164,7 +164,7 @@ def get_cuts(M,no):
             cuts.append((t,goc(fn,(base+.10*k,*center),(base+.10*k+.06,*center),bg=bg),amb,music))
     return cuts
 def get_fx(M,no):
-    return [(row.split('|')[-1],min(M.tong-.1,M.DO[i]['bd']+.22),.045 if row.split('|')[-1]!='tram' else .09,(-.15 if i%2 else .15)) for i,row in enumerate(DATA[no]) if row.split('|')[-1]]
+    return [(row.split('|')[-1],min(M.tong-.1,M.DO[i]['bd']+.22),.045 if row.split('|')[-1]!='tram' else .09,(-.15 if i%2 else .15)) for i,row in enumerate(DATA[no]) if row.split('|')[-1] and row.split('|')[-1]!='rain_cc0']
 def get_ma(M,no):
     return []
 def bind(no):
