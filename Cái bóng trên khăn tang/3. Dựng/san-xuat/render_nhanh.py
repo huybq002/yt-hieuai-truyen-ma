@@ -1,4 +1,4 @@
-"""Librsvg/Cairo CPU compositor: raster nền tĩnh 2x, hình/FX/UI vector từng frame.
+"""Librsvg/Cairo CPU compositor: raster nền tĩnh 2x, hình/FX vector từng frame, cache UI đúng từng trạng thái.
 Giữ nguyên camera, SVG và nhịp 30FPS; lỗi thì dừng, không lặp ảnh hoặc nội suy.
 """
 import ctypes as C,math,re,subprocess
@@ -36,7 +36,7 @@ def draw(s,ctx,w=W,h=H):
     finally:unref(r)
 class Compositor:
     def __init__(self,nens):
-        self.nens=nens;self.bg={}
+        self.nens=nens;self.bg={};self.ui={};self.su=surface(0,W,H);self.ctx=context(self.su)
     def _bg(self,k):
         if k not in self.bg:
             defs,b=self.nens[k]
@@ -46,32 +46,41 @@ class Compositor:
             finally:destroy(ctx)
             self.bg[k]=su
         return self.bg[k]
-    def get(self,o):
+    def get(self,o,copy=True):
         if o.get('nen2') or o.get('phu'):raise RuntimeError('Chưa hỗ trợ nền phụ')
         defs,_=self.nens[o['bg']]
         cam=o['cam'].replace('px','').replace('deg','')
         nums=list(map(float,re.findall(r'-?\d+(?:\.\d+)?',cam)))
         if len(nums)!=6:raise ValueError(f'Camera không hợp lệ: {cam}')
         cx,cy,ang,z,tx,ty=nums
-        su=surface(0,W,H);ctx=context(su)
-        try:
-            # ARGB surface is opaque for video; same full-canvas background and camera.
-            set_rgb(ctx,0,0,0);paint(ctx)
-            save(ctx);trans(ctx,cx,cy);rot(ctx,math.radians(ang));scale(ctx,z,z);trans(ctx,tx,ty);scale(ctx,.5,.5);source(ctx,self._bg(o['bg']),0,0);paint(ctx);restore(ctx)
-            fg=HEADER+f'<defs>{defs}</defs><g transform="{cam}">{o["fg"]}</g>{o["tren"]}<rect width="1920" height="1080" fill="#000" opacity="{o["den"]}"/>{o["ui"]}</svg>'
-            draw(fg,ctx);flush(su)
-            if stride(su)!=W*4:raise RuntimeError('Sai stride Cairo')
-            return C.string_at(get(su),W*H*4)
-        finally:destroy(ctx);ds(su)
+        su=self.su;ctx=self.ctx
+        # ARGB surface is opaque for video; same full-canvas background and camera.
+        set_rgb(ctx,0,0,0);paint(ctx)
+        save(ctx);trans(ctx,cx,cy);rot(ctx,math.radians(ang));scale(ctx,z,z);trans(ctx,tx,ty);scale(ctx,.5,.5);source(ctx,self._bg(o['bg']),0,0);paint(ctx);restore(ctx)
+        fg=HEADER+f'<defs>{defs}</defs><g transform="{cam}">{o["fg"]}</g>{o["tren"]}<rect width="1920" height="1080" fill="#000" opacity="{o["den"]}"/></svg>'
+        draw(fg,ctx)
+        key=(o['bg'],o['ui'])
+        if key not in self.ui:
+            if len(self.ui)>=6:ds(self.ui.pop(next(iter(self.ui))))
+            u=surface(0,W,H);uc=context(u)
+            try:draw(HEADER+f'<defs>{defs}</defs>'+key[1]+'</svg>',uc)
+            except BaseException:ds(u);raise
+            finally:destroy(uc)
+            self.ui[key]=u
+        source(ctx,self.ui[key],0,0);paint(ctx);flush(su)
+        if stride(su)!=W*4:raise RuntimeError('Sai stride Cairo')
+        return C.string_at(get(su),W*H*4) if copy else memoryview((C.c_uint8*(W*H*4)).from_address(get(su))).cast("B")
     def close(self):
         for su in self.bg.values():ds(su)
         self.bg.clear()
+        for su in self.ui.values():ds(su)
+        self.ui.clear();destroy(self.ctx);ds(self.su)
 def render_range(a,b,v,nens,khung):
     # 30 independent source frames; raw BGRA and single encoder thread.
     comp=Compositor(nens)
     proc=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pixel_format','bgra','-video_size','1920x1080','-framerate','30','-i','-','-vf','format=yuv420p','-c:v','libx264','-threads','1','-preset','fast','-crf','17','-frames:v',str(b-a),str(v)],stdin=subprocess.PIPE)
     try:
-        for i in range(a,b):proc.stdin.write(comp.get(khung(i/30)))
+        for i in range(a,b):proc.stdin.write(comp.get(khung(i/30),copy=False))
         proc.stdin.close()
         if proc.wait()!=0:raise RuntimeError('FFmpeg lỗi')
     except BaseException:

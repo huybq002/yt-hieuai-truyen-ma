@@ -36,3 +36,6 @@ Không được coi checkpoint này là bản full, các đoạn chưa có đạ
 - `nhip_v4.py` thêm khoảng nghỉ 0,45 giây mỗi câu ở đoạn 13–42 và cân nhịp kể, phối lại toàn bộ stem đúng timeline để gần đích 35 phút; không kéo dài bằng nội suy hình hoặc sửa lời.
 - `ghep_v4.py` chỉ ghép đủ 42 video và PCM đúng 1600 mẫu mỗi khung, nối hình không mã hóa lại, master hai lượt một lần trên toàn tập (-14 LUFS, đích -2 dBTP). Thử trên 2 đoạn: 2207 khung, 73,567 giây, 30/1 FPS, -14,11 LUFS, -1,92 dBTP. Có chế độ test-count chỉ ghi tệp tên TEST. Không coi bản thử là bản full.
 - Kết quả đi tiếp trên production, chưa cập nhật main hoặc giao bản full.
+
+- Cập nhật tối ưu tiếp: cache lớp phụ đề/logo đúng trạng thái (6 cache tối đa mỗi worker); thử 180 khung, giảm thời gian 18%, sai khác tối đa 1/255. Tái sử dụng surface/raw buffer để tránh copy toàn khung; thử 90 khung, thêm khoảng 9% tốc độ, so sánh điểm ảnh khớp tuyệt đối; xuất thử 30 khung đạt đúng 1920×1080/30. `nhip_v4.py` có khóa tiến trình để chuẩn bị nhịp sớm song song không ghi đè timeline đang được render.
+- 15/42 video đã xong; phần phối có đủ 42/42. Dự kiến 35 phút 20 giây (chưa phải thời lượng thực cuối). Bản lưu checkpoint hình 01–15 chứa video và mốc, giọng gốc có checkpoint riêng. Vẫn cần nghe kiểm và ghép đủ.

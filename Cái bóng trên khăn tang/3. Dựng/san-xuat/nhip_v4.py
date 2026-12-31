@@ -1,12 +1,13 @@
 """Bổ sung nhịp nghỉ tự nhiên cho các đoạn chưa dựng, gần 35 phút.
 Không thay text, file giọng hay mốc từ ASR. Nạp lại timeline gốc và trộn đúng mốc mới.
 """
-import argparse,json,re,runpy,sys,os,subprocess
+import argparse,json,re,runpy,sys,os,subprocess,fcntl
 from pathlib import Path
 P=Path(__file__).resolve().parent;SK=P.parents[2]/'.claude/skills/hieuai-truyen-ma'
 def main():
     a=argparse.ArgumentParser();a.add_argument('segment',type=Path);a.add_argument('--gap',type=float,default=.45);o=a.parse_args()
     d=o.segment.resolve();os.chdir(d);sys.path[:0]=[str(SK/'engine'),str(P),str(d)]
+    lock=open(d/'ra/pace-v4.lock','a');fcntl.flock(lock,fcntl.LOCK_EX)
     stamp=d/'ra/pace-v4.json'
     if stamp.exists():
         j=json.loads(stamp.read_text())
