@@ -29,3 +29,10 @@ Không được coi checkpoint này là bản full, các đoạn chưa có đạ
 - Đã có bảng đạo diễn cho 42 đoạn, 458 dòng lời (mỗi dòng có bố cục nhân vật, đạo cụ, môi trường và cue; nhiều góc khi câu dài). Đoạn 01–03 đã dựng 1080p 30 FPS; 02 có một câu cần nghe kiểm. Đã thêm dựng tiếp có checkpoint và ghép full REVIEW; phần còn lại cần xem từng cảnh, sửa tay, render và kiểm audio. Không đánh dấu phim xong hay đã đạt V3 ở tất cả cảnh. Nền mưa V4 ưu tiên bản thu CC0 rain_cc0 (mở opt-in AM_V4 cho riêng tập).
 - Kết quả đoạn 03: 56,33 giây, 1690 khung 1920x1080/30, -13,98 LUFS và -1,65 dBTP; giọng kể 194 chữ/phút. Đoạn 02: 40,83 giây, 191 chữ/phút, cần nghe chữ lẹ/lẽ. Đoạn 01: 32,73 giây. Các bản giao từng đoạn là bản xem, master full chỉ một lần.
 - Dùng chay_offline.sh cho TTS/ASR, khôi phục đúng thư mục giong từ checkpoint, tiếp tục dò chữ và dựng qua dung_v4.sh, ghép chỉ khi đủ 42 video. Không đưa video lên main/git.
+
+## Checkpoint render V4 — tiếp tục 31/12/2026
+- Đã dò chữ offline toàn bộ 140/140 file vai; phần KE đạt ngưỡng 90% ở 42/42 đoạn; 44 file vai chưa đạt ngưỡng hoặc câu quá ngắn cần nghe kiểm. Bộ lời/giọng thật không đổi. 429 bố cục SVG đã qua kiểm tra cấu trúc, chưa duyệt hình/nghe toàn tập.
+- Render 13/42 video tại thời điểm cập nhật (606,133 giây, 1920×1080, 30/1 FPS; PCM khớp tuyệt đối từng mốc khung). Đoạn 14 đang chạy. `render_nhanh.py` lưu nền 2x và dựng lớp chuyển động độc lập ở mỗi frame, thử so với librsvg toàn khung sai khác rất nhỏ (MAE 0,063–0,194/255); `TM_RENDER_LEGACY=1` cho lựa chọn cũ. Không lặp frame từ 15 FPS.
+- `nhip_v4.py` thêm khoảng nghỉ 0,45 giây mỗi câu ở đoạn 13–42 và cân nhịp kể, phối lại toàn bộ stem đúng timeline để gần đích 35 phút; không kéo dài bằng nội suy hình hoặc sửa lời.
+- `ghep_v4.py` chỉ ghép đủ 42 video và PCM đúng 1600 mẫu mỗi khung, nối hình không mã hóa lại, master hai lượt một lần trên toàn tập (-14 LUFS, đích -2 dBTP). Thử trên 2 đoạn: 2207 khung, 73,567 giây, 30/1 FPS, -14,11 LUFS, -1,92 dBTP. Có chế độ test-count chỉ ghi tệp tên TEST. Không coi bản thử là bản full.
+- Kết quả đi tiếp trên production, chưa cập nhật main hoặc giao bản full.
