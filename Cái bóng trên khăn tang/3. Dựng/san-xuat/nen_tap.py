@@ -42,3 +42,24 @@ def rach_sang():
         b+=ln(f'M{x},{y} q{w/2:.1f},-{r.randint(0,6)} {w},0',c=r.choice(['#A4AB91','#718D86','#C3C4A0']),w=r.uniform(.8,2.4),e='opacity=".28"')
     return d,b
 N['rach_sang']=rach_sang
+def bep():
+    r=random.Random(118);d=D+lg('bep_wall',[(0,'#514C39'),(.5,'#7A694A'),(1,'#463E30')])+lg('bep_floor',[(0,'#5B4E37'),(1,'#352F29')])+lg('bep_window',[(0,'#A9AB88'),(1,'#6F846F')])
+    b=rect(0,0,1920,750,'url(#bep_wall)')+rect(0,750,1920,330,'url(#bep_floor)')
+    for i in range(29):
+        x=i*70;b+=ln(f'M{x},0 V750',c='#403C2B',w=4)
+        b+=ln(f'M{x+8},52 V700',c='#91815C',w=2,e='opacity=".5"')
+    for i in range(-4,13):b+=ln(f'M{960+i*110},750 L{960+i*275},1080',c='#302B22',w=3)
+    for y in (830,950):b+=ln(f'M0,{y} H1920',c='#3B3428',w=4)
+    b+=rect(1230,130,460,500,'#37352B','stroke="#211F1A" stroke-width="15"')+rect(1255,155,410,450,'url(#bep_window)')
+    for x in (1390,1524):b+=ln(f'M{x},155 V605',c='#4C4832',w=9)
+    b+=ln('M1255,380 H1665',c='#4C4832',w=9)
+    b+=p('M0,160 L1920,160 L1920,215 L0,215Z','#4B3D2A',6)
+    b+=rect(95,490,230,28,'#6D553B','stroke="#30271D" stroke-width="5"')
+    for x,y in [(130,450),(205,454),(285,462)]:b+=el(x,y,31,42,'#786A4A',3)
+    b+=rect(1090,665,740,27,'#69573A','stroke="#332D21" stroke-width="6"')
+    b+=rect(1145,692,27,160,'#4E3F2B')+rect(1740,692,27,160,'#4E3F2B')
+    for i in range(20): 
+        x=r.randrange(50,1870);y=r.randrange(260,710)
+        b+=ln(f'M{x},{y} l0,{r.randrange(15,70)}',c='#3D3529',w=1,e='opacity=".35"')
+    return d,b
+N['bep']=bep
