@@ -34,7 +34,7 @@ Máy phiên mới còn trống: chạy `bash SK/setup-linux.sh` (được phép 
 - Dựng hình: `PY=$HOME/.venvs/hieuai-truyen-ma/bin/python`, giọng đọc: `$HOME/.venvs/hieuai-truyen-ma-giong/bin/python`.
 - Môi trường mạng cần cho phép `huggingface.co` (và các máy chủ tải file của nó) để lấy mô hình giọng, dò chữ.
 - Máy không có giọng nháp `nhap` (chỉ ra tiếng ngân): đoạn thử dùng luôn giọng VieNeu (miễn phí).
-- Video, nền (`3. Dựng/nen/`) và `ra/` không lưu trong git. Phiên mới dựng lại một tập: `tm.py dung-het "<tập>"` → `tm.py ghep "<tập>"` → `tm.py gui "<tập>"`. Giọng đã nằm trong git nên không phải đọc lại.
+- Video tập, nền (`3. Dựng/nen/`) và `ra/` không lưu trong git. Ngoại lệ: file intro kênh đã duyệt trong `assets/intro/` phải giữ trong git. Phiên mới dựng lại một tập: `tm.py dung-het "<tập>"` → `tm.py ghep "<tập>"` → `tm.py gui "<tập>"`. Giọng đã nằm trong git nên không phải đọc lại.
 - Tập mẫu đầy đủ nhất để chép cách làm: `Nắm cơm sau lễ bỏ mả/3. Dựng/` (đạo diễn góc máy `dao_dien.py`, cảnh `canh_bang.py`, đạo cụ `hinh_tap.py`, nền riêng `nen_tap.py`, ảnh bìa `anh_bia.py`, tiếng CC0 `am-thanh/`).
 
 ## Hai chế độ
@@ -108,5 +108,5 @@ Trạng thái video nằm trong `STATE.md` ở thư mục dự án video: giai �
 
 ## Mở đầu chuẩn kênh (bắt buộc từ 31/12/2026)
 - Khi viết: đặt một câu hỏi dẫn truyện độc lập trước câu kể đầu tiên, không tiết lộ đáp án.
-- Khi dựng: intro kênh 6,4 giây (đếm 3–2–1, tên Truyện Ma – Vùng Núi), hook hỏi bằng VieNeu cùng giọng kể, rồi vào truyện. Không gộp lời kể vào intro.
+- Khi dựng: bắt buộc dùng chính `assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4`, không dựng lại hay lấy intro từng tập; engine tự chèn và kiểm SHA-256. Intro kênh 6,4 giây (đếm 3–2–1, tên Truyện Ma – Vùng Núi), hook hỏi bằng VieNeu cùng giọng kể, rồi vào truyện. Không gộp lời kể vào intro.
 - Dùng `references/intro-kenh.md` và `engine/mo_dau_kenh.py` khi xuất bản full; kiểm tổng khung, phụ đề, mốc chương; không chèn lần thứ hai.

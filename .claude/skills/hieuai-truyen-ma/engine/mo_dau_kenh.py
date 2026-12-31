@@ -1,8 +1,19 @@
 """Quy chuẩn mở đầu bắt buộc: intro 6,4s -> câu hỏi -> truyện. Không mã hóa lại thân phim."""
-import argparse,json,subprocess,tempfile
+import argparse,hashlib,json,subprocess,tempfile
 from pathlib import Path
 from fractions import Fraction
 FPS=30
+INTRO_PATH=Path(__file__).resolve().parents[1]/'assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4'
+INTRO_SHA256='606d7fca6891350a981a073d00eb732496a2801f693c91ad69eb22c9fc805ec6'
+def require_intro(path=INTRO_PATH):
+    path=Path(path)
+    if not path.is_file():
+        raise ValueError(f'Thiếu intro chuẩn trong repo: {path}. Lấy lại file từ Git, không tự dựng bản thay thế.')
+    if hashlib.sha256(path.read_bytes()).hexdigest()!=INTRO_SHA256:
+        raise ValueError(f'Intro không đúng bản đã chốt: {path}. Lấy lại file chuẩn từ Git.')
+    if video_info(path)!=192:
+        raise ValueError('Intro chuẩn phải đúng 192 khung ở 30 FPS')
+    return path.resolve()
 def run(*args): subprocess.run(args,check=True)
 def video_info(path):
     streams=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(path)]))['streams']
@@ -20,7 +31,7 @@ def fileline(p):
     return "file '"+str(p).replace("'", "'\\''")+"'\n"
 def assemble(intro,hook,body,output,question):
     validate_question(question)
-    paths=[Path(x).resolve() for x in (intro,hook,body)]
+    paths=[require_intro(intro),Path(hook).resolve(),Path(body).resolve()]
     output=Path(output).resolve()
     if output in paths:raise ValueError('Không ghi đè video nguồn')
     n=[video_info(x) for x in paths]

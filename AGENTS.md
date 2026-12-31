@@ -15,7 +15,7 @@ Nói tiếng Việt, **không rành kỹ thuật**: trả lời đơn giản, kh
 - **Kịch bản không được vi phạm quy định YouTube** – soát ngay lúc viết (`an-toan-youtube.md`), đạt mới gửi duyệt.
 - **Ý tưởng phải là của mình**: không lấy đề tài hay cốt của kênh khác.
 - Chọn truyện **ghê rợn**; được hư cấu phong tục cho truyện hay hơn. Đồ họa rợn ở cả nhân vật lẫn bối cảnh.
-- **Mở đầu bắt buộc mọi tập:** intro định danh Truyện Ma – Vùng Núi 6,4 giây (đếm 3–2–1, không lời/tình tiết), tiếp theo **một câu hỏi dẫn truyện bằng giọng VieNeu**, rồi mới vào nội dung chính. Câu hỏi ngắn, gợi tò mò, không lộ lời giải. Xem `SK/references/intro-kenh.md` và engine `mo_dau_kenh.py`.
+- **Mở đầu bắt buộc mọi tập:** dùng nguyên file `SK/assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4` đã duyệt (engine kiểm SHA-256, tự chèn một lần; không tự render hoặc thay bằng intro khác). Intro định danh Truyện Ma – Vùng Núi 6,4 giây (đếm 3–2–1, không lời/tình tiết), tiếp theo **một câu hỏi dẫn truyện bằng giọng VieNeu**, rồi mới vào nội dung chính. Câu hỏi ngắn, gợi tò mò, không lộ lời giải. Xem `SK/references/intro-kenh.md` và engine `mo_dau_kenh.py`.
 - **Hình phải đúng chi tiết lời đang kể.** Cận cảnh người phải liền cổ, vai, thân.
 - Tay vẽ mềm: ống cong, bàn tay tròn mập ngón ngắn, không nét ngang ở khuỷu và cổ tay (`SK/engine/nhanvat.py`, `hinh.md`).
 - Giọng **VieNeu** (miễn phí); người kể giữ giọng “Thiện Minh”, chậm rãi, có cảm xúc.
@@ -41,7 +41,7 @@ Sau khi cài trên Linux:
 - `TM=.claude/skills/hieuai-truyen-ma/scripts/tm.py`
 
 ## Dựng lại một tập đã làm
-Video không lưu trong git; giọng, hình, tiếng thì có. Tại gốc repo:
+Video tập không lưu trong git; giọng, hình, tiếng thì có. Ngoại lệ duy nhất: intro cố định đã duyệt được lưu trong repo để dùng lại. Tại gốc repo:
 
 ```bash
 $PY $TM dung-het "Người gõ cửa xin ngải"   # vẽ nền rồi dựng mọi đoạn; chạy nền, khoảng 2–5 phút máy cho 1 phút phim

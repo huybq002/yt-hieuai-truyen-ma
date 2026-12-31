@@ -101,16 +101,15 @@ def main():
         if not D: sys.exit('Không có đoạn truyện để ghép')
         md=g+'/3. Dựng/mo-dau'
         if l=='ghep':
-            qpath=md+'/question.txt'; hook=md+'/hook.mp4'; intro=md+'/intro.mp4'
+            qpath=md+'/question.txt'; hook=md+'/hook.mp4'
             if not os.path.isfile(qpath) or not os.path.isfile(hook):
                 sys.exit('Thiếu câu hỏi mở đầu: chuẩn bị mo-dau/question.txt và mo-dau/hook.mp4 bằng VieNeu, theo references/intro-kenh.md.')
             question=open(qpath,encoding='utf8').read().strip()
             sys.path.insert(0,EN)
-            from mo_dau_kenh import validate_question,video_info
+            from mo_dau_kenh import validate_question,video_info,require_intro
             validate_question(question)
             if not 90<=video_info(hook)<=450: sys.exit('Cảnh câu hỏi phải dài 3–15 giây')
-            if not os.path.isfile(intro): ch([PY,HERE+'/intro_kenh.py',intro])
-            if video_info(intro)!=192: sys.exit('Intro không đúng 6,4 giây / 192 khung')
+            intro=require_intro()  # luôn dùng chính file intro đã duyệt trong Git, không render lại
         import numpy as np; from scipy.io import wavfile
         w=[];ds=[]
         for d in D:
