@@ -33,3 +33,8 @@
 Ảnh so với video mẫu chỉ để xem riêng, không đăng, không đưa vào skill.
 
 - Lời kể không tự chỏi nhau: “câu dối đầu tiên”, “lần thứ hai”, “chưa bao giờ”, số ngày đêm còn lại. `soat-truyen` liệt kê các câu có chữ ấy, phải đọc lại. (Tập 8 lọt lỗi này.)
+
+**Mở đầu kênh**
+- [ ] Intro đếm 3–2–1, tên Truyện Ma – Vùng Núi, không lời kể, không tình tiết; đúng 192 khung.
+- [ ] Câu hỏi dẫn truyện do VieNeu đọc, hình và phụ đề đúng lời, không trả lời ngay hay spoil; rồi mới vào nội dung gốc.
+- [ ] Không cắt lời, không mất cảnh, không lặp intro; mốc chương/phụ đề rời cộng đúng thời lượng intro + câu hỏi.

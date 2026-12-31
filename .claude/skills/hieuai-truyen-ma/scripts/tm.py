@@ -14,7 +14,8 @@
   dung <đoạn> [số luồng]           dựng trọn đoạn + tự soi
   soi  <đoạn>                      tự soi lại
   dung-het <thư mục tập>           vẽ nền rồi dựng lần lượt mọi đoạn (đoạn chưa đổi thì giữ); chạy lại được
-  ghep <thư mục tập>               ghép mọi đoạn thành video hoàn chỉnh, chỉnh âm lượng một lần
+  ghep <thư mục tập>               xuất full bắt buộc intro + câu hỏi + truyện
+  ghep-than <thư mục tập>          bản kiểm thân phim chưa intro/hook (không dùng đăng)
   gui  <thư mục tập> [MB=380]      nén bản 1080p cho vừa mức gửi trong app (mặc định 380 MB)
   kho                              in danh sách nhân vật, nền, tiếng động đang có"""
 import sys,os,subprocess,json,re,glob,shutil,unicodedata
@@ -95,15 +96,33 @@ def main():
         if os.path.exists(d): sys.exit('Đã có: '+d)
         os.makedirs(d); shutil.copy(SK+'/templates/tap-trong/doan-01/doan.py',d); return print(d)
     if l=='nen' and a[0]=='-': return py('nen',*a[1:])
-    if l=='ghep':
+    if l in ('ghep','ghep-than'):
         g=os.path.abspath(a[0]); D=sorted(glob.glob(g+'/3. Dựng/doan-*')); T=g+'/3. Dựng/_ghep'; os.makedirs(T,exist_ok=True); nh=False
+        if not D: sys.exit('Không có đoạn truyện để ghép')
+        md=g+'/3. Dựng/mo-dau'
+        if l=='ghep':
+            qpath=md+'/question.txt'; hook=md+'/hook.mp4'; intro=md+'/intro.mp4'
+            if not os.path.isfile(qpath) or not os.path.isfile(hook):
+                sys.exit('Thiếu câu hỏi mở đầu: chuẩn bị mo-dau/question.txt và mo-dau/hook.mp4 bằng VieNeu, theo references/intro-kenh.md.')
+            question=open(qpath,encoding='utf8').read().strip()
+            sys.path.insert(0,EN)
+            from mo_dau_kenh import validate_question,video_info
+            validate_question(question)
+            if not 90<=video_info(hook)<=450: sys.exit('Cảnh câu hỏi phải dài 3–15 giây')
+            if not os.path.isfile(intro): ch([PY,HERE+'/intro_kenh.py',intro])
+            if video_info(intro)!=192: sys.exit('Intro không đúng 6,4 giây / 192 khung')
         import numpy as np; from scipy.io import wavfile
         w=[];ds=[]
         for d in D:
             if not os.path.exists(d+'/ra/hinh.mp4'): sys.exit('Chưa dựng: '+d)
             n=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',d+'/ra/hinh.mp4'],capture_output=True,text=True).stdout.strip().strip(',')); x=wavfile.read(d+'/ra/mix.wav')[1]; m=n*1600; x=np.pad(x,((0,max(0,m-len(x))),(0,0)))[:m]; w.append(x); ds.append("file '"+(d+'/ra/hinh.mp4').replace('\\','/').replace("'","'\\''")+"'"); nh|=json.load(open(d+'/ra/dong.json'))['nhap']
         open(T+'/ds.txt','w',newline='\n').write('\n'.join(ds)); wavfile.write(T+'/mix.wav',48000,np.concatenate(w)); master(T+'/mix.wav',T+'/chot.wav'); ch(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',T+'/ds.txt','-c','copy',T+'/hinh.mp4'])
-        ra=f'{g}/2. Video/{os.path.basename(g)}'+(' (giọng nháp)' if nh else '')+'.mp4'; ghep1(T+'/hinh.mp4',T+'/chot.wav',ra); shutil.rmtree(T); return print(len(D),'đoạn →',ra)
+        ra=f'{g}/2. Video/{os.path.basename(g)}'+(' (giọng nháp)' if nh else '')+(' (chưa intro)' if l=='ghep-than' else '')+'.mp4'
+        if l=='ghep-than': ghep1(T+'/hinh.mp4',T+'/chot.wav',ra)
+        else:
+            body=T+'/than.mp4'; ghep1(T+'/hinh.mp4',T+'/chot.wav',body)
+            py('mo_dau_kenh',intro,hook,body,ra,'--question',question)
+        shutil.rmtree(T); return print(len(D),'đoạn →',ra)
     if l=='dung-het':
         g=os.path.abspath(a[0])+'/3. Dựng'; D=sorted(glob.glob(glob.escape(g)+'/doan-*')); loi=[]
         if not D: sys.exit('Không có đoạn nào trong '+g)

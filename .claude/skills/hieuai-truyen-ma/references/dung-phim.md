@@ -68,3 +68,6 @@ Mở đoạn bằng tối dần sáng mất ~0,9 giây: cảnh đầu nên dài 
 
 ## Chuẩn chuyển động (người dùng yêu cầu 30/12/2026)
 Bản 1080p phải render chuyển động thật 30 FPS (30 mẫu thời gian riêng mỗi giây), không vẽ 15 FPS rồi lặp khung. Mỗi cảnh có chuyển động chính đúng lời kể và chuyển động phụ tự nhiên; ưu tiên nền nhiều chi tiết, ánh sáng có chiều sâu và cận cảnh vật quan trọng.
+
+## Mở đầu mọi tập
+Intro định danh 6,4 giây → câu hỏi dẫn truyện (giọng VieNeu, phụ đề khớp câu hỏi, hình liên quan) → cảnh/lời kể đầu tiên nguyên vẹn. Bắt buộc xuất phim qua kiểm tra `engine/mo_dau_kenh.py`; xem `intro-kenh.md`.
