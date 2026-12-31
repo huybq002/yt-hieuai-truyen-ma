@@ -16,3 +16,5 @@
 - Đã xuất và lưu bản kiểm đoạn 01 (VieNeu thật): 1920×1080, 30 FPS, 982 khung, 32,733 giây; AAC stereo 48 kHz, -14,0 LUFS, đỉnh -2,0 dBFS. MP4 không đưa vào git. Bản kiểm chưa ASR, chưa thay thế bản duyệt V3 hay bản hoàn chỉnh của tập.
 
 - 31/12/2026: người dùng yêu cầu intro chung kênh Truyện Ma – Vùng Núi, đếm ngược 3–2–1 trước lời kể, sau intro mở bằng một câu hỏi dẫn truyện theo đúng tình tiết. Intro gốc 6,4 giây, giọng hook VieNeu Thiện Minh đã thu offline; thêm engine nối mở đầu không mã hóa lại thân phim.
+
+- 31/12/2026: đã dựng đủ 42 đoạn V4 với giọng VieNeu, nối intro 192 khung + câu hỏi 196 khung + thân phim 63.808 khung, tổng 64.196 khung / 35:39,87, 1920×1080 30 FPS. Đã kiểm toàn bộ 63.808 gói H.264 thân phim khớp bản V4 gốc; ghép stream-copy, kiểm giải mã hai điểm nối. Giọng hỏi Thiện Minh, thu offline đã xác minh, giảm nhịp 0,75, phụ đề đúng câu hỏi. Bản REVIEW chờ người dùng xem/nghe. Video không lưu git.
