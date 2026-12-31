@@ -39,3 +39,8 @@ Không được coi checkpoint này là bản full, các đoạn chưa có đạ
 
 - Cập nhật tối ưu tiếp: cache lớp phụ đề/logo đúng trạng thái (6 cache tối đa mỗi worker); thử 180 khung, giảm thời gian 18%, sai khác tối đa 1/255. Tái sử dụng surface/raw buffer để tránh copy toàn khung; thử 90 khung, thêm khoảng 9% tốc độ, so sánh điểm ảnh khớp tuyệt đối; xuất thử 30 khung đạt đúng 1920×1080/30. `nhip_v4.py` có khóa tiến trình để chuẩn bị nhịp sớm song song không ghi đè timeline đang được render.
 - 15/42 video đã xong; phần phối có đủ 42/42. Dự kiến 35 phút 20 giây (chưa phải thời lượng thực cuối). Bản lưu checkpoint hình 01–15 chứa video và mốc, giọng gốc có checkpoint riêng. Vẫn cần nghe kiểm và ghép đủ.
+
+## Master toàn tập — 31/12/2026
+- Tất cả 42 timeline/PCM đã khóa: 63.808 khung, 2.126,933 giây (35:26,93); mỗi khung 1.600 mẫu stereo 48 kHz. `master_v4.py` chuẩn hóa 42 đoạn một lần, tạo AAC 192 kbit/s với metadata SHA của từng PCM và audio. Kiểm tra đã đạt -14,03 LUFS / -1,93 dBTP. `ghep_v4.py` dùng file master đã xác minh, nếu thiếu/sai SHA thì phối lại từ PCM; không mã hóa lại hình.
+- `render_sprite.py` dùng cache lớp SVG nhân vật ở 2x, giữ đúng thời gian camera, tọa độ, mắt/miệng, hiệu ứng và mọi khung 30 FPS. Kiểm thử 120 mẫu giảm thời gian CPU 44% (30,69→17,01 giây); thử thêm cảnh 22,31,40 có MAE 0,018–0,069/255, RMSE dưới 0,62; xuất thử 30 khung 1080p đúng 30/1. Có `TM_RENDER_SPRITES=0` để dùng compositor trước, `TM_RENDER_LEGACY=1` cho SVG toàn khung.
+- Tại thời điểm lưu đã xuất 22/42 đoạn, chưa phải video full. Không đăng tải tự động; giữ REVIEW tới khi duyệt kỹ 44 file lời thoại cần nghe kiểm.

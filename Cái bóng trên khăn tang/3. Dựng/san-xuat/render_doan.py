@@ -32,7 +32,10 @@ with tempfile.TemporaryDirectory(prefix='render-',dir=str(d/'ra')) as tmp:
         a,b=ranges[i]; q=p/str(i);q.mkdir()
         v=p/f'part{i}.mp4'
         if os.environ.get('TM_RENDER_LEGACY')!='1':
-            from render_nhanh import render_range
+            if os.environ.get('TM_RENDER_SPRITES')=='0':
+                from render_nhanh import render_range
+            else:
+                from render_sprite import render_range
             render_range(a,b,v,NENS,khung)
         else:
             for j,f in enumerate(range(a,b)):(q/f'{j:05d}.svg').write_text(svg(f/30))
