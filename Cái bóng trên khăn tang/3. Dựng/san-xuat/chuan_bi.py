@@ -56,8 +56,11 @@ def main():
         lines=cau(flat)
         if i==1:
             lines=[(v,w.replace('đứng yên như tượng. Cái','đứng yên như tượng.|Cái').replace('bàn tay đó. Không','bàn tay đó.|Không'),g) for v,w,g in lines]
+        if i==2:
+            lines=[(v,w.replace('gạo. Bờ','gạo.|Bờ').replace('tôi. Rồi chị','tôi.|Rồi chị').replace('ngoại. Mỗi','ngoại.|Mỗi').replace('giỏ. Chị','giỏ.|Chị'),g) for v,w,g in lines]
         out='"""Lời theo kịch bản đã duyệt; cảnh theo manifest. CHƯA DỰNG."""\nLOI = '+repr(lines)+'\nMO_DEN=False; TAT_DEN=False; DUOI=.6\n'
         if i==1:out+='from mo_dau import canh,tieng,ma,chu_man,AMB_THEM\n'
+        if i==2:out+='from hoi_tuong import canh,tieng,ma\n'
         f=d/'doan.py'
         if not (d/'giong').exists():f.write_text(out,encoding='utf8')
         elif f.read_text()!=out:raise SystemExit(f'Đã có giọng: không đổi lời {d}')

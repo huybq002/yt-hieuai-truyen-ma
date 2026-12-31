@@ -10,3 +10,7 @@
 - Demo V3: dựng lại đoạn 01 theo cấu trúc Người gõ cửa xin ngải và engine tại 9bf9b50. 12 góc máy, tay bóng dài liền khối, bố cục nhân vật/khăn tang rõ, tiêu đề Truyện Ma, cue hình và SFX theo cụm lời. Giọng Sound nháp cũ và mốc chữ ước lượng; VieNeu/ASR/Chromium chưa chạy ở môi trường demo. Chờ duyệt demo rồi mới sản xuất toàn tập.
 
 - 30/12/2026: **Người dùng chốt V3**; yêu cầu dựng trọn tập ~35 phút, VieNeu, 1080p 30 FPS. Giai đoạn chuyển sang Dựng. 42 đoạn được chuẩn bị trong `3. Dựng/san-xuat`, 125 cảnh/458 dòng nguyên văn; VieNeu 3.9.0 đã tạo giọng thật đoạn 01 (Thiện Minh + Mỹ Duyên), 9 preset đã xác minh; chưa ASR. Khởi động bộ thu các đoạn còn lại bị bảo mật chặn do kết nối telemetry Microsoft ngoài dự kiến. Chromium tải lỗi 403. Chờ môi trường VieNeu/ONNX chặn telemetry được xác nhận an toàn rồi mới tiếp tục. Không thay Sound, không tuyên bố đã dựng cả tập.
+
+- 31/12/2026: phục hồi checkpoint từ GitHub; máy phiên mới không còn model VieNeu. Giữ nguyên giọng thật đoạn 01, điều chỉnh nhịp kể 193 chữ/phút, 14 góc máy; phối lại theo từng nửa giây, min 15,8 dB. Mốc chữ sơ bộ chưa ASR. Chuẩn bị hình đoạn 02 (12 góc), chưa thu giọng và chưa xuất video đoạn 02. Không thay Sound; chưa dựng toàn tập.
+
+- Đã xuất và lưu bản kiểm đoạn 01 (VieNeu thật): 1920×1080, 30 FPS, 982 khung, 32,733 giây; AAC stereo 48 kHz, -14,0 LUFS, đỉnh -2,0 dBFS. MP4 không đưa vào git. Bản kiểm chưa ASR, chưa thay thế bản duyệt V3 hay bản hoàn chỉnh của tập.

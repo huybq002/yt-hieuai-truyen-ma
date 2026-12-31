@@ -1,6 +1,6 @@
 """Preset lấy từ danh sách VieNeu-TTS v3 Turbo, giữ người kể của repo."""
 VAI={
- 'KE':dict(ten=None,giong='Thiện Minh',nhip=.82,kg='ke'),
+ 'KE':dict(ten=None,giong='Thiện Minh',nhip=.74,kg='ke'),
  'LANH':dict(ten='TƯ LÀNH',giong='Mỹ Duyên',nhip=1.0,kg='phong'),
  'HANH':dict(ten='CHỊ HAI HẠNH',giong='Thục Đoan',nhip=1.0,kg='phong'),
  'DUOC':dict(ten='ANH HAI ĐƯỢC',giong='Đức Trí',nhip=1.0,kg='phong'),

@@ -46,3 +46,11 @@ Mốc thời gian 35 phút là ước tính, cần điều chỉnh sau khi tạo
 - [ ] Ghép, kiểm 1080p 30 FPS, âm lượng, bộ đăng YouTube và ảnh bìa.
 
 Checkpoint riêng trong `3. Dựng/san-xuat`; demo V3 không thay đổi. Chưa có bản video toàn tập. Cần tiếp tục trên môi trường VieNeu/ONNX được xác nhận an toàn, chặn telemetry; chưa thay giọng hoặc phát hành video.
+
+## 31/12/2026 — Tiếp tục từ checkpoint
+- [x] Phục hồi hai tệp giọng VieNeu đoạn 01; không đọc thay giọng.
+- [x] Chỉnh nhịp kể 193 chữ/phút, 14 góc máy, xây nền ban ngày và phối âm theo cửa sổ 0,5 giây.
+- [x] Chuẩn bị 12 góc máy theo lời đoạn 02, xem 7 ảnh thử các đạo cụ.
+- [ ] ASR và nghe/duyệt đoạn 01; thu đủ 41 đoạn còn lại, dựng và soi theo repo.
+
+- Đã xuất và lưu bản kiểm đoạn 01 (VieNeu thật): 1920×1080, 30 FPS, 982 khung, 32,733 giây; AAC stereo 48 kHz, -14,0 LUFS, đỉnh -2,0 dBFS. MP4 không đưa vào git. Bản kiểm chưa ASR, chưa thay thế bản duyệt V3 hay bản hoàn chỉnh của tập.
