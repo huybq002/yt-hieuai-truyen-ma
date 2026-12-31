@@ -101,7 +101,7 @@ def scene(mode,roles,props,role,idx):
         if mode=='macro':
             for k,pp in enumerate(props):
                 x=(1000 if pp=='needle' else 915) if 'needle' in props and any(p.startswith('cloth') for p in props) else 960+(k-(len(props)-1)/2)*500;q+=table(960,845,1.85) if k==0 else ''
-                q+=prop(pp,x,600 if pp=='cloth0' or pp.startswith('cloth') else 675,2.1 if len(props)>1 else 3.1,t)
+                q+=prop(pp,x,515 if pp.startswith('cloth') else 630,1.9 if len(props)>1 else 2.65,t)
             return q
         if mode=='face' and roles:return head(V[roles[0]],960,300,2.75,t,role==roles[0])
         if mode=='river':
@@ -125,6 +125,7 @@ def scene(mode,roles,props,role,idx):
             if mode in ('ghost','ghostfade','fireghost'):
                 q+=f'<g opacity="{1-u*.91 if mode=='ghostfade' else .98:.2f}">'+entity(t,1310,810,1.07,bend=.2+.6*u,reach=.3+.6*u,stretch=False)+'</g>'
         if mode in ('sew','group','coffin') and props and 'coffin' not in props:q+=table(960,760,.85)
+        if mode=='kneel' and any(p in ('cup','kettle','envelope') for p in props):q+=table(960,805,.75)
         for k,v in enumerate(roles):
             x=960+(k-(len(roles)-1)/2)*min(420,1390/max(1,len(roles)-1))
             if mode=='door':x+=110*(u-.5)
@@ -133,7 +134,7 @@ def scene(mode,roles,props,role,idx):
             extra={'bieu':'buon','tang':v not in ('MA','DI','SAU','TIA'),'liec':4 if k==0 else -4}
             if mode in ('sew','kneel','bed','wash'):extra['dang']='quy'
             if mode.startswith('old'):extra['tang']=False
-            if mode in ('sew','pair') and props and len(roles)<=2:
+            if mode in ('sew','pair','kneel','wash') and props and len(roles)<=2:
                 extra['voi_phai' if k==0 else 'voi_trai']=(960+(k-(len(roles)-1)/2)*75,720)
             q+=nguoi(('lanh_gia' if v=='LANH' else 'hanh_gia' if v=='HANH' else V[v]) if mode.startswith('old') else V[v],x,y,z,t,v if role==v else None,**extra)
         for k,pp in enumerate(props):
