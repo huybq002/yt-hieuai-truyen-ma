@@ -1,6 +1,6 @@
 ---
 name: hieuai-truyen-ma
-description: HieuAI Truyện Ma – làm trọn một tập truyện ma hoạt hình 2D cho YouTube (ngang 16:9, 1–50 phút) chỉ từ loại ma + vùng miền + tình cảm muốn kể. Gồm tìm ý tưởng chưa làm, viết dàn ý và kịch bản ngôi "tôi" có phong tục kiểm chứng và điềm báo gieo–trả, bộ nhân vật đầu to viền đen và bối cảnh vẽ sẵn (miền Tây mùa nước nổi, làng quê Bắc Bộ), giọng ancavn.com đã chốt cho từng vai, phụ đề, nhịp cắt cảnh, mặt ma hiện đúng chữ, nhạc và tiếng động tự tổng hợp, −14 LUFS, dựng từng đoạn, tự soi. Dùng skill này MỖI KHI người dùng nhắc truyện ma, ma da, ma trơi, ma xó, bùa yêu, thần trùng, oan hồn, chuyện tâm linh dân gian, hoặc nói "tập mới", "tập sau", "viết tiếp phần sau", "gợi ý ý tưởng truyện" trong thư mục truyện ma – kể cả khi không gọi tên skill. KHÔNG dùng cho video giải thích sức khoẻ (hieuai-body-explainer) hay pixel art.
+description: HieuAI Truyện Ma – làm trọn một tập truyện ma hoạt hình 2D cho YouTube (ngang 16:9, 1–50 phút) chỉ từ loại ma + vùng miền + tình cảm muốn kể. Gồm tìm ý tưởng chưa làm, viết dàn ý và kịch bản ngôi "tôi" có phong tục kiểm chứng và điềm báo gieo–trả, bộ nhân vật đầu to viền đen và bối cảnh vẽ sẵn (miền Tây mùa nước nổi, làng quê Bắc Bộ), giọng VoxCPM2 offline đã chốt cho từng vai, phụ đề, nhịp cắt cảnh, mặt ma hiện đúng chữ, nhạc và tiếng động tự tổng hợp, −14 LUFS, dựng từng đoạn, tự soi. Dùng skill này MỖI KHI người dùng nhắc truyện ma, ma da, ma trơi, ma xó, bùa yêu, thần trùng, oan hồn, chuyện tâm linh dân gian, hoặc nói "tập mới", "tập sau", "viết tiếp phần sau", "gợi ý ý tưởng truyện" trong thư mục truyện ma – kể cả khi không gọi tên skill. KHÔNG dùng cho video giải thích sức khoẻ (hieuai-body-explainer) hay pixel art.
 ---
 
 # HieuAI Truyện Ma
@@ -21,7 +21,7 @@ Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: 
 | Tập đã làm, ý đã gợi, điều phải tránh trùng | `references/so-tap.md` (đọc trước khi gợi ý, ghi lại sau khi chọn) |
 | Nhân vật, nền, màu, ánh sáng; vẽ thêm người/cảnh | `references/hinh.md` + xem `assets/nhan-vat/*.png`, `assets/bang-nen.png` |
 | Góc máy, hiệu ứng, nhịp cắt, mặt ma, phụ đề | `references/dung-phim.md` |
-| Giọng từng vai, tạo giọng trên ancavn, credit | `references/giong-ancavn.md` |
+| Giọng VoxCPM2, nhân bản, QA, quyền sử dụng | `references/giong-voxcpm2.md` (VieNeu/ancavn chỉ dự phòng) |
 | Nhạc, tiếng động, âm lượng | `references/am-thanh.md` |
 | Soi lỗi trước khi giao | `references/tu-kiem.md` |
 | Rợn mà vẫn đúng quy định YouTube (đọc khi **viết kịch bản**, vẽ, đăng; kịch bản phải soát đạt mới gửi duyệt) | `references/an-toan-youtube.md` |
@@ -33,7 +33,7 @@ Thiếu Python/Playwright: nói rõ thiếu gì và **hỏi trước** rồi m�
 Máy phiên mới còn trống: chạy `bash SK/setup-linux.sh` (được phép chạy, chỉ lấy từ PyPI/npm). Sau đó:
 - Dựng hình: `PY=$HOME/.venvs/hieuai-truyen-ma/bin/python`, giọng đọc: `$HOME/.venvs/hieuai-truyen-ma-giong/bin/python`.
 - Môi trường mạng cần cho phép `huggingface.co` (và các máy chủ tải file của nó) để lấy mô hình giọng, dò chữ.
-- Máy không có giọng nháp `nhap` (chỉ ra tiếng ngân): đoạn thử dùng luôn giọng VieNeu (miễn phí).
+- Máy không có giọng nháp `nhap` (chỉ ra tiếng ngân): đoạn thử dùng VoxCPM2 theo mẫu đã duyệt hoặc --trial để duyệt giọng.
 - Video tập, nền (`3. Dựng/nen/`) và `ra/` không lưu trong git. Ngoại lệ: file intro kênh đã duyệt trong `assets/intro/` phải giữ trong git. Phiên mới dựng lại một tập: `tm.py dung-het "<tập>"` → `tm.py ghep "<tập>"` → `tm.py gui "<tập>"`. Giọng đã nằm trong git nên không phải đọc lại.
 - Tập mẫu đầy đủ nhất để chép cách làm: `Nắm cơm sau lễ bỏ mả/3. Dựng/` (đạo diễn góc máy `dao_dien.py`, cảnh `canh_bang.py`, đạo cụ `hinh_tap.py`, nền riêng `nen_tap.py`, ảnh bìa `anh_bia.py`, tiếng CC0 `am-thanh/`).
 
@@ -66,11 +66,11 @@ Luật người dùng đặt. Đọc hết kịch bản, liệt kê nhạc nền
 
 ### 3. Đoạn thử 30 giây bằng giọng nháp (miễn phí)
 Lấy 30 giây mở đầu của kịch bản, không dựng dài hơn khi chưa được duyệt. Truyện ngắn làm thử ~30 giây: một cú lật, 1–2 điềm, 6–8 câu, ~13 góc máy; ghi chú truyện nửa trang, bỏ mô tả và tag.
-`tm.py nhap` → `nen` (nếu có nền mới) → `xem` (nhìn bảng ảnh, sửa tới khi ổn) → `dung` (30 giây mất 1–3 phút máy; đoạn dài hơn thì dùng `nhanh` để xem trước). Gửi kèm `tm.py dem` (credit). **Dừng chờ duyệt.** Nói rõ giọng nháp là giọng máy, chỉ để xem truyện và hình.
+`tm.py giong-vox` với mẫu đã duyệt → `chep` → `nen` (nếu có nền mới) → `xem` (nhìn bảng ảnh, sửa tới khi ổn) → `dung` (30 giây mất 1–3 phút máy; đoạn dài hơn thì dùng `nhanh` để xem trước). Gửi kèm `tm.py dem` (credit). **Dừng chờ duyệt.** Nói rõ giọng nháp là giọng máy, chỉ để xem truyện và hình.
 
 ### 4. Giọng thật
-**Người dùng đã chốt giọng VieNeu** (miễn phí, Apache-2.0, dùng được cho video kiếm tiền): chạy `python scripts/giong_vieneu.py <đoạn> KE="Thiện Minh" …` (môi trường có `vieneu`), rồi `tm.py chep`. Không cần hỏi về ancavn hay credit. Chỉ dùng cách dưới đây khi họ đổi ý.
-Sau `chep`, chạy `python scripts/soat_giong.py "<tập>"` (Python giọng đọc) để liệt kê câu máy nghe sai; thêm `--doc-lai 5` để đọc lại riêng những câu đó, câu khác giữ nguyên.
+**Nhánh thử nghiệm V5: người dùng chọn VoxCPM2 offline**, VieNeu chỉ dự phòng. Chạy `tm.py giong-vox <đoạn> --voices <voices.json> --cache <model-cache>` khi tất cả vai đã duyệt mẫu và có nguồn quyền rõ ràng. Với mẫu chưa duyệt dùng `--trial`, không đưa bản thử vào giọng chính. Sau đó `tm.py chep`, kiểm ASR và nghe tay. Xem `references/giong-voxcpm2.md`.
+Sau `chep`, chạy `python scripts/soat_giong.py "<tập>"` (Python giọng đọc) để liệt kê câu máy nghe sai; không dùng `--doc-lai` (chức năng này còn gọi VieNeu); sinh lại câu lỗi bằng VoxCPM2, giữ mẫu và giọng các câu đúng.
 `tm.py loi` ghi sẵn lời từng vai. Tạo theo `giong-ancavn.md`, lưu `giong/<VAI>.mp3`, rồi `tm.py chep`. Lời khớp dưới 0,9 thì nghe/đọc lại chữ trước khi dựng.
 
 ### 5. Dựng từng đoạn
@@ -108,5 +108,5 @@ Trạng thái video nằm trong `STATE.md` ở thư mục dự án video: giai �
 
 ## Mở đầu chuẩn kênh (bắt buộc từ 31/12/2026)
 - Khi viết: đặt một câu hỏi dẫn truyện độc lập trước câu kể đầu tiên, không tiết lộ đáp án.
-- Khi dựng: bắt buộc dùng chính `assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4`, không dựng lại hay lấy intro từng tập; engine tự chèn và kiểm SHA-256. Intro kênh 6,4 giây (đếm 3–2–1, tên Truyện Ma – Vùng Núi), hook hỏi bằng VieNeu cùng giọng kể, rồi vào truyện. Không gộp lời kể vào intro.
+- Khi dựng: bắt buộc dùng chính `assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4`, không dựng lại hay lấy intro từng tập; engine tự chèn và kiểm SHA-256. Intro kênh 6,4 giây (đếm 3–2–1, tên Truyện Ma – Vùng Núi), hook hỏi bằng VoxCPM2 cùng mẫu giọng kể, rồi vào truyện. Không gộp lời kể vào intro.
 - Dùng `references/intro-kenh.md` và `engine/mo_dau_kenh.py` khi xuất bản full; kiểm tổng khung, phụ đề, mốc chương; không chèn lần thứ hai.
