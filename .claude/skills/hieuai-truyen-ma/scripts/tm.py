@@ -6,6 +6,7 @@
   dem  <đoạn>                      đếm chữ, thời lượng, credit theo từng vai (chưa tạo gì)
   loi  <đoạn>                      ghi lời sạch từng vai để dán vào ancavn (khối ≤ 4.000 ký tự)
   nhap <đoạn>                      giọng nháp miễn phí của máy (Mac: Linh, Windows: An) để xem trước
+  giong-vox <đoạn> --voices <voices.json> --cache <model-cache> [--trial]  VoxCPM2 offline
   chep <đoạn>                      dò giờ từng chữ của file giọng
   thoai|moc|am <đoạn>              chạy riêng từng bước
   nen  <đoạn|-> [tên…]             vẽ nền riêng của tập (nen_tap.py); "-" = vẽ lại nền của kho
@@ -103,7 +104,7 @@ def main():
         if l=='ghep':
             qpath=md+'/question.txt'; hook=md+'/hook.mp4'
             if not os.path.isfile(qpath) or not os.path.isfile(hook):
-                sys.exit('Thiếu câu hỏi mở đầu: chuẩn bị mo-dau/question.txt và mo-dau/hook.mp4 bằng VieNeu, theo references/intro-kenh.md.')
+                sys.exit('Thiếu câu hỏi mở đầu: chuẩn bị mo-dau/question.txt và mo-dau/hook.mp4 bằng VoxCPM2 cùng mẫu người kể, theo references/intro-kenh.md.')
             question=open(qpath,encoding='utf8').read().strip()
             sys.path.insert(0,EN)
             from mo_dau_kenh import validate_question,video_info,require_intro
@@ -169,6 +170,7 @@ def main():
         co='giong-nhap/KHONG-LOI.txt'; open(co,'w').write(' '.join(lr)) if lr else os.path.exists(co) and os.remove(co)
         if lr: print('MÁY CHƯA CÓ GIỌNG TIẾNG VIỆT: dùng tiếng ngân thay lời. Thêm giọng:','Settings > Time & language > Speech > Add voices > Vietnamese' if WIN else 'Cài đặt hệ thống > Trợ năng > Nội dung được đọc > Giọng nói hệ thống > tiếng Việt, Linh')
         l='chep'
+    if l=='giong-vox': return ch([PY,HERE+'/giong_voxcpm2.py',*a])
     if l=='chep':
         f=[x for k in('giong','giong-nhap') for e in('mp3','wav','m4a') for x in sorted(glob.glob(f'{d}/{k}/*.{e}'))]; return py('chep',*f) if f else sys.exit('Chưa có file giọng trong giong/ hay giong-nhap/')
     if l in('thoai','moc','am'): return py(l,cwd=d)
