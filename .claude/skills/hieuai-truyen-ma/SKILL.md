@@ -23,6 +23,7 @@ Phong cách chuẩn: **hình rợn** (luật người dùng đặt, 24/12/2026: 
 | Góc máy, hiệu ứng, nhịp cắt, mặt ma, phụ đề | `references/dung-phim.md` |
 | Giọng VoxCPM2, nhân bản, QA, quyền sử dụng | `references/giong-voxcpm2.md` (VieNeu/ancavn chỉ dự phòng) |
 | Nhạc, tiếng động, âm lượng | `references/am-thanh.md` |
+| Bộ hồ sơ đăng YouTube, SEO, viral, Shorts và ảnh bìa | `references/bo-dang-youtube-viral.md` (bắt buộc) |
 | Soi lỗi trước khi giao | `references/tu-kiem.md` |
 | Rợn mà vẫn đúng quy định YouTube (đọc khi **viết kịch bản**, vẽ, đăng; kịch bản phải soát đạt mới gửi duyệt) | `references/an-toan-youtube.md` |
 | Lỗi kỹ thuật đã gặp (đọc trước khi dựng cả tập) | `references/pitfalls.md` |
@@ -83,6 +84,8 @@ Cả tập: `tm.py dung-het "<tập>"` (chạy nền; đoạn chưa sửa thì g
 
 ### 6b. Bộ đăng YouTube và ảnh bìa
 Viết `2. Video/mo-ta-youtube.md` (3 tiêu đề, mô tả có câu rào và mốc thời gian theo độ dài thật của từng đoạn, không lộ kết, thẻ, lưu ý khi đăng, bảng nhân vật – giọng). Ảnh bìa **vẽ bằng chính hình của tập** (chép `anh_bia.py` của tập trước vào `3. Dựng/` rồi đổi bố cục): 2 bản A/B, 1920×1080, dưới 2 MB, chữ chính bản A tối đa 2 từ, bản B 2–5 từ (`viet-truyen.md`, mục 2), chữ không che mặt ma hay đồ vật chính. Vẽ xong phải mở ảnh xem.
+
+**Luật bắt buộc từ 01/01/2027:** làm đủ bộ hồ sơ tối ưu khám phá/giữ chân theo `references/bo-dang-youtube-viral.md`, có cả `chien-luoc-viral.md` và `kiem-tra-dang.md`. Kiểm mốc với video cuối, giữ nguyên 1080p30. Giao full + hồ sơ + 2 ảnh bìa, không chỉ MP4. Không gọi READY nếu thiếu hoặc QA chưa đạt. Không tự đăng YouTube; không cam kết viral.
 
 ### 7. Làm giàu kho
 Nhân vật, nền, đồ vật mới dùng được cho tập khác thì chuyển vào `engine/` (nhanvat.py, canh.py, nen.py), vẽ lại bảng bằng `python engine/bang.py`, ghi vào `so-tap.md`. Sửa engine xong phải dựng lại thử `templates/vi-du-mien-bac` (chép ra chỗ khác, giọng nháp) để chắc không hỏng tập cũ. Người dùng chê điều gì thì ghi luật mới vào đúng file references để tập sau không lặp lại.
