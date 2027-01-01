@@ -1,0 +1,9 @@
+{
+  "KE": {
+    "reference": "HieuAI_Giong_Nam_Bo_Tham_Chieu.wav",
+    "sha256": "5a095dda5ca53ceaa482c716d15af06a835bd427aa0ea666ada695ebec90f620",
+    "provenance": "VoxCPM2 Voice Design, original synthetic voice created for HieuAI; not modeled on an identifiable person.",
+    "approved": false,
+    "style": "Southern Vietnamese male horror storyteller, low warm voice, intimate, natural expressive pacing, restrained tension"
+  }
+}
