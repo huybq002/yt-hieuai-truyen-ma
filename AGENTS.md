@@ -56,6 +56,7 @@ Bị ngắt giữa chừng thì chạy lại, đoạn đã xong được giữ. 
 2. Viết dàn ý, kịch bản, điền hai bảng soát trong `1. Truyện/00-dan-y.md`, chạy `$PY $TM soat-truyen "Tên truyện"`. **Người dùng duyệt.**
 3. Đoạn thử 30 giây. Dùng VoxCPM2 với mẫu đã duyệt: `$PY $TM giong-vox <thư mục đoạn> --voices <voices.json> --cache <model-cache>`, rồi `$PY $TM chep|xem|dung <thư mục đoạn>`. Mẫu chưa duyệt chỉ thử riêng với `--trial`, không đưa vào giong/ chính. **Người dùng duyệt.**
 4. Đủ giọng, `dung-het`, `ghep`; soi theo `tu-kiem.md`; viết `2. Video/mo-ta-youtube.md` và 2 ảnh bìa.
+4b. **Bộ hồ sơ đăng YouTube bắt buộc:** làm đủ tiêu đề/description/chapter/SEO, thumbnail A/B, bình luận ghim, Shorts, bài cộng đồng và checklist theo `SK/references/bo-dang-youtube-viral.md`; chỉ giao READY khi video cuối và hồ sơ đều đạt. Không tự đăng.
 5. Cập nhật `TIEN-DO.md`, `STATE.md`, `so-tap.md`; commit và push.
 
 Mẫu để chép: tập **“Người gõ cửa xin ngải”** (mới nhất) và `SK/templates/`.
