@@ -15,10 +15,10 @@ Nói tiếng Việt, **không rành kỹ thuật**: trả lời đơn giản, kh
 - **Kịch bản không được vi phạm quy định YouTube** – soát ngay lúc viết (`an-toan-youtube.md`), đạt mới gửi duyệt.
 - **Ý tưởng phải là của mình**: không lấy đề tài hay cốt của kênh khác.
 - Chọn truyện **ghê rợn**; được hư cấu phong tục cho truyện hay hơn. Đồ họa rợn ở cả nhân vật lẫn bối cảnh.
-- **Mở đầu bắt buộc mọi tập:** dùng nguyên file `SK/assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4` đã duyệt (engine kiểm SHA-256, tự chèn một lần; không tự render hoặc thay bằng intro khác). Intro định danh Truyện Ma – Vùng Núi 6,4 giây (đếm 3–2–1, không lời/tình tiết), tiếp theo **một câu hỏi dẫn truyện bằng giọng VieNeu**, rồi mới vào nội dung chính. Câu hỏi ngắn, gợi tò mò, không lộ lời giải. Xem `SK/references/intro-kenh.md` và engine `mo_dau_kenh.py`.
+- **Mở đầu bắt buộc mọi tập:** dùng nguyên file `SK/assets/intro/Intro_Truyen_Ma_Vung_Nui_1080p30.mp4` đã duyệt (engine kiểm SHA-256, tự chèn một lần; không tự render hoặc thay bằng intro khác). Intro định danh Truyện Ma – Vùng Núi 6,4 giây (đếm 3–2–1, không lời/tình tiết), tiếp theo **một câu hỏi dẫn truyện bằng giọng VoxCPM2 cùng mẫu người kể**, rồi mới vào nội dung chính. Câu hỏi ngắn, gợi tò mò, không lộ lời giải. Xem `SK/references/intro-kenh.md` và engine `mo_dau_kenh.py`.
 - **Hình phải đúng chi tiết lời đang kể.** Cận cảnh người phải liền cổ, vai, thân.
 - Tay vẽ mềm: ống cong, bàn tay tròn mập ngón ngắn, không nét ngang ở khuỷu và cổ tay (`SK/engine/nhanvat.py`, `hinh.md`).
-- Giọng **VieNeu** (miễn phí); người kể giữ giọng “Thiện Minh”, chậm rãi, có cảm xúc.
+- **Nhánh thử nghiệm V5:** VoxCPM2 offline là engine ưu tiên, VieNeu chỉ dự phòng khi có duyệt. Giọng người kể cố định một mẫu được chủ kênh duyệt; xem `SK/references/giong-voxcpm2.md`. Không đổi giọng tập đã hoàn thành.
 - Trước khi dựng: đọc kịch bản và **tìm nhạc nền, hiệu ứng mã nguồn mở hợp truyện** (`am-thanh.md`), không có thì dùng tiếng sẵn; ghi giấy phép ở `NGUON.md`.
 - **Tiếng mưa, tiếng nền không được lấn giọng kể.**
 - Bản 1080p **chuyển động thật 30 FPS** (đặt 30/12/2026, `dung-phim.md`, mục “Chuẩn chuyển động”).
@@ -54,7 +54,7 @@ Bị ngắt giữa chừng thì chạy lại, đoạn đã xong được giữ. 
 ## Làm tập mới
 1. `$PY $TM moi . "Tên truyện"`
 2. Viết dàn ý, kịch bản, điền hai bảng soát trong `1. Truyện/00-dan-y.md`, chạy `$PY $TM soat-truyen "Tên truyện"`. **Người dùng duyệt.**
-3. Đoạn thử 30 giây. Máy Linux không có giọng nháp nên dùng luôn VieNeu: `$PYG SK/scripts/giong_vieneu.py <thư mục đoạn> KE="Thiện Minh"`, rồi `$PY $TM chep|xem|dung <thư mục đoạn>`. **Người dùng duyệt.**
+3. Đoạn thử 30 giây. Dùng VoxCPM2 với mẫu đã duyệt: `$PY $TM giong-vox <thư mục đoạn> --voices <voices.json> --cache <model-cache>`, rồi `$PY $TM chep|xem|dung <thư mục đoạn>`. Mẫu chưa duyệt chỉ thử riêng với `--trial`, không đưa vào giong/ chính. **Người dùng duyệt.**
 4. Đủ giọng, `dung-het`, `ghep`; soi theo `tu-kiem.md`; viết `2. Video/mo-ta-youtube.md` và 2 ảnh bìa.
 5. Cập nhật `TIEN-DO.md`, `STATE.md`, `so-tap.md`; commit và push.
 
